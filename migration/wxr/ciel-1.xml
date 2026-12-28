@@ -1,0 +1,1338 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wp="http://wordpress.org/export/1.2/"><channel><title>Salon Ciel</title><link>https://salonciel-chiba.com</link><language>ja</language><wp:wxr_version>1.2</wp:wxr_version><wp:base_site_url>https://salonciel-chiba.com</wp:base_site_url><wp:base_blog_url>https://salonciel-chiba.com</wp:base_blog_url><wp:author><wp:author_id>9</wp:author_id><wp:author_login>salonciel</wp:author_login><wp:author_email></wp:author_email><wp:author_display_name><![CDATA[Salon Ciel. Chiba]]></wp:author_display_name></wp:author><wp:category><wp:term_id>120</wp:term_id><wp:category_nicename><![CDATA[salon-ciel-chiba]]></wp:category_nicename><wp:category_parent><![CDATA[]]></wp:category_parent><wp:cat_name><![CDATA[Salon Ciel.Chiba]]></wp:cat_name></wp:category><wp:category><wp:term_id>129</wp:term_id><wp:category_nicename><![CDATA[%e3%81%9d%e3%81%8c%e8%a5%bf%e5%8f%a3%e6%95%b4%e4%bd%93ciel]]></wp:category_nicename><wp:category_parent><![CDATA[]]></wp:category_parent><wp:cat_name><![CDATA[そが西口整体Ciel]]></wp:cat_name></wp:category><wp:category><wp:term_id>86</wp:term_id><wp:category_nicename><![CDATA[%e3%82%b9%e3%83%9d%e3%83%bc%e3%83%84%e6%95%b4%e4%bd%93]]></wp:category_nicename><wp:category_parent><![CDATA[]]></wp:category_parent><wp:cat_name><![CDATA[スポーツ整体]]></wp:cat_name></wp:category><wp:category><wp:term_id>138</wp:term_id><wp:category_nicename><![CDATA[%e3%82%b9%e3%83%bc%e3%83%91%e3%83%bc%e3%82%b9%e3%82%ab%e3%83%ab%e3%83%97%e5%8d%83%e8%91%89%e3%81%9d%e3%81%8c%e5%ba%97]]></wp:category_nicename><wp:category_parent><![CDATA[]]></wp:category_parent><wp:cat_name><![CDATA[スーパースカルプ千葉そが店]]></wp:cat_name></wp:category><wp:category><wp:term_id>87</wp:term_id><wp:category_nicename><![CDATA[%e3%83%91%e3%83%bc%e3%82%bd%e3%83%8a%e3%83%ab%e3%83%88%e3%83%ac%e3%83%bc%e3%83%8b%e3%83%b3%e3%82%b0]]></wp:category_nicename><wp:category_parent><![CDATA[]]></wp:category_parent><wp:cat_name><![CDATA[パーソナルトレーニング]]></wp:cat_name></wp:category><wp:category><wp:term_id>1</wp:term_id><wp:category_nicename><![CDATA[all]]></wp:category_nicename><wp:category_parent><![CDATA[]]></wp:category_parent><wp:cat_name><![CDATA[ブログ一覧]]></wp:cat_name></wp:category><wp:category><wp:term_id>92</wp:term_id><wp:category_nicename><![CDATA[%e4%b8%8d%e5%a6%8a%e3%80%80%e5%a6%8a%e5%a8%a0%e4%b8%ad%e3%81%ae%e6%a0%84%e9%a4%8a]]></wp:category_nicename><wp:category_parent><![CDATA[]]></wp:category_parent><wp:cat_name><![CDATA[不妊　妊娠中の栄養]]></wp:cat_name></wp:category><wp:category><wp:term_id>97</wp:term_id><wp:category_nicename><![CDATA[%e4%ba%94%e5%8d%81%e8%82%a9]]></wp:category_nicename><wp:category_parent><![CDATA[]]></wp:category_parent><wp:cat_name><![CDATA[五十肩]]></wp:cat_name></wp:category><wp:category><wp:term_id>137</wp:term_id><wp:category_nicename><![CDATA[%e5%8d%83%e8%91%89-%e7%99%ba%e6%af%9b]]></wp:category_nicename><wp:category_parent><![CDATA[]]></wp:category_parent><wp:cat_name><![CDATA[千葉 発毛]]></wp:cat_name></wp:category><wp:category><wp:term_id>139</wp:term_id><wp:category_nicename><![CDATA[%e5%8d%83%e8%91%89-%e8%82%b2%e6%af%9b]]></wp:category_nicename><wp:category_parent><![CDATA[]]></wp:category_parent><wp:cat_name><![CDATA[千葉 育毛]]></wp:cat_name></wp:category><wp:category><wp:term_id>31</wp:term_id><wp:category_nicename><![CDATA[news]]></wp:category_nicename><wp:category_parent><![CDATA[]]></wp:category_parent><wp:cat_name><![CDATA[お知らせ]]></wp:cat_name></wp:category><wp:category><wp:term_id>15</wp:term_id><wp:category_nicename><![CDATA[%e6%95%b4%e4%bd%93]]></wp:category_nicename><wp:category_parent><![CDATA[]]></wp:category_parent><wp:cat_name><![CDATA[整体]]></wp:cat_name></wp:category><wp:category><wp:term_id>18</wp:term_id><wp:category_nicename><![CDATA[beauty-blog]]></wp:category_nicename><wp:category_parent><![CDATA[]]></wp:category_parent><wp:cat_name><![CDATA[美容]]></wp:cat_name></wp:category><wp:category><wp:term_id>29</wp:term_id><wp:category_nicename><![CDATA[%e8%84%b3%e6%a2%97%e5%a1%9e]]></wp:category_nicename><wp:category_parent><![CDATA[]]></wp:category_parent><wp:cat_name><![CDATA[脳梗塞]]></wp:cat_name></wp:category><wp:category><wp:term_id>126</wp:term_id><wp:category_nicename><![CDATA[%e8%98%87%e6%88%91-%e6%95%b4%e4%bd%93]]></wp:category_nicename><wp:category_parent><![CDATA[]]></wp:category_parent><wp:cat_name><![CDATA[蘇我 整体]]></wp:cat_name></wp:category><wp:category><wp:term_id>127</wp:term_id><wp:category_nicename><![CDATA[%e8%98%87%e6%88%91-%e8%82%a9%e3%81%93%e3%82%8a]]></wp:category_nicename><wp:category_parent><![CDATA[]]></wp:category_parent><wp:cat_name><![CDATA[蘇我 肩こり]]></wp:cat_name></wp:category><wp:category><wp:term_id>128</wp:term_id><wp:category_nicename><![CDATA[%e8%98%87%e6%88%91-%e8%85%b0%e7%97%9b]]></wp:category_nicename><wp:category_parent><![CDATA[]]></wp:category_parent><wp:cat_name><![CDATA[蘇我 腰痛]]></wp:cat_name></wp:category><wp:category><wp:term_id>130</wp:term_id><wp:category_nicename><![CDATA[%e8%98%87%e6%88%91%e3%80%80%e3%83%9e%e3%83%83%e3%82%b5%e3%83%bc%e3%82%b8]]></wp:category_nicename><wp:category_parent><![CDATA[]]></wp:category_parent><wp:cat_name><![CDATA[蘇我　マッサージ]]></wp:cat_name></wp:category><wp:category><wp:term_id>133</wp:term_id><wp:category_nicename><![CDATA[%e3%83%9e%e3%83%83%e3%82%b5%e3%83%bc%e3%82%b8]]></wp:category_nicename><wp:category_parent><![CDATA[%e6%95%b4%e4%bd%93]]></wp:category_parent><wp:cat_name><![CDATA[マッサージ]]></wp:cat_name></wp:category><wp:category><wp:term_id>80</wp:term_id><wp:category_nicename><![CDATA[%e3%83%aa%e3%83%a9%e3%82%af%e3%82%bc%e3%83%bc%e3%82%b7%e3%83%a7%e3%83%b3]]></wp:category_nicename><wp:category_parent><![CDATA[all]]></wp:category_parent><wp:cat_name><![CDATA[リラクゼーション]]></wp:cat_name></wp:category><wp:category><wp:term_id>140</wp:term_id><wp:category_nicename><![CDATA[%e5%8d%83%e8%91%89-%e7%99%ba%e6%af%9b-%e3%82%b9%e3%83%bc%e3%83%91%e3%83%bc%e3%82%b9%e3%82%ab%e3%83%ab%e3%83%97%e5%8d%83%e8%91%89%e3%81%9d%e3%81%8c%e5%ba%97]]></wp:category_nicename><wp:category_parent><![CDATA[%e3%82%b9%e3%83%bc%e3%83%91%e3%83%bc%e3%82%b9%e3%82%ab%e3%83%ab%e3%83%97%e5%8d%83%e8%91%89%e3%81%9d%e3%81%8c%e5%ba%97]]></wp:category_parent><wp:cat_name><![CDATA[千葉 発毛]]></wp:cat_name></wp:category><wp:category><wp:term_id>14</wp:term_id><wp:category_nicename><![CDATA[hairremoval]]></wp:category_nicename><wp:category_parent><![CDATA[all]]></wp:category_parent><wp:cat_name><![CDATA[男性脱毛]]></wp:cat_name></wp:category><wp:category><wp:term_id>13</wp:term_id><wp:category_nicename><![CDATA[hairgrowth]]></wp:category_nicename><wp:category_parent><![CDATA[all]]></wp:category_parent><wp:cat_name><![CDATA[発毛]]></wp:cat_name></wp:category><wp:category><wp:term_id>132</wp:term_id><wp:category_nicename><![CDATA[%e7%ad%8b%e8%86%9c%e3%83%aa%e3%83%aa%e3%83%bc%e3%82%b9]]></wp:category_nicename><wp:category_parent><![CDATA[%e6%95%b4%e4%bd%93]]></wp:category_parent><wp:cat_name><![CDATA[筋膜リリース]]></wp:cat_name></wp:category><wp:category><wp:term_id>12</wp:term_id><wp:category_nicename><![CDATA[elbowwrist]]></wp:category_nicename><wp:category_parent><![CDATA[all]]></wp:category_parent><wp:cat_name><![CDATA[肘・手首の痛み]]></wp:cat_name></wp:category><wp:category><wp:term_id>6</wp:term_id><wp:category_nicename><![CDATA[hipjoint]]></wp:category_nicename><wp:category_parent><![CDATA[all]]></wp:category_parent><wp:cat_name><![CDATA[股関節の痛み]]></wp:cat_name></wp:category><wp:category><wp:term_id>8</wp:term_id><wp:category_nicename><![CDATA[waistback]]></wp:category_nicename><wp:category_parent><![CDATA[all]]></wp:category_parent><wp:cat_name><![CDATA[腰痛・背中の痛み]]></wp:cat_name></wp:category><wp:category><wp:term_id>7</wp:term_id><wp:category_nicename><![CDATA[kneessprain]]></wp:category_nicename><wp:category_parent><![CDATA[all]]></wp:category_parent><wp:cat_name><![CDATA[膝の痛み・捻挫]]></wp:cat_name></wp:category><wp:category><wp:term_id>5</wp:term_id><wp:category_nicename><![CDATA[neckshoulder]]></wp:category_nicename><wp:category_parent><![CDATA[all]]></wp:category_parent><wp:cat_name><![CDATA[首・肩の痛み]]></wp:cat_name></wp:category><wp:category><wp:term_id>76</wp:term_id><wp:category_nicename><![CDATA[%e3%82%b8%e3%83%a5%e3%83%8b%e3%82%a2%e8%84%b1%e6%af%9b]]></wp:category_nicename><wp:category_parent><![CDATA[hairremoval]]></wp:category_parent><wp:cat_name><![CDATA[ジュニア脱毛]]></wp:cat_name></wp:category><wp:category><wp:term_id>91</wp:term_id><wp:category_nicename><![CDATA[%e8%82%b2%e6%af%9b]]></wp:category_nicename><wp:category_parent><![CDATA[hairgrowth]]></wp:category_parent><wp:cat_name><![CDATA[育毛]]></wp:cat_name></wp:category><wp:tag><wp:term_id>32</wp:term_id><wp:tag_slug><![CDATA[%e8%98%87%e6%88%91%e3%83%aa%e3%83%8f%e3%83%93%e3%83%aa%e6%95%b4%e4%bd%93%e3%80%80%e8%98%87%e6%88%91%e9%a7%85%e8%a5%bf%e5%8f%a3%e6%95%b4%e4%bd%93%e9%99%a2%e3%80%80%e8%98%87%e6%88%91%e6%95%b4]]></wp:tag_slug><wp:tag_name><![CDATA[#蘇我リハビリ整体　#蘇我駅西口整体院　#蘇我整体]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>62</wp:term_id><wp:tag_slug><![CDATA[faga]]></wp:tag_slug><wp:tag_name><![CDATA[FAGA]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>28</wp:term_id><wp:tag_slug><![CDATA[parafuse-%e5%8d%83%e8%91%89]]></wp:tag_slug><wp:tag_name><![CDATA[PARAFUSE.千葉]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>23</wp:term_id><wp:tag_slug><![CDATA[revi]]></wp:tag_slug><wp:tag_name><![CDATA[REVI]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>118</wp:term_id><wp:tag_slug><![CDATA[%e3%81%8a%e3%81%99%e3%81%99%e3%82%81]]></wp:tag_slug><wp:tag_name><![CDATA[おすすめ]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>24</wp:term_id><wp:tag_slug><![CDATA[%e3%82%a2%e3%83%ad%e3%83%9e%e3%82%aa%e3%82%a4%e3%83%ab]]></wp:tag_slug><wp:tag_name><![CDATA[アロマオイル]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>125</wp:term_id><wp:tag_slug><![CDATA[%e3%82%aa%e3%82%b9%e3%82%b9%e3%83%a1]]></wp:tag_slug><wp:tag_name><![CDATA[オススメ]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>68</wp:term_id><wp:tag_slug><![CDATA[%e3%82%b8%e3%83%a3%e3%83%b3%e3%83%91%e3%83%bc%e3%82%ba%e3%83%8b%e3%83%bc%e3%80%80%e9%bc%a0%e5%be%84%e9%83%a8%e7%97%9b%e3%80%80%e5%86%85%e8%bb%a2%e7%ad%8b%e5%bc%b7%e5%8c%96]]></wp:tag_slug><wp:tag_name><![CDATA[ジャンパーズニー　鼠径部痛　内転筋強化]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>135</wp:term_id><wp:tag_slug><![CDATA[%e3%82%b9%e3%83%88%e3%83%ac%e3%83%bc%e3%83%88%e3%83%8d%e3%83%83%e3%82%af]]></wp:tag_slug><wp:tag_name><![CDATA[ストレートネック]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>136</wp:term_id><wp:tag_slug><![CDATA[%e3%82%b9%e3%83%9d%e3%83%bc%e3%83%84%e6%95%b4%e4%bd%93]]></wp:tag_slug><wp:tag_name><![CDATA[スポーツ整体]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>65</wp:term_id><wp:tag_slug><![CDATA[%e3%82%b9%e3%83%bc%e3%83%91%e3%83%bc%e3%82%b9%e3%82%ab%e3%83%ab%e3%83%97%e3%80%80%e3%82%b9%e3%83%bc%e3%83%91%e3%83%bc%e3%82%b9%e3%82%ab%e3%83%ab%e3%83%97%e5%90%89%e7%a5%a5%e5%af%ba]]></wp:tag_slug><wp:tag_name><![CDATA[スーパースカルプ　スーパースカルプ吉祥寺]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>40</wp:term_id><wp:tag_slug><![CDATA[%e3%82%b9%e3%83%bc%e3%83%91%e3%83%bc%e3%82%b9%e3%82%ab%e3%83%ab%e3%83%97%e5%8d%83%e8%91%89%e3%81%9d%e3%81%8c%e5%ba%97]]></wp:tag_slug><wp:tag_name><![CDATA[スーパースカルプ千葉そが店]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>54</wp:term_id><wp:tag_slug><![CDATA[%e3%82%b9%e3%83%bc%e3%83%91%e3%83%bc%e3%82%b9%e3%82%ab%e3%83%ab%e3%83%97%e5%8d%83%e8%91%89%e3%81%9d%e3%81%8c%e5%ba%97%e3%80%80%e5%8d%83%e8%91%89%e7%99%ba%e6%af%9b]]></wp:tag_slug><wp:tag_name><![CDATA[スーパースカルプ千葉そが店　千葉発毛]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>66</wp:term_id><wp:tag_slug><![CDATA[%e3%82%b9%e3%83%bc%e3%83%91%e3%83%bc%e3%82%b9%e3%82%ab%e3%83%ab%e3%83%97%e5%90%89%e7%a5%a5%e5%af%ba%e3%80%80%e3%82%b9%e3%83%bc%e3%83%91%e3%83%bc%e3%82%b9%e3%82%ab%e3%83%ab%e3%83%97%e5%8d%83%e8%91%89]]></wp:tag_slug><wp:tag_name><![CDATA[スーパースカルプ吉祥寺　スーパースカルプ千葉そが店]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>22</wp:term_id><wp:tag_slug><![CDATA[%e3%83%8f%e3%83%bc%e3%83%96%e3%83%94%e3%83%bc%e3%83%aa%e3%83%b3%e3%82%b0]]></wp:tag_slug><wp:tag_name><![CDATA[ハーブピーリング.]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>53</wp:term_id><wp:tag_slug><![CDATA[%e3%83%91%e3%83%bc%e3%82%bd%e3%83%8a%e3%83%ab%e3%83%88%e3%83%ac%e3%83%bc%e3%83%8b%e3%83%b3%e3%82%b0%e3%80%80%e3%83%aa%e3%83%8f%e3%83%93%e3%83%aa%e6%95%b4%e4%bd%93]]></wp:tag_slug><wp:tag_name><![CDATA[パーソナルトレーニング　リハビリ整体]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>25</wp:term_id><wp:tag_slug><![CDATA[%e3%83%98%e3%83%83%e3%83%89%e3%82%b9%e3%83%91]]></wp:tag_slug><wp:tag_name><![CDATA[ヘッドスパ]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>26</wp:term_id><wp:tag_slug><![CDATA[%e3%83%98%e3%83%83%e3%83%89%e3%83%9e%e3%83%83%e3%82%b5%e3%83%bc%e3%82%b8]]></wp:tag_slug><wp:tag_name><![CDATA[ヘッドマッサージ]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>122</wp:term_id><wp:tag_slug><![CDATA[%e3%83%9e%e3%83%83%e3%82%b5%e3%83%bc%e3%82%b8]]></wp:tag_slug><wp:tag_name><![CDATA[マッサージ]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>57</wp:term_id><wp:tag_slug><![CDATA[%e3%83%aa%e3%83%8f%e3%83%93%e3%83%aa%e6%95%b4%e4%bd%93%e3%80%80%e3%83%91%e3%83%bc%e3%82%bd%e3%83%8a%e3%83%ab%e3%83%88%e3%83%ac%e3%83%bc%e3%83%8b%e3%83%b3%e3%82%b0]]></wp:tag_slug><wp:tag_name><![CDATA[リハビリ整体　パーソナルトレーニング]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>50</wp:term_id><wp:tag_slug><![CDATA[%e3%83%aa%e3%83%8f%e3%83%93%e3%83%aa%e6%95%b4%e4%bd%93%e3%80%80%e6%95%b4%e4%bd%93%e3%82%b5%e3%83%ad%e3%83%b3ciel]]></wp:tag_slug><wp:tag_name><![CDATA[リハビリ整体　整体サロンCiel]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>112</wp:term_id><wp:tag_slug><![CDATA[%e4%ba%94%e5%8d%81%e8%82%a9]]></wp:tag_slug><wp:tag_name><![CDATA[五十肩]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>123</wp:term_id><wp:tag_slug><![CDATA[%e4%ba%ba%e6%b0%97]]></wp:tag_slug><wp:tag_name><![CDATA[人気]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>111</wp:term_id><wp:tag_slug><![CDATA[%e5%8d%83%e8%91%89-%e4%ba%ba%e6%b0%97-%e6%95%b4%e4%bd%93]]></wp:tag_slug><wp:tag_name><![CDATA[千葉 人気 整体]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>81</wp:term_id><wp:tag_slug><![CDATA[%e5%8d%83%e8%91%89-%e7%99%ba%e6%af%9b%e3%80%80%e5%8d%83%e8%91%89-%e8%82%b2%e6%af%9b]]></wp:tag_slug><wp:tag_name><![CDATA[千葉 発毛　千葉 育毛]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>89</wp:term_id><wp:tag_slug><![CDATA[%e5%8d%83%e8%91%89%e3%82%b9%e3%83%9d%e3%83%bc%e3%83%84%e6%95%b4%e4%bd%93]]></wp:tag_slug><wp:tag_name><![CDATA[千葉スポーツ整体]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>71</wp:term_id><wp:tag_slug><![CDATA[%e5%8d%83%e8%91%89%e3%83%8f%e3%83%bc%e3%83%96%e3%83%94%e3%83%bc%e3%83%aa%e3%83%b3%e3%82%b0]]></wp:tag_slug><wp:tag_name><![CDATA[千葉ハーブピーリング]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>90</wp:term_id><wp:tag_slug><![CDATA[%e5%8d%83%e8%91%89%e3%83%90%e3%83%a9%e3%83%b3%e3%82%b9%e6%95%b4%e4%bd%93]]></wp:tag_slug><wp:tag_name><![CDATA[千葉バランス整体]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>88</wp:term_id><wp:tag_slug><![CDATA[%e5%8d%83%e8%91%89%e3%83%91%e3%83%bc%e3%82%bd%e3%83%8a%e3%83%ab%e3%83%88%e3%83%ac%e3%83%bc%e3%83%8b%e3%83%b3%e3%82%b0%e3%80%80%e5%8d%83%e8%91%89%e3%82%b9%e3%83%9d%e3%83%bc%e3%83%84%e6%95%b4%e4%bd%93]]></wp:tag_slug><wp:tag_name><![CDATA[千葉パーソナルトレーニング　千葉スポーツ整体]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>75</wp:term_id><wp:tag_slug><![CDATA[%e5%8d%83%e8%91%89%e3%83%95%e3%82%a7%e3%82%a4%e3%82%b7%e3%83%a3%e3%83%ab%e3%82%a8%e3%82%b9%e3%83%86]]></wp:tag_slug><wp:tag_name><![CDATA[千葉フェイシャルエステ]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>70</wp:term_id><wp:tag_slug><![CDATA[%e5%8d%83%e8%91%89%e3%83%98%e3%83%83%e3%83%89%e3%83%9e%e3%83%83%e3%82%b5%e3%83%bc%e3%82%b8]]></wp:tag_slug><wp:tag_name><![CDATA[千葉ヘッドマッサージ]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>105</wp:term_id><wp:tag_slug><![CDATA[%e5%8d%83%e8%91%89%e5%b8%82]]></wp:tag_slug><wp:tag_name><![CDATA[千葉市]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>84</wp:term_id><wp:tag_slug><![CDATA[%e5%8d%83%e8%91%89%e5%b8%82-vim%e7%99%82%e6%b3%95]]></wp:tag_slug><wp:tag_name><![CDATA[千葉市 VIM療法]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>83</wp:term_id><wp:tag_slug><![CDATA[%e5%8d%83%e8%91%89%e5%b8%82-%e3%83%a1%e3%83%b3%e3%82%ba%e8%84%b1%e6%af%9b%e3%80%80%e5%8d%83%e8%91%89-%e3%82%b8%e3%83%a5%e3%83%8b%e3%82%a2%e8%84%b1%e6%af%9b]]></wp:tag_slug><wp:tag_name><![CDATA[千葉市 メンズ脱毛　千葉 ジュニア脱毛]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>82</wp:term_id><wp:tag_slug><![CDATA[%e5%8d%83%e8%91%89%e5%b8%82-%e6%95%b4%e4%bd%93%e3%80%80%e5%8d%83%e8%91%89%e5%b8%82-%e8%82%a9%e3%81%93%e3%82%8a%e3%80%80%e5%8d%83%e8%91%89%e5%b8%82-%e8%85%b0%e7%97%9b]]></wp:tag_slug><wp:tag_name><![CDATA[千葉市 整体　千葉市 肩こり　千葉市 腰痛]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>85</wp:term_id><wp:tag_slug><![CDATA[%e5%8d%83%e8%91%89%e5%b8%82-%e7%b7%a9%e6%b6%88%e6%b3%95]]></wp:tag_slug><wp:tag_name><![CDATA[千葉市 緩消法]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>95</wp:term_id><wp:tag_slug><![CDATA[%e5%8d%83%e8%91%89%e5%b8%82aga]]></wp:tag_slug><wp:tag_name><![CDATA[千葉市AGA]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>43</wp:term_id><wp:tag_slug><![CDATA[%e5%8d%83%e8%91%89%e5%b8%82aga%e5%af%be%e7%ad%96]]></wp:tag_slug><wp:tag_name><![CDATA[千葉市AGA対策]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>109</wp:term_id><wp:tag_slug><![CDATA[%e5%8d%83%e8%91%89%e5%b8%82%e3%80%80%e3%81%8a%e3%81%99%e3%81%99%e3%82%81%e3%80%80%e6%95%b4%e4%bd%93]]></wp:tag_slug><wp:tag_name><![CDATA[千葉市　おすすめ　整体]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>131</wp:term_id><wp:tag_slug><![CDATA[%e5%8d%83%e8%91%89%e5%b8%82%e3%80%80%e8%98%87%e6%88%91]]></wp:tag_slug><wp:tag_name><![CDATA[千葉市　蘇我]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>19</wp:term_id><wp:tag_slug><![CDATA[%e5%8d%83%e8%91%89%e5%b8%82%e3%82%a8%e3%82%b9%e3%83%86]]></wp:tag_slug><wp:tag_name><![CDATA[千葉市エステ.]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>106</wp:term_id><wp:tag_slug><![CDATA[%e5%8d%83%e8%91%89%e5%b8%82%e3%82%aa%e3%82%b9%e3%82%b9%e3%83%a1%e6%95%b4%e4%bd%93]]></wp:tag_slug><wp:tag_name><![CDATA[千葉市オススメ整体]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>107</wp:term_id><wp:tag_slug><![CDATA[%e5%8d%83%e8%91%89%e5%b8%82%e4%ba%ba%e6%b0%97%e6%95%b4%e4%bd%93]]></wp:tag_slug><wp:tag_name><![CDATA[千葉市人気整体]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>108</wp:term_id><wp:tag_slug><![CDATA[%e5%8d%83%e8%91%89%e5%b8%82%e6%95%b4%e4%bd%93%e3%80%80%e8%98%87%e6%88%91%e6%95%b4%e4%bd%93%e3%80%80%e5%8d%83%e8%91%89%e5%b8%82-%e6%95%b4%e4%bd%93]]></wp:tag_slug><wp:tag_name><![CDATA[千葉市整体　蘇我整体　千葉市 整体]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>33</wp:term_id><wp:tag_slug><![CDATA[%e5%8d%83%e8%91%89%e5%b8%82%e6%95%b4%e4%bd%93%e3%80%81%e8%98%87%e6%88%91%e6%95%b4%e4%bd%93%e3%80%81%e5%8d%83%e8%91%89%e3%83%aa%e3%83%8f%e3%83%93%e3%83%aa%e6%95%b4%e4%bd%93%e3%80%81%e8%82%a9%e3%81%93]]></wp:tag_slug><wp:tag_name><![CDATA[千葉市整体、蘇我整体、千葉リハビリ整体、肩こり、腰痛、]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>93</wp:term_id><wp:tag_slug><![CDATA[%e5%8d%83%e8%91%89%e5%b8%82%e7%99%ba%e6%af%9b]]></wp:tag_slug><wp:tag_name><![CDATA[千葉市発毛]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>39</wp:term_id><wp:tag_slug><![CDATA[%e5%8d%83%e8%91%89%e5%b8%82%e7%99%ba%e6%af%9b-%e5%b8%82%e5%8e%9f%e5%b8%82%e7%99%ba%e6%af%9b]]></wp:tag_slug><wp:tag_name><![CDATA[千葉市発毛.市原市発毛.]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>94</wp:term_id><wp:tag_slug><![CDATA[%e5%8d%83%e8%91%89%e5%b8%82%e8%82%b2%e6%af%9b]]></wp:tag_slug><wp:tag_name><![CDATA[千葉市育毛]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>96</wp:term_id><wp:tag_slug><![CDATA[%e5%8d%83%e8%91%89%e5%b8%82%e8%96%84%e6%af%9b]]></wp:tag_slug><wp:tag_name><![CDATA[千葉市薄毛]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>41</wp:term_id><wp:tag_slug><![CDATA[%e5%8d%83%e8%91%89%e5%b8%82%e8%96%84%e6%af%9b%e6%b2%bb%e7%99%82]]></wp:tag_slug><wp:tag_name><![CDATA[千葉市薄毛治療]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>61</wp:term_id><wp:tag_slug><![CDATA[%e5%8d%83%e8%91%89%e7%99%ba%e6%af%9b%e3%80%80%e5%8d%83%e8%91%89%e8%82%b2%e6%af%9b]]></wp:tag_slug><wp:tag_name><![CDATA[千葉発毛　千葉育毛]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>46</wp:term_id><wp:tag_slug><![CDATA[%e5%8d%83%e8%91%89%e7%99%ba%e6%af%9b%e3%80%80%e5%8d%83%e8%91%89%e8%82%b2%e6%af%9b%e3%80%80%e3%82%b9%e3%83%bc%e3%83%91%e3%83%bc%e3%82%b9%e3%82%ab%e3%83%ab%e3%83%97]]></wp:tag_slug><wp:tag_name><![CDATA[千葉発毛　千葉育毛　スーパースカルプ]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>48</wp:term_id><wp:tag_slug><![CDATA[%e5%8d%83%e8%91%89%e7%99%ba%e6%af%9b%e3%80%80%e5%8d%83%e8%91%89%e8%82%b2%e6%af%9b%e3%80%80%e5%a5%b3%e6%80%a7%e8%82%b2%e6%af%9b%e3%80%80%e5%a5%b3%e6%80%a7%e8%96%84%e6%af%9b]]></wp:tag_slug><wp:tag_name><![CDATA[千葉発毛　千葉育毛　女性育毛　女性薄毛]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>64</wp:term_id><wp:tag_slug><![CDATA[%e5%8d%83%e8%91%89%e7%99%ba%e6%af%9b%e3%80%80%e5%8d%83%e8%91%89%e8%82%b2%e6%af%9b%e3%80%80%e5%a5%b3%e6%80%a7%e8%96%84%e6%af%9b%e3%80%80%e8%96%84%e6%af%9b%e6%82%a9%e3%81%bf]]></wp:tag_slug><wp:tag_name><![CDATA[千葉発毛　千葉育毛　女性薄毛　薄毛悩み]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>60</wp:term_id><wp:tag_slug><![CDATA[%e5%8d%83%e8%91%89%e7%99%ba%e6%af%9b%e3%80%80%e5%8d%83%e8%91%89%e8%82%b2%e6%af%9b%e3%80%80%e8%8b%a5%e3%83%8f%e3%82%b2%e3%80%80%e3%81%a4%e3%82%80%e3%81%98%e3%83%8f%e3%82%b2]]></wp:tag_slug><wp:tag_name><![CDATA[千葉発毛　千葉育毛　若ハゲ　つむじハゲ]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>55</wp:term_id><wp:tag_slug><![CDATA[%e5%8d%83%e8%91%89%e8%82%b2%e6%af%9b%e3%80%80%e5%a5%b3%e6%80%a7%e8%96%84%e6%af%9b%e3%80%80%e3%82%b9%e3%83%bc%e3%83%91%e3%83%bc%e3%82%b9%e3%82%ab%e3%83%ab%e3%83%97]]></wp:tag_slug><wp:tag_name><![CDATA[千葉育毛　女性薄毛　スーパースカルプ]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>115</wp:term_id><wp:tag_slug><![CDATA[%e5%8d%83%e8%91%89%e9%a7%85%e3%80%80%e6%95%b4%e4%bd%93]]></wp:tag_slug><wp:tag_name><![CDATA[千葉駅　整体]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>119</wp:term_id><wp:tag_slug><![CDATA[%e5%8f%a3%e3%82%b3%e3%83%9f]]></wp:tag_slug><wp:tag_name><![CDATA[口コミ]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>52</wp:term_id><wp:tag_slug><![CDATA[%e5%a4%89%e5%bd%a2%e6%80%a7%e8%82%a1%e9%96%a2%e7%af%80%e7%97%87%e3%80%80%e8%84%8a%e6%9f%b1%e7%ae%a1%e7%8b%ad%e7%aa%84%e7%97%87%e3%80%80%e5%81%b4%e5%bc%af%e7%97%87]]></wp:tag_slug><wp:tag_name><![CDATA[変形性股関節症　脊柱管狭窄症　側弯症]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>42</wp:term_id><wp:tag_slug><![CDATA[%e5%a5%b3%e6%80%a7%e3%81%ae%e6%8a%9c%e3%81%91%e6%af%9b%e5%af%be%e7%ad%96]]></wp:tag_slug><wp:tag_name><![CDATA[女性の抜け毛対策]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>113</wp:term_id><wp:tag_slug><![CDATA[%e5%a7%bf%e5%8b%a2%e6%94%b9%e5%96%84]]></wp:tag_slug><wp:tag_name><![CDATA[姿勢改善]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>79</wp:term_id><wp:tag_slug><![CDATA[%e5%af%9d%e9%81%95%e3%81%88]]></wp:tag_slug><wp:tag_name><![CDATA[寝違え]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>45</wp:term_id><wp:tag_slug><![CDATA[%e5%af%9d%e9%81%95%e3%81%88%e3%80%80%e8%82%a9%e3%81%93%e3%82%8a%e3%80%80%e8%85%b0%e7%97%9b%e3%80%80%e3%81%8e%e3%81%a3%e3%81%8f%e3%82%8a%e8%85%b0]]></wp:tag_slug><wp:tag_name><![CDATA[寝違え　肩こり　腰痛　ぎっくり腰]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>101</wp:term_id><wp:tag_slug><![CDATA[%e5%b8%82%e5%8e%9f%e5%b8%82%e7%99%ba%e6%af%9b]]></wp:tag_slug><wp:tag_name><![CDATA[市原市発毛]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>102</wp:term_id><wp:tag_slug><![CDATA[%e5%b8%82%e5%8e%9f%e5%b8%82%e8%82%b2%e6%af%9b]]></wp:tag_slug><wp:tag_name><![CDATA[市原市育毛]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>117</wp:term_id><wp:tag_slug><![CDATA[%e6%95%b4%e4%bd%93]]></wp:tag_slug><wp:tag_name><![CDATA[整体]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>34</wp:term_id><wp:tag_slug><![CDATA[%e6%95%b4%e4%bd%93%e3%82%b5%e3%83%ad%e3%83%b3ciel]]></wp:tag_slug><wp:tag_name><![CDATA[整体サロンCiel]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>56</wp:term_id><wp:tag_slug><![CDATA[%e6%95%b4%e4%bd%93%e3%82%b5%e3%83%ad%e3%83%b3ciel%e3%80%80%e3%83%91%e3%83%bc%e3%82%bd%e3%83%8a%e3%83%ab%e3%83%88%e3%83%ac%e3%83%bc%e3%83%8b%e3%83%b3%e3%82%b0]]></wp:tag_slug><wp:tag_name><![CDATA[整体サロンCiel　パーソナルトレーニング]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>134</wp:term_id><wp:tag_slug><![CDATA[%e6%95%b4%e4%bd%93%e9%99%a2]]></wp:tag_slug><wp:tag_name><![CDATA[整体院]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>114</wp:term_id><wp:tag_slug><![CDATA[%e7%8c%ab%e8%83%8c]]></wp:tag_slug><wp:tag_name><![CDATA[猫背]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>78</wp:term_id><wp:tag_slug><![CDATA[%e8%82%a9%e3%81%93%e3%82%8a]]></wp:tag_slug><wp:tag_name><![CDATA[肩こり]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>51</wp:term_id><wp:tag_slug><![CDATA[%e8%82%a9%e3%81%93%e3%82%8a%e3%80%80%e8%85%b0%e7%97%9b%e3%80%80%e8%82%a1%e9%96%a2%e7%af%80%e7%97%9b%e3%80%80%e5%a4%89%e5%bd%a2%e6%80%a7%e8%86%9d%e9%96%a2%e7%af%80%e7%97%87]]></wp:tag_slug><wp:tag_name><![CDATA[肩こり　腰痛　股関節痛　変形性膝関節症]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>20</wp:term_id><wp:tag_slug><![CDATA[%e8%84%b3%e6%b4%97%e6%b5%84]]></wp:tag_slug><wp:tag_name><![CDATA[脳洗浄.]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>27</wp:term_id><wp:tag_slug><![CDATA[%e8%84%b3%e6%b4%97%e6%b5%84%e5%8d%83%e8%91%89]]></wp:tag_slug><wp:tag_name><![CDATA[脳洗浄千葉]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>77</wp:term_id><wp:tag_slug><![CDATA[%e8%85%b0%e7%97%9b]]></wp:tag_slug><wp:tag_name><![CDATA[腰痛]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>67</wp:term_id><wp:tag_slug><![CDATA[%e8%86%9d%e7%97%9b%e3%80%80%e8%82%a1%e9%96%a2%e7%af%80%e7%97%9b%e3%80%80%e8%98%87%e6%88%91%e6%95%b4%e4%bd%93%e3%80%80%e5%8d%83%e8%91%89%e6%95%b4%e4%bd%93]]></wp:tag_slug><wp:tag_name><![CDATA[膝痛　股関節痛　蘇我整体　千葉整体]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>72</wp:term_id><wp:tag_slug><![CDATA[%e8%8a%b1%e7%b2%89%e7%97%87%e3%80%80%e8%98%87%e6%88%91-%e6%95%b4%e4%bd%93%e9%99%a2%e3%80%80%e8%98%87%e6%88%91-%e6%95%b4%e4%bd%93%e3%80%80%e5%8d%83%e8%91%89%e5%b8%82-%e6%95%b4%e4%bd%93%e9%99%a2]]></wp:tag_slug><wp:tag_name><![CDATA[花粉症　蘇我 整体院　蘇我 整体　千葉市 整体院　腰痛　肩こり　寝違え　股関節　膝に痛み　背中の痛み　足がつる]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>63</wp:term_id><wp:tag_slug><![CDATA[%e8%8b%a5%e3%83%8f%e3%82%b2%e3%80%80%e3%81%a4%e3%82%80%e3%81%98%e3%83%8f%e3%82%b2]]></wp:tag_slug><wp:tag_name><![CDATA[若ハゲ　つむじハゲ]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>104</wp:term_id><wp:tag_slug><![CDATA[%e8%98%87%e6%88%91]]></wp:tag_slug><wp:tag_name><![CDATA[蘇我]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>74</wp:term_id><wp:tag_slug><![CDATA[%e8%98%87%e6%88%91-%e3%82%b9%e3%83%88%e3%83%ac%e3%83%bc%e3%83%88%e3%83%8d%e3%83%83%e3%82%af%e3%80%80%e5%81%b4%e5%bc%af%e7%97%87%e6%94%b9%e5%96%84%e3%80%80v%ef%bd%89%ef%bd%8d%e7%99%82%e6%b3%95]]></wp:tag_slug><wp:tag_name><![CDATA[蘇我 ストレートネック　側弯症改善　VＩＭ療法]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>100</wp:term_id><wp:tag_slug><![CDATA[%e8%98%87%e6%88%91-%e3%83%9e%e3%83%83%e3%82%b5%e3%83%bc%e3%82%b8]]></wp:tag_slug><wp:tag_name><![CDATA[蘇我 マッサージ]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>99</wp:term_id><wp:tag_slug><![CDATA[%e8%98%87%e6%88%91-%e4%ba%94%e5%8d%81%e8%82%a9]]></wp:tag_slug><wp:tag_name><![CDATA[蘇我 五十肩]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>36</wp:term_id><wp:tag_slug><![CDATA[%e8%98%87%e6%88%91-%e6%95%b4%e4%bd%93%e3%80%80%e8%98%87%e6%88%91-%e3%81%8a%e3%81%99%e3%81%99%e3%82%81]]></wp:tag_slug><wp:tag_name><![CDATA[蘇我 整体　蘇我 おすすめ]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>37</wp:term_id><wp:tag_slug><![CDATA[%e8%98%87%e6%88%91-%e6%95%b4%e4%bd%93%e3%80%80%e8%98%87%e6%88%91-%e3%82%aa%e3%82%b9%e3%82%b9%e3%83%a1%e6%95%b4%e4%bd%93%e3%80%80%e8%98%87%e6%88%91-%e4%ba%ba%e6%b0%97%e6%95%b4%e4%bd%93%e3%80%80]]></wp:tag_slug><wp:tag_name><![CDATA[蘇我 整体　蘇我 オススメ整体　蘇我 人気整体　蘇我 駅近整体]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>35</wp:term_id><wp:tag_slug><![CDATA[%e8%98%87%e6%88%91-%e6%95%b4%e4%bd%93%e8%98%87%e6%88%91-%e3%81%8a%e3%81%99%e3%81%99%e3%82%81%e6%95%b4%e4%bd%93]]></wp:tag_slug><wp:tag_name><![CDATA[蘇我 整体蘇我 おすすめ整体]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>98</wp:term_id><wp:tag_slug><![CDATA[%e8%98%87%e6%88%91-%e6%95%b4%e4%bd%93%e9%99%a2]]></wp:tag_slug><wp:tag_name><![CDATA[蘇我 整体院]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>103</wp:term_id><wp:tag_slug><![CDATA[%e8%98%87%e6%88%91-%e6%95%b4%e4%bd%93%e9%99%a2%e3%80%80%e8%98%87%e6%88%91-%e3%83%9e%e3%83%83%e3%82%b5%e3%83%bc%e3%82%b8]]></wp:tag_slug><wp:tag_name><![CDATA[蘇我 整体院　蘇我 マッサージ]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>73</wp:term_id><wp:tag_slug><![CDATA[%e8%98%87%e6%88%91-%e8%85%b0%e7%97%9b%e3%80%80%e8%98%87%e6%88%91-%e3%82%b9%e3%83%88%e3%83%ac%e3%83%83%e3%83%81%e3%80%80%e8%98%87%e6%88%91-%e3%83%91%e3%83%bc%e3%82%bd%e3%83%8a%e3%83%ab%e3%83%88]]></wp:tag_slug><wp:tag_name><![CDATA[蘇我 腰痛　蘇我 ストレッチ　蘇我 パーソナルトレーニング]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>144</wp:term_id><wp:tag_slug><![CDATA[%e8%98%87%e6%88%91%e3%80%80%e3%82%b9%e3%83%9d%e3%83%bc%e3%83%84%e6%95%b4%e4%bd%93]]></wp:tag_slug><wp:tag_name><![CDATA[蘇我　スポーツ整体]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>121</wp:term_id><wp:tag_slug><![CDATA[%e8%98%87%e6%88%91%e3%80%80%e6%95%b4%e4%bd%93%e3%80%80%e3%83%9e%e3%83%83%e3%82%b5%e3%83%bc%e3%82%b8]]></wp:tag_slug><wp:tag_name><![CDATA[蘇我　整体　マッサージ]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>143</wp:term_id><wp:tag_slug><![CDATA[%e8%98%87%e6%88%91%e3%80%80%e8%82%a9%e3%81%93%e3%82%8a]]></wp:tag_slug><wp:tag_name><![CDATA[蘇我　肩こり]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>142</wp:term_id><wp:tag_slug><![CDATA[%e8%98%87%e6%88%91%e3%80%80%e8%85%b0%e7%97%9b]]></wp:tag_slug><wp:tag_name><![CDATA[蘇我　腰痛]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>69</wp:term_id><wp:tag_slug><![CDATA[%e8%98%87%e6%88%91%e3%83%98%e3%83%83%e3%83%89%e3%82%b9%e3%83%91]]></wp:tag_slug><wp:tag_name><![CDATA[蘇我ヘッドスパ]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>58</wp:term_id><wp:tag_slug><![CDATA[%e8%98%87%e6%88%91%e3%83%aa%e3%83%8f%e3%83%93%e3%83%aa%e6%95%b4%e4%bd%93%e3%80%80%e8%98%87%e6%88%91%e3%83%91%e3%83%bc%e3%82%bd%e3%83%8a%e3%83%ab%e3%83%88%e3%83%ac%e3%83%bc%e3%83%8b%e3%83%b3%e3%82%b0]]></wp:tag_slug><wp:tag_name><![CDATA[蘇我リハビリ整体　蘇我パーソナルトレーニング]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>49</wp:term_id><wp:tag_slug><![CDATA[%e8%98%87%e6%88%91%e4%ba%ba%e6%b0%97%e6%95%b4%e4%bd%93%e3%80%80%e3%83%91%e3%83%bc%e3%82%bd%e3%83%8a%e3%83%ab%e3%83%88%e3%83%ac%e3%83%bc%e3%83%8b%e3%83%b3%e3%82%b0]]></wp:tag_slug><wp:tag_name><![CDATA[蘇我人気整体　パーソナルトレーニング]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>16</wp:term_id><wp:tag_slug><![CDATA[%e8%98%87%e6%88%91%e6%95%b4%e4%bd%93]]></wp:tag_slug><wp:tag_name><![CDATA[蘇我整体]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>141</wp:term_id><wp:tag_slug><![CDATA[%e8%98%87%e6%88%91%e6%95%b4%e4%bd%93%e3%80%80%e3%83%9e%e3%83%83%e3%82%b5%e3%83%bc%e3%82%b8]]></wp:tag_slug><wp:tag_name><![CDATA[蘇我整体　マッサージ]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>59</wp:term_id><wp:tag_slug><![CDATA[%e8%98%87%e6%88%91%e6%95%b4%e4%bd%93%e3%80%80%e6%95%b4%e4%bd%93%e8%98%87%e6%88%91%e3%80%80%e8%98%87%e6%88%91%e6%95%b4%e4%bd%93%e9%99%a2%e3%80%80%e8%98%87%e6%88%91%e3%82%b9%e3%83%9d%e3%83%bc%e3%83%84]]></wp:tag_slug><wp:tag_name><![CDATA[蘇我整体　整体蘇我　蘇我整体院　蘇我スポーツ整体]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>47</wp:term_id><wp:tag_slug><![CDATA[%e8%98%87%e6%88%91%e6%95%b4%e4%bd%93%e3%80%80%e8%98%87%e6%88%91-%e6%95%b4%e4%bd%93%e3%80%80%e8%98%87%e6%88%91%e6%95%b4%e4%bd%93%e9%99%a2]]></wp:tag_slug><wp:tag_name><![CDATA[蘇我整体　蘇我 整体　蘇我整体院]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>116</wp:term_id><wp:tag_slug><![CDATA[%e8%98%87%e6%88%91%e9%a7%85]]></wp:tag_slug><wp:tag_name><![CDATA[蘇我駅]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>110</wp:term_id><wp:tag_slug><![CDATA[%e8%98%87%e6%88%91%e9%a7%85%e3%80%80%e6%95%b4%e4%bd%93]]></wp:tag_slug><wp:tag_name><![CDATA[蘇我駅　整体]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>44</wp:term_id><wp:tag_slug><![CDATA[%e8%98%87%e6%88%91%e9%a7%85%e6%95%b4%e4%bd%93%e3%80%80%e5%8d%83%e8%91%89%e6%95%b4%e4%bd%93%e3%80%80%e5%b8%82%e5%8e%9f%e5%b8%82%e6%95%b4%e4%bd%93]]></wp:tag_slug><wp:tag_name><![CDATA[蘇我駅整体　千葉整体　市原市整体]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>124</wp:term_id><wp:tag_slug><![CDATA[%e8%98%87%e6%88%91%e9%a7%85%e8%a5%bf%e5%8f%a3]]></wp:tag_slug><wp:tag_name><![CDATA[蘇我駅西口]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>38</wp:term_id><wp:tag_slug><![CDATA[%e8%98%87%e6%88%91%e9%a7%85%e8%bf%91%e6%95%b4%e4%bd%93%e3%80%80%e8%98%87%e6%88%91%e9%a7%85%e8%bf%91%e3%83%91%e3%83%bc%e3%82%bd%e3%83%8a%e3%83%ab%e3%83%88%e3%83%ac%e3%83%bc%e3%83%8b%e3%83%b3%e3%82%b0]]></wp:tag_slug><wp:tag_name><![CDATA[蘇我駅近整体　蘇我駅近パーソナルトレーニング]]></wp:tag_name></wp:tag><wp:tag><wp:term_id>21</wp:term_id><wp:tag_slug><![CDATA[%e9%99%b6%e8%82%8c%e3%83%88%e3%83%aa%e3%83%bc%e3%83%88%e3%83%a1%e3%83%b3%e3%83%88]]></wp:tag_slug><wp:tag_name><![CDATA[陶肌トリートメント]]></wp:tag_name></wp:tag>
+<item><title><![CDATA[IMG_20211028_094938351]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/wp-content/uploads/2021/10/IMG_20211028_094938351.jpg</guid><content:encoded><![CDATA[]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>600</wp:post_id><wp:post_date>2021-10-01 00:10:00</wp:post_date><wp:post_date_gmt>2021-10-01 00:10:00</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[media-600]]></wp:post_name><wp:status>inherit</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>attachment</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><wp:attachment_url><![CDATA[https://salonciel-chiba.com/wp-content/uploads/2021/10/IMG_20211028_094938351.jpg]]></wp:attachment_url></item>
+<item><title><![CDATA[WIN_20220310_16_46_49_Pro-scaled]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/wp-content/uploads/2022/03/WIN_20220310_16_46_49_Pro-scaled.jpg</guid><content:encoded><![CDATA[]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>662</wp:post_id><wp:post_date>2022-03-01 00:11:02</wp:post_date><wp:post_date_gmt>2022-03-01 00:11:02</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[media-662]]></wp:post_name><wp:status>inherit</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>attachment</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><wp:attachment_url><![CDATA[https://salonciel-chiba.com/wp-content/uploads/2022/03/WIN_20220310_16_46_49_Pro-scaled.jpg]]></wp:attachment_url></item>
+<item><title><![CDATA[img_3454]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/wp-content/uploads/2022/04/img_3454.jpg</guid><content:encoded><![CDATA[]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>759</wp:post_id><wp:post_date>2022-04-01 00:12:39</wp:post_date><wp:post_date_gmt>2022-04-01 00:12:39</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[media-759]]></wp:post_name><wp:status>inherit</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>attachment</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><wp:attachment_url><![CDATA[https://salonciel-chiba.com/wp-content/uploads/2022/04/img_3454.jpg]]></wp:attachment_url></item>
+<item><title><![CDATA[img_3454-1]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/wp-content/uploads/2022/04/img_3454-1.jpg</guid><content:encoded><![CDATA[]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>763</wp:post_id><wp:post_date>2022-04-01 00:12:43</wp:post_date><wp:post_date_gmt>2022-04-01 00:12:43</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[media-763]]></wp:post_name><wp:status>inherit</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>attachment</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><wp:attachment_url><![CDATA[https://salonciel-chiba.com/wp-content/uploads/2022/04/img_3454-1.jpg]]></wp:attachment_url></item>
+<item><title><![CDATA[img_3868]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/wp-content/uploads/2022/05/img_3868.jpg</guid><content:encoded><![CDATA[]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>791</wp:post_id><wp:post_date>2022-05-01 00:13:11</wp:post_date><wp:post_date_gmt>2022-05-01 00:13:11</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[media-791]]></wp:post_name><wp:status>inherit</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>attachment</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><wp:attachment_url><![CDATA[https://salonciel-chiba.com/wp-content/uploads/2022/05/img_3868.jpg]]></wp:attachment_url></item>
+<item><title><![CDATA[QR_seitaisaito]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/wp-content/uploads/2022/08/QR_seitaisaito.png</guid><content:encoded><![CDATA[]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>837</wp:post_id><wp:post_date>2022-08-01 00:13:57</wp:post_date><wp:post_date_gmt>2022-08-01 00:13:57</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[media-837]]></wp:post_name><wp:status>inherit</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>attachment</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><wp:attachment_url><![CDATA[https://salonciel-chiba.com/wp-content/uploads/2022/08/QR_seitaisaito.png]]></wp:attachment_url></item>
+<item><title><![CDATA[屈曲]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/wp-content/uploads/2022/11/屈曲.jpg</guid><content:encoded><![CDATA[]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>873</wp:post_id><wp:post_date>2022-11-01 00:14:33</wp:post_date><wp:post_date_gmt>2022-11-01 00:14:33</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[media-873]]></wp:post_name><wp:status>inherit</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>attachment</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><wp:attachment_url><![CDATA[https://salonciel-chiba.com/wp-content/uploads/2022/11/屈曲.jpg]]></wp:attachment_url></item>
+<item><title><![CDATA[首傾げ]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/wp-content/uploads/2022/11/首傾げ.png</guid><content:encoded><![CDATA[]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>874</wp:post_id><wp:post_date>2022-11-01 00:14:34</wp:post_date><wp:post_date_gmt>2022-11-01 00:14:34</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[media-874]]></wp:post_name><wp:status>inherit</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>attachment</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><wp:attachment_url><![CDATA[https://salonciel-chiba.com/wp-content/uploads/2022/11/首傾げ.png]]></wp:attachment_url></item>
+<item><title><![CDATA[回旋]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/wp-content/uploads/2022/11/回旋.jpg</guid><content:encoded><![CDATA[]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>875</wp:post_id><wp:post_date>2022-11-01 00:14:35</wp:post_date><wp:post_date_gmt>2022-11-01 00:14:35</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[media-875]]></wp:post_name><wp:status>inherit</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>attachment</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><wp:attachment_url><![CDATA[https://salonciel-chiba.com/wp-content/uploads/2022/11/回旋.jpg]]></wp:attachment_url></item>
+<item><title><![CDATA[once.pro1_]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/wp-content/uploads/2022/12/once.pro1_.jpg</guid><content:encoded><![CDATA[]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>899</wp:post_id><wp:post_date>2022-12-01 00:14:59</wp:post_date><wp:post_date_gmt>2022-12-01 00:14:59</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[media-899]]></wp:post_name><wp:status>inherit</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>attachment</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><wp:attachment_url><![CDATA[https://salonciel-chiba.com/wp-content/uploads/2022/12/once.pro1_.jpg]]></wp:attachment_url></item>
+<item><title><![CDATA[once.pro9_]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/wp-content/uploads/2022/12/once.pro9_.jpg</guid><content:encoded><![CDATA[]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>900</wp:post_id><wp:post_date>2022-12-01 00:15:00</wp:post_date><wp:post_date_gmt>2022-12-01 00:15:00</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[media-900]]></wp:post_name><wp:status>inherit</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>attachment</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><wp:attachment_url><![CDATA[https://salonciel-chiba.com/wp-content/uploads/2022/12/once.pro9_.jpg]]></wp:attachment_url></item>
+<item><title><![CDATA[once.pro3_]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/wp-content/uploads/2022/12/once.pro3_.jpg</guid><content:encoded><![CDATA[]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>901</wp:post_id><wp:post_date>2022-12-01 00:15:01</wp:post_date><wp:post_date_gmt>2022-12-01 00:15:01</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[media-901]]></wp:post_name><wp:status>inherit</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>attachment</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><wp:attachment_url><![CDATA[https://salonciel-chiba.com/wp-content/uploads/2022/12/once.pro3_.jpg]]></wp:attachment_url></item>
+<item><title><![CDATA[once.pro6_]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/wp-content/uploads/2022/12/once.pro6_.jpg</guid><content:encoded><![CDATA[]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>902</wp:post_id><wp:post_date>2022-12-01 00:15:02</wp:post_date><wp:post_date_gmt>2022-12-01 00:15:02</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[media-902]]></wp:post_name><wp:status>inherit</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>attachment</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><wp:attachment_url><![CDATA[https://salonciel-chiba.com/wp-content/uploads/2022/12/once.pro6_.jpg]]></wp:attachment_url></item>
+<item><title><![CDATA[once.pro7_]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/wp-content/uploads/2022/12/once.pro7_.jpg</guid><content:encoded><![CDATA[]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>903</wp:post_id><wp:post_date>2022-12-01 00:15:03</wp:post_date><wp:post_date_gmt>2022-12-01 00:15:03</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[media-903]]></wp:post_name><wp:status>inherit</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>attachment</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><wp:attachment_url><![CDATA[https://salonciel-chiba.com/wp-content/uploads/2022/12/once.pro7_.jpg]]></wp:attachment_url></item>
+<item><title><![CDATA[once.pro8_]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/wp-content/uploads/2022/12/once.pro8_.jpg</guid><content:encoded><![CDATA[]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>904</wp:post_id><wp:post_date>2022-12-01 00:15:04</wp:post_date><wp:post_date_gmt>2022-12-01 00:15:04</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[media-904]]></wp:post_name><wp:status>inherit</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>attachment</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><wp:attachment_url><![CDATA[https://salonciel-chiba.com/wp-content/uploads/2022/12/once.pro8_.jpg]]></wp:attachment_url></item>
+<item><title><![CDATA[once.pro4_]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/wp-content/uploads/2022/12/once.pro4_.jpg</guid><content:encoded><![CDATA[]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>905</wp:post_id><wp:post_date>2022-12-01 00:15:05</wp:post_date><wp:post_date_gmt>2022-12-01 00:15:05</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[media-905]]></wp:post_name><wp:status>inherit</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>attachment</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><wp:attachment_url><![CDATA[https://salonciel-chiba.com/wp-content/uploads/2022/12/once.pro4_.jpg]]></wp:attachment_url></item>
+<item><title><![CDATA[solt835]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/wp-content/uploads/2022/12/solt835.jpg</guid><content:encoded><![CDATA[]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>915</wp:post_id><wp:post_date>2022-12-01 00:15:15</wp:post_date><wp:post_date_gmt>2022-12-01 00:15:15</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[media-915]]></wp:post_name><wp:status>inherit</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>attachment</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><wp:attachment_url><![CDATA[https://salonciel-chiba.com/wp-content/uploads/2022/12/solt835.jpg]]></wp:attachment_url></item>
+<item><title><![CDATA[Screenshot_20210605_084147]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/wp-content/uploads/2023/02/Screenshot_20210605_084147.jpg</guid><content:encoded><![CDATA[]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>1012</wp:post_id><wp:post_date>2023-02-01 00:16:52</wp:post_date><wp:post_date_gmt>2023-02-01 00:16:52</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[media-1012]]></wp:post_name><wp:status>inherit</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>attachment</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><wp:attachment_url><![CDATA[https://salonciel-chiba.com/wp-content/uploads/2023/02/Screenshot_20210605_084147.jpg]]></wp:attachment_url></item>
+<item><title><![CDATA[1689148692363]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/wp-content/uploads/2023/07/1689148692363.jpg</guid><content:encoded><![CDATA[]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>1122</wp:post_id><wp:post_date>2023-07-01 00:18:42</wp:post_date><wp:post_date_gmt>2023-07-01 00:18:42</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[media-1122]]></wp:post_name><wp:status>inherit</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>attachment</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><wp:attachment_url><![CDATA[https://salonciel-chiba.com/wp-content/uploads/2023/07/1689148692363.jpg]]></wp:attachment_url></item>
+<item><title><![CDATA[img_2022]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/wp-content/uploads/2023/09/img_2022.jpg</guid><content:encoded><![CDATA[]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>1159</wp:post_id><wp:post_date>2023-09-01 00:19:19</wp:post_date><wp:post_date_gmt>2023-09-01 00:19:19</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[media-1159]]></wp:post_name><wp:status>inherit</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>attachment</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><wp:attachment_url><![CDATA[https://salonciel-chiba.com/wp-content/uploads/2023/09/img_2022.jpg]]></wp:attachment_url></item>
+<item><title><![CDATA[img_2022-1]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/wp-content/uploads/2023/09/img_2022-1.jpg</guid><content:encoded><![CDATA[]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>1162</wp:post_id><wp:post_date>2023-09-01 00:19:22</wp:post_date><wp:post_date_gmt>2023-09-01 00:19:22</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[media-1162]]></wp:post_name><wp:status>inherit</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>attachment</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><wp:attachment_url><![CDATA[https://salonciel-chiba.com/wp-content/uploads/2023/09/img_2022-1.jpg]]></wp:attachment_url></item>
+<item><title><![CDATA[IMG_20231021_1121121512]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/wp-content/uploads/2023/10/IMG_20231021_1121121512.jpg</guid><content:encoded><![CDATA[]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>1208</wp:post_id><wp:post_date>2023-10-01 00:20:08</wp:post_date><wp:post_date_gmt>2023-10-01 00:20:08</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[media-1208]]></wp:post_name><wp:status>inherit</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>attachment</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><wp:attachment_url><![CDATA[https://salonciel-chiba.com/wp-content/uploads/2023/10/IMG_20231021_1121121512.jpg]]></wp:attachment_url></item>
+<item><title><![CDATA[94192899-2e9d-497e-adf3-d557fad017b8-1]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/wp-content/uploads/2024/01/94192899-2e9d-497e-adf3-d557fad017b8-1.png</guid><content:encoded><![CDATA[]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>1257</wp:post_id><wp:post_date>2024-01-01 00:20:57</wp:post_date><wp:post_date_gmt>2024-01-01 00:20:57</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[media-1257]]></wp:post_name><wp:status>inherit</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>attachment</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><wp:attachment_url><![CDATA[https://salonciel-chiba.com/wp-content/uploads/2024/01/94192899-2e9d-497e-adf3-d557fad017b8-1.png]]></wp:attachment_url></item>
+<item><title><![CDATA[94192899-2e9d-497e-adf3-d557fad017b8-2-1]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/wp-content/uploads/2024/01/94192899-2e9d-497e-adf3-d557fad017b8-2-1.png</guid><content:encoded><![CDATA[]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>1258</wp:post_id><wp:post_date>2024-01-01 00:20:58</wp:post_date><wp:post_date_gmt>2024-01-01 00:20:58</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[media-1258]]></wp:post_name><wp:status>inherit</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>attachment</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><wp:attachment_url><![CDATA[https://salonciel-chiba.com/wp-content/uploads/2024/01/94192899-2e9d-497e-adf3-d557fad017b8-2-1.png]]></wp:attachment_url></item>
+<item><title><![CDATA[FE88FF87-2898-41B6-9134-75C179963BEA-scaled]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/wp-content/uploads/2024/09/FE88FF87-2898-41B6-9134-75C179963BEA-scaled.jpg</guid><content:encoded><![CDATA[]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>1424</wp:post_id><wp:post_date>2024-09-01 00:23:44</wp:post_date><wp:post_date_gmt>2024-09-01 00:23:44</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[media-1424]]></wp:post_name><wp:status>inherit</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>attachment</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><wp:attachment_url><![CDATA[https://salonciel-chiba.com/wp-content/uploads/2024/09/FE88FF87-2898-41B6-9134-75C179963BEA-scaled.jpg]]></wp:attachment_url></item>
+<item><title><![CDATA[thumbnail_img_main]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/wp-content/uploads/2025/08/thumbnail_img_main.jpg</guid><content:encoded><![CDATA[]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>1530</wp:post_id><wp:post_date>2025-08-01 00:25:30</wp:post_date><wp:post_date_gmt>2025-08-01 00:25:30</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[media-1530]]></wp:post_name><wp:status>inherit</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>attachment</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><wp:attachment_url><![CDATA[https://salonciel-chiba.com/wp-content/uploads/2025/08/thumbnail_img_main.jpg]]></wp:attachment_url></item>
+<item><title><![CDATA[thumbnail_img_end]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/wp-content/uploads/2025/08/thumbnail_img_end.png</guid><content:encoded><![CDATA[]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>1531</wp:post_id><wp:post_date>2025-08-01 00:25:31</wp:post_date><wp:post_date_gmt>2025-08-01 00:25:31</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[media-1531]]></wp:post_name><wp:status>inherit</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>attachment</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><wp:attachment_url><![CDATA[https://salonciel-chiba.com/wp-content/uploads/2025/08/thumbnail_img_end.png]]></wp:attachment_url></item>
+<item><title><![CDATA[554]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/wp-content/uploads/2026/09/554.jpg</guid><content:encoded><![CDATA[]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>1579</wp:post_id><wp:post_date>2026-09-01 00:26:19</wp:post_date><wp:post_date_gmt>2026-09-01 00:26:19</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[media-1579]]></wp:post_name><wp:status>inherit</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>attachment</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><wp:attachment_url><![CDATA[https://salonciel-chiba.com/wp-content/uploads/2026/09/554.jpg]]></wp:attachment_url></item>
+<item><title><![CDATA[ちゃんと呼吸してますか？]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/?p=557</guid><content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>蘇我駅前整体のSalon Ciel.Chibaです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>普段あまり気にしたことがない呼吸ですが、呼吸は生きていくために最も重要な作業です。 二酸化炭素と酸素の交換作業をする肺は自分では膨らんだり縮んだり出来ません。なので吸ったり吐いたりは肺ではなく横隔膜や肋間筋、小胸筋、前鋸筋、斜角筋、胸鎖乳突筋などなどで動かしてもらっているんです。 当然胸郭（肋骨）の動きも大切になります。 当店では施術の際に胸郭の動きや横隔膜の動きなどもチェックしていきますので、日頃から疲れやすいとか、夜なかなか寝れないなど不調でお困りの方は一度当店にお越しください。</p>
+<!-- /wp:paragraph -->]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>557</wp:post_id><wp:post_date>2021-09-01 11:59:39</wp:post_date><wp:post_date_gmt>2021-09-01 02:59:39</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[post-557]]></wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>post</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><category domain="category" nicename="all"><![CDATA[ブログ一覧]]></category><category domain="category" nicename="%e6%95%b4%e4%bd%93"><![CDATA[整体]]></category></item>
+<item><title><![CDATA[空気清浄機]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/?p=599</guid><content:encoded><![CDATA[<!-- wp:paragraph -->
+<p><strong>エアドッグは高性能ですよー(^-^)</strong>　宣伝ではありません(^-^;</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>毎朝窓を開けて掃除機をかけていますが、窓を開けてしばらくするとモニターの数値が５０とかに跳ね上がります。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>殺虫剤にいたっては２５０とかになります(+_+)　それも離れたところで使っているのに(+_+)</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>掃除が終わり、窓を閉めて３０分もしないうちにモニターの数値は一桁に下がります(^-^)</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>外の空気は意外と汚れているんですねー</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>当店ではきれいな空気でお客様をお迎えしています。コロナ対策もバッチリですので安心してご来店ください。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<figure class="wp-block-image size-large"><img width="768" height="1024" src="https://salonciel-chiba.com/wp-content/uploads/2021/10/IMG_20211028_094938351.jpg" alt="" class="wp-image-600" /><figcaption>今の数値は７です(^-^;</figcaption></figure>
+<!-- /wp:html -->]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>599</wp:post_id><wp:post_date>2021-10-28 10:25:11</wp:post_date><wp:post_date_gmt>2021-10-28 01:25:11</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[post-599]]></wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>post</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><category domain="category" nicename="all"><![CDATA[ブログ一覧]]></category></item>
+<item><title><![CDATA[薄毛の原因は髪の毛の太さかも？]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/?p=656</guid><content:encoded><![CDATA[<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size"><strong>あなたの毛髪の太さは何ミリ？</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>スーパースカルプ千葉そが店　店長の藤田です。　発毛技能士、毛髪診断士、健康管理士、整体師です。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>最近髪の毛が薄くなってきたとお悩みの方！ 実は抜け毛が原因ではなく髪の毛の太さが細くなっていませんか？</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>日本人の髪の毛の太さは平均は0.07～0.08mm です。　0.06mm未満は軟毛、0.04mm未満はうぶ毛に分類されます。　髪の毛は通常一日に40本から70本抜けると言われていますから、それほど抜け毛が気にならない方は髪の毛が軟毛化しているかも？　髪の毛が細くなると本数は同じでも薄く見えますから。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>髪の毛は三層構造で出来ており、ちょうど海苔巻きのような構造になっています。　分かりやすく説明すると、一番内側の具の部分がメデュラ、ご飯の部分がコルテックス、海苔の部分がキューティクルです。　髪の毛の太さを決めるのがご飯の部分のコルテックスとなります。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>薄毛の原因はいろいろありますが、頭皮が青白い人は炎症も起きていませんし血流も良い状態だと考えられます。それでも細くなってきているのであれば食生活や生活習慣に問題ありかも知れません。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>また頭皮の色が黄色みをおびていたり茶色っぽくなっていたなら血流が悪くなっているので注意が必要です！　赤くなっていれば何らかの原因で炎症が起きていると思われます。　髪の毛も野菜や植物と一緒で栄養が無ければ丈夫に育ちません。　すなわち土壌となる血液に髪の毛を育てるだけの栄養分があること！細胞に酸素や栄養を届ける血液が根っことなる毛母細胞にちゃんと届いていることが大切になります。　ちゃんと栄養を届けて太巻きにしていきたいですね。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>それと毛母細胞に繋がる毛細血管がゴースト血管になってしまうと細胞自体が死滅してしまうのでそーなる前に対策を考えましょう。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>スーパースカルプ千葉そが店では頭皮のチェックや髪の毛の太さも無料で診断いたします。その他生活習慣なども含めてアドバイスいたしますのでお気軽にご相談ください。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<figure class="wp-block-image size-large is-resized"><img src="https://salonciel-chiba.com/wp-content/uploads/2022/03/WIN_20220310_16_46_49_Pro-scaled.jpg" alt="" class="wp-image-662" width="389" height="218" /></figure>
+<!-- /wp:html -->
+
+<!-- wp:paragraph -->
+<p>スーパースカルプお試し体験ではカーボン光線での血流アップやマイクロジェットでの頭皮洗浄、頭皮マッサージも行います。頭皮マイクロスコープ診断と髪の毛の太さも同時にチェックいたしますので髪の毛でお悩みの方は是非ご利用ください。</p>
+<!-- /wp:paragraph -->]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>656</wp:post_id><wp:post_date>2022-03-05 16:32:05</wp:post_date><wp:post_date_gmt>2022-03-05 07:32:05</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[post-656]]></wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>post</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><category domain="category" nicename="all"><![CDATA[ブログ一覧]]></category></item>
+<item><title><![CDATA[スーパースカルプ千葉そが店]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/?p=734</guid><content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>スーパースカルプ発毛センターでは、全国のサロンを対象に一定の期間に通われた1000名の発毛状況をリサーチしたところ、98.7％のお客様が発毛を実感されたという実績データがあります。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>「発毛を実感」とは、目に見えないような細かい発毛ではなく、髪の量が増え見た目や手触りの変化を得られたということを指します。</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>では、なぜこのような発毛効果を高い確率で得られるのか？</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>それには長年の研究による「抜け毛を止める」「頭皮環境を整える」「発毛のきっかけを作る」「発毛した毛を育てる」の４つからなる独自の発毛プロセスが関係しています。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>１、抜け毛を止める</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>薄毛が進行中の場合は、必ず成長しきっていない細くて短い髪がたくさん抜け落ちます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>まずは、この異常脱毛を食い止めなければ発毛ケアのスタートラインには立つことができません。そのため抜け毛を止めることは薄毛改善の第一歩と言えます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>より早く異常脱毛を止めるためには、まずは正しい方法でのシャンプーなどの頭皮ケアや、ブラッシングやドライヤーなどのヘアケアの見直しが大切です。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>スーパースカルプ発毛センターではご契約当日からご自宅でのケア方法をお伝えし、お客様に実践していただいております。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>そして通い始めはできるだけ短いスパンで定期的な施術を行うことで、まずは早期に異常脱毛を食い止めます！</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>２、頭皮環境を整える</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>スーパースカルプでは特許マイクロジェットにより導管を作ります。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>ＳＳＪＥＴ</strong><br>頭皮の正常なターンオーバーを妨げる古い角質、皮脂角栓、<br>老廃物、シリコンやポリマー剤などの被膜を除去していきます。<br>～マイクロジェット噴流～<br>「育毛剤（栄養）の通り道 ”導管” を作り出す」<br>確実に育毛剤が毛乳頭に届くようにしていきます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>３、発毛させる</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>発毛と育毛の違い・・・ご存じでしょうか？</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>発毛とは、脱毛している毛穴から新しい新毛を生やす事を意味します。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>通常、頭頂部は毛穴から2本以上の髪が生えているものなのですが、薄毛で頭皮が透けて露出している方は、1本だけになっているか、重度の場合はか細い毛が1本だけ産毛の様に生えているだけという状態になっています。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>傾向として、脱毛期間（薄毛歴）が10年以上や20年など長い方ほど、発毛させるまでに時間がかかることが多いです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>逆に1～2年の脱毛歴で頭皮環境や生活習慣のベースが良い方は、1回～2回の施術で発毛が始まるケースも珍しくありません。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>そして目には見えにくい新毛ですが、スーパースカルプ発毛センターではマイクロスコープを使って頭皮をよく観察し、この発毛の状況を鮮明にお客様にお見せすることができます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>４、発毛した毛を育てる</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>実は発毛させただけでは見た目は変わらず、薄毛の改善とは言えないのです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>なぜなら発毛した毛はその後のケアをしなければ、5ミリほどの産毛のような長さで成長が止まってしまうからです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>毛周期（ヘアサイクル）の改善</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>見た目の薄毛を改善するためには、発毛させただけでは文字通り「不毛」に終わります。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>ミノキシジル、プロペシアなどの飲み薬による薄毛治療をするも、こういったように産毛の発毛にとどまり実感を得られなかったという方からの相談も多いのが現状です。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>つまり発毛させたその後、育毛を促して長さと太さを増していく「毛周期の改善」が薄毛を改善するうえで最も重要と言えます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>スーパースカルプ発毛センターでは「抜け毛を止める」「発毛させる」「育毛する」「髪を維持させる」という流れでヘアサイクルを復活させ、見た目の薄毛の改善を行っています。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>すべてはお客様の笑顔のために。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>これからも発毛技術の進化のために精進して参ります。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><a href="https://super-scalp.com/jisseki/man/"><br></a></p>
+<!-- /wp:paragraph -->]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>734</wp:post_id><wp:post_date>2022-04-15 14:38:56</wp:post_date><wp:post_date_gmt>2022-04-15 05:38:56</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[post-734]]></wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>post</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><category domain="category" nicename="all"><![CDATA[ブログ一覧]]></category></item>
+<item><title><![CDATA[脳洗浄が気になる！]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/?p=760</guid><content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>こんにちは！宇田川です。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>脳洗浄ってびっくりするメニュー名ってなに？なんで小顔になるの？寝つきが良くなるの？気になるけど名前が…</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>初めましてのお客様によく聞かれます（笑）</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>まず脳洗浄とは</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>PARAFUSE.(2016年に活動を開始、女性自立を目的としたセラピストグループ)が生み出した技術です。どなたにでも安心してご利用いただける全身への手技によるサービスのことを「脳洗浄®︎」といいます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>PARAFUSE.のPARAは、PARADISE(楽園)から、FUSE.は(導火線)から名付けられています。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>すべてのお客様に全身を優しく、そして頭部を丁寧かつ独自の手技によるアプローチで。またセラピストがリラックスした状態で施術することを大切な基本とすることも特徴の一つとし、心身のネガティブをお客様の期待以上にポジティブに変えることを可能にしたこれまでにない施術です。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>なぜ小顔になるの？その日だけなんじゃないの？</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>頭蓋骨の骨と骨の間には縫合があります。筋肉が硬いと骨は引っ張られズレの原因となります。脳洗浄では凝り固まった筋肉を和らげ、縫合のズレを戻し、縫合の間に溜まった老廃物を流していきます。(頭皮が1mmたるむと、お顔が1cmもたるむそうです。)すると本来の動きができるようになり、小顔へと戻っていきます。最初の4回は定期的に行うことで悪い状態への後戻りを防ぎ、本来の姿へと定着していきます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>デジタル社会の現代では、ただ過ごしているだけでも大量の情報を取得してしまい、脳疲労として蓄積していきます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>気になっている顔のむくみ、顔の大きさ、たるみ、ほうれい線などはすべて脳疲労から来ているものかもしれません。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>とても気持ちがよく眠っている間に綺麗になれちゃう！そんな施術が脳洗浄になります。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<figure class="wp-block-image size-large"><img width="1170" height="1159" src="https://salonciel-chiba.com/wp-content/uploads/2022/04/img_3454-1.jpg" alt="" class="wp-image-763" /></figure>
+<!-- /wp:html -->
+
+<!-- wp:paragraph -->
+<p>次回は自律神経調整もできるの？について、お話しさせていただきます＾＾</p>
+<!-- /wp:paragraph -->]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>760</wp:post_id><wp:post_date>2022-04-21 11:05:21</wp:post_date><wp:post_date_gmt>2022-04-21 02:05:21</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[post-760]]></wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>post</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><category domain="category" nicename="beauty-blog"><![CDATA[美容]]></category><category domain="post_tag" nicename="%e5%8d%83%e8%91%89%e5%b8%82%e3%82%a8%e3%82%b9%e3%83%86"><![CDATA[千葉市エステ.]]></category><category domain="post_tag" nicename="%e8%84%b3%e6%b4%97%e6%b5%84"><![CDATA[脳洗浄.]]></category><category domain="post_tag" nicename="%e9%99%b6%e8%82%8c%e3%83%88%e3%83%aa%e3%83%bc%e3%83%88%e3%83%a1%e3%83%b3%e3%83%88"><![CDATA[陶肌トリートメント]]></category><wp:postmeta><wp:meta_key>_thumbnail_id</wp:meta_key><wp:meta_value><![CDATA[759]]></wp:meta_value></wp:postmeta></item>
+<item><title><![CDATA[ヘッドスパと脳洗浄]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/?p=789</guid><content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>こんにちは♪宇田川です。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>今回はBeauty Salon Ciel.Chibaで行っている<strong>脳洗浄って結局ヘッドスパとなにが違うの？</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>と思われてる方へ、少しご説明させていただきます！</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>ヘッドスパとは、頭皮のクレンジングを行なったり、マッサージによる血行促進を目的としています。</strong>クリームやオイルを使用するため、毛穴を綺麗にし、髪に栄養を与えることで、髪を健やかに保つ効果が期待できます！</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>一方脳洗浄は、脳疲労の軽減を目的としています。</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>施術では脚から始まり頭、顔、デコルテ、腕と全身をほぐしていきます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>頭を触るお時間が多いため、ヘッドスパのように感じることもありますが、全身の筋肉の緊張をゆるめ、かつ頭の老廃物を流していくトリートメントです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>そのためヘッドスパは主に頭皮や髪の毛の環境を整える、脳洗浄は脳疲労をとり、自律神経を整える役割があるとお考えいただければと思います！</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>それぞれに良いところがありますので、その時の目的に合わせて選んでいただくと良いかと♪</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>そして最近は<strong>男性のご新規様</strong>がとても増えております！なかなか男性が行きやすいサロンがなく、困ってましたとおっしゃっていただけることも(^^)当サロンは、男性の方でもご来店可能です。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>脳疲労が軽減されると、日々のパフォーマンスもアップします♪</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>いつも頑張っている自分へのご褒美に、ぜひ一度脳洗浄を受けてみてください♪</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<figure class="wp-block-image size-large"><img width="1280" height="1280" src="https://salonciel-chiba.com/wp-content/uploads/2022/05/img_3868.jpg" alt="" class="wp-image-791" /></figure>
+<!-- /wp:html -->]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>789</wp:post_id><wp:post_date>2022-05-18 11:38:44</wp:post_date><wp:post_date_gmt>2022-05-18 02:38:44</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[post-789]]></wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>post</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><category domain="category" nicename="beauty-blog"><![CDATA[美容]]></category><category domain="post_tag" nicename="revi"><![CDATA[REVI]]></category><category domain="post_tag" nicename="%e3%82%a2%e3%83%ad%e3%83%9e%e3%82%aa%e3%82%a4%e3%83%ab"><![CDATA[アロマオイル]]></category><category domain="post_tag" nicename="%e3%83%8f%e3%83%bc%e3%83%96%e3%83%94%e3%83%bc%e3%83%aa%e3%83%b3%e3%82%b0"><![CDATA[ハーブピーリング.]]></category><category domain="post_tag" nicename="%e3%83%98%e3%83%83%e3%83%89%e3%82%b9%e3%83%91"><![CDATA[ヘッドスパ]]></category><category domain="post_tag" nicename="%e5%8d%83%e8%91%89%e5%b8%82%e3%82%a8%e3%82%b9%e3%83%86"><![CDATA[千葉市エステ.]]></category><category domain="post_tag" nicename="%e8%84%b3%e6%b4%97%e6%b5%84"><![CDATA[脳洗浄.]]></category><category domain="post_tag" nicename="%e9%99%b6%e8%82%8c%e3%83%88%e3%83%aa%e3%83%bc%e3%83%88%e3%83%a1%e3%83%b3%e3%83%88"><![CDATA[陶肌トリートメント]]></category></item>
+<item><title><![CDATA[怪我をしない体づくりをしましょう]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/?p=799</guid><content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>プロから社会人アスリート、部活動をしている学生まで対応しています。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>凝り固まった筋肉を一度リセットしてからボディーバランスを整え体を繋げていきます、こうして整えていくと怪我をしない体になっていきます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>小学生など筋肉が未発達なお子様に一番大切なのはバランス能力です。　バランスディスクやバランスボールを使ってボディーバランスを向上させていきます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>この能力は大人になってからでは身に付きません。幼少期から身に着いている人はプロになったときに大きな差となりますから、将来プロを目指す方は必須となります。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>興味のある方は連絡お待ちしています。</p>
+<!-- /wp:paragraph -->]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>799</wp:post_id><wp:post_date>2022-06-20 11:25:49</wp:post_date><wp:post_date_gmt>2022-06-20 02:25:49</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[post-799]]></wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>post</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><category domain="category" nicename="all"><![CDATA[ブログ一覧]]></category></item>
+<item><title><![CDATA[整体師検索サイト]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/?p=836</guid><content:encoded><![CDATA[<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size"><strong>こんにちは。Salon Ciel.Chibaの藤田です。</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>今日は全国の整体師を検索できるサイトを紹介します。　整体に行きたいけど、どこに行ったらいいかわからず悩んでいませんか？</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>そんな方にお勧めのサイトが<strong>「整体師検索サイト」</strong>です。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>まずはサイトに訪問して都道府県を選ぶと近くの整体院がでてきます。　そこから整体師の特徴やお店の雰囲気などをみて予約すれば安心ですよね。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>当店もサイトから千葉県で検索していただくと出てきます(^-^)</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>ここから覗いてみてください　⇊</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<figure class="wp-block-image size-full is-resized"><img src="https://salonciel-chiba.com/wp-content/uploads/2022/08/QR_seitaisaito.png" alt="" class="wp-image-837" width="346" height="346" /></figure>
+<!-- /wp:html -->]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>836</wp:post_id><wp:post_date>2022-08-31 18:01:19</wp:post_date><wp:post_date_gmt>2022-08-31 09:01:19</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[post-836]]></wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>post</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><category domain="category" nicename="all"><![CDATA[ブログ一覧]]></category></item>
+<item><title><![CDATA[首の痛み　　Salon Ciel.Chiba]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/?p=872</guid><content:encoded><![CDATA[<!-- wp:html -->
+<p class="has-white-background-color has-background has-medium-font-size wp-block-paragraph">こんにちは！　整体サロンCielの藤田です。</p>
+<!-- /wp:html -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">今日は首の痛みや詰まりについてです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">当店の整体を予約される多くの方が首、肩こりで辛い思いをしています。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">首が痛くなってしまう原因は姿勢の悪さがほとんどです。むち打ちなど外部からの衝撃で首などの筋肉に大きな負担がかかることでの痛みはごく一部の方だけです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">原因を探す前に首の動きについて考えてみましょう。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">首の動きは３つの動きが複合しています。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<p class="has-light-green-cyan-background-color has-background has-medium-font-size wp-block-paragraph"><strong>１．屈曲、伸展</strong></p>
+<!-- /wp:html -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">下を向いたり、上を向いたりです</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<figure class="wp-block-image size-full is-resized"><img width="350" height="350" src="https://salonciel-chiba.com/wp-content/uploads/2022/11/屈曲.jpg" alt="" class="wp-image-873" style="width:150px;height:150px" /></figure>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<p class="has-light-green-cyan-background-color has-background has-medium-font-size wp-block-paragraph"><strong>２．側屈</strong></p>
+<!-- /wp:html -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">首をかしげる動きです</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<figure class="wp-block-image size-large is-resized"><img width="1024" height="1024" src="https://salonciel-chiba.com/wp-content/uploads/2022/11/首傾げ.png" alt="" class="wp-image-874" style="width:143px;height:143px" /></figure>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<p class="has-light-green-cyan-background-color has-background has-medium-font-size wp-block-paragraph"><strong>３．回旋</strong></p>
+<!-- /wp:html -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">右を向いたり、左を向いたり</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<figure class="wp-block-image size-full"><img width="154" height="154" src="https://salonciel-chiba.com/wp-content/uploads/2022/11/回旋.jpg" alt="" class="wp-image-875" /></figure>
+<!-- /wp:html -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">この３つの動きが複合されて、いろいろな動きが出来るようになっています。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">ある動き、例えば右を向いたときが痛くて左を向いたときは痛くないとか、下を向いたときに痛くて上は平気とか、人それぞれ症状は違いますが痛いのはその動きに関与している筋肉の緊張がほとんどです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">ではその筋肉はなぜ緊張してしまったのでしょう。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">同じ姿勢で何時間も仕事していたり、勉強していたり、ゲームかも知れません。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">そう、同じ姿勢で身体をじーっとして体を動かさないと筋肉は緊張してしまうのです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">同じ姿勢でいると体はどんどん固まっていきます。　寝違えなども同じです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">骨の話になりますが、頭蓋骨の下は首の骨（頸椎）、その下が背中の骨（胸椎）、その下が腰の骨（腰椎）、その下が骨盤と繋がる骨（仙椎）と名称は違いますが、全部一つに繋がっているのはご存じでしょう。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">普段は背骨と言っている骨は重力に耐えたりジャンプに耐えたり出来るよう湾曲しています。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">これを生理湾曲といいますが、横から見るとS字カーブを描いています。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">真後ろからみてS字を描いていたら側弯症となります。正常だとほぼ真っすぐです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">背骨は正常だと真横から見たときはきれいなS字を描いています。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">極端な反り腰や背中がまるまる円背も日頃の悪い姿勢からバランスを取るためにそうなってしまっている場合が多いです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">首の話に戻りますが、首の筋肉もバランスが悪いと片方だけ使いっぱなしの状態になったりします。ですが首の筋肉の緊張だけ取って痛みが和らいでも、背骨がちゃんと動ける状態でないとすぐに痛み出します。首、背中、腰と場所は違いますが、首から仙骨までは繋がっていますから部分的に良くしてもダメなことはわかると思います。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">まず首の痛みを解消する前に背中の動きを作ってあげないといけないわけです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">整体サロンCielの整体は全身を繋げていくキネマティックチェーンも使っていきます。体がバラバラな状態だと、その代償としてどこかに負担がかかり犠牲となった所が痛み出すわけです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">体の筋肉がお互いに助け合いバランスよく使っていれば、部分的な不調は無くなっていきます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">なのでまずは背骨の動きをちゃんと作ってから、首の緊張を取りたいですね。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">背骨も首と同じ、屈曲、伸展、側屈、回旋の動きをしますから、日頃から背骨の体操をしたあと体を繋げておけば不調知らずになると思います。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">整体サロンCielでは、自宅での簡単な運動もお伝えしていますので、自宅メンテナンスで使っていただいております。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">自分で改善出来ない不調でお困りなら、当店の整体をオススメします。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">当店の整体料金は、他店様と比べて低価格にしてありますので、気になる方はどうぞご連絡ください。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">今回は首の話でしたが、腰や股関節、膝でも同じことが起きていますから、体の繋がりは大切ですよ。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">#首コリ　#肩こり　#背中の痛み　#腰痛　#股関節痛　#膝の痛み</p>
+<!-- /wp:paragraph -->]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>872</wp:post_id><wp:post_date>2022-11-11 11:53:04</wp:post_date><wp:post_date_gmt>2022-11-11 02:53:04</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[post-872]]></wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>post</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><category domain="category" nicename="all"><![CDATA[ブログ一覧]]></category><category domain="category" nicename="%e6%95%b4%e4%bd%93"><![CDATA[整体]]></category><category domain="category" nicename="elbowwrist"><![CDATA[肘・手首の痛み]]></category><category domain="category" nicename="hipjoint"><![CDATA[股関節の痛み]]></category><category domain="category" nicename="waistback"><![CDATA[腰痛・背中の痛み]]></category><category domain="category" nicename="kneessprain"><![CDATA[膝の痛み・捻挫]]></category><category domain="category" nicename="neckshoulder"><![CDATA[首・肩の痛み]]></category><category domain="post_tag" nicename="%e3%83%aa%e3%83%8f%e3%83%93%e3%83%aa%e6%95%b4%e4%bd%93%e3%80%80%e3%83%91%e3%83%bc%e3%82%bd%e3%83%8a%e3%83%ab%e3%83%88%e3%83%ac%e3%83%bc%e3%83%8b%e3%83%b3%e3%82%b0"><![CDATA[リハビリ整体　パーソナルトレーニング]]></category><category domain="post_tag" nicename="%e8%98%87%e6%88%91%e6%95%b4%e4%bd%93%e3%80%80%e6%95%b4%e4%bd%93%e8%98%87%e6%88%91%e3%80%80%e8%98%87%e6%88%91%e6%95%b4%e4%bd%93%e9%99%a2%e3%80%80%e8%98%87%e6%88%91%e3%82%b9%e3%83%9d%e3%83%bc%e3%83%84"><![CDATA[蘇我整体　整体蘇我　蘇我整体院　蘇我スポーツ整体]]></category></item>
+<item><title><![CDATA[薄毛でお悩みの方にぜひ使ってほしいEMS Care Pro]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/?p=898</guid><content:encoded><![CDATA[<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size"><strong>スーパースカルプ千葉そが店</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">最近、頭皮が透けて見えるようになったきたとか、髪の毛がなかなか伸びないとか、首や顔のたるみが気になるとお悩みの方に頭皮からフェイシャル、そして全身にも使えるトータル美容ブラシを紹介します。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">以前のEMS Careがバージョンアップして新発売されたのが、EMS Care Pro です。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<figure class="wp-block-image size-large is-resized"><img src="https://salonciel-chiba.com/wp-content/uploads/2022/12/once.pro1_.jpg" alt="" class="wp-image-899" width="497" height="705" /></figure>
+<!-- /wp:html -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">今回新発売されたProは防水使用（IPX5)でお風呂でも使えるようになりました。　※完全防水ではありません。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">機能としては独自開発のEMSで低周波、中周波を組み合わせた独自の周波パターンで、皮膚下から筋肉を効果的に刺激し、リフトケアします。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<figure class="wp-block-image size-large is-resized"><img src="https://salonciel-chiba.com/wp-content/uploads/2022/12/once.pro9_.jpg" alt="" class="wp-image-900" width="833" height="479" /></figure>
+<!-- /wp:html -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">独自開発のDポレーションは電気パルスで一時的に皮膚に微細な隙間を開き、美容成分や発毛剤の奥深くへの浸透を促します。　パックの上からでも使用可です。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<figure class="wp-block-image size-large is-resized"><img src="https://salonciel-chiba.com/wp-content/uploads/2022/12/once.pro3_.jpg" alt="" class="wp-image-901" width="839" height="479" /></figure>
+<!-- /wp:html -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">目元ケアはデリケートな目もとに合わせた微弱電流で、温めながらやさしくケアします。筋肉を鍛え目元の印象をアップ。バスルームでの使用もオススメです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<figure class="wp-block-image size-large is-resized"><img src="https://salonciel-chiba.com/wp-content/uploads/2022/12/once.pro6_.jpg" alt="" class="wp-image-902" width="838" height="468" /></figure>
+<!-- /wp:html -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">本体に専用カートリッジが付いているので普段お使いの美容液や化粧水、育毛剤などを入れて使用することで、ポレーションモードでの美容成分の浸透をサポートします。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<figure class="wp-block-image size-large is-resized"><img src="https://salonciel-chiba.com/wp-content/uploads/2022/12/once.pro7_.jpg" alt="" class="wp-image-903" width="839" height="475" /></figure>
+<!-- /wp:html -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">温熱ピン搭載！　電極ピンに温熱機能を搭載していますので、心地よい使用感で温めながらケアをサポートします。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<figure class="wp-block-image size-large is-resized"><img src="https://salonciel-chiba.com/wp-content/uploads/2022/12/once.pro8_.jpg" alt="" class="wp-image-904" width="835" height="489" /></figure>
+<!-- /wp:html -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">赤色&amp;青色LEDで滞った流れをスムーズに！　二色のLEDを頭皮やお肌にあてることで、異なる光の効果で健やかな肌へ整えます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<figure class="wp-block-image size-large is-resized"><img src="https://salonciel-chiba.com/wp-content/uploads/2022/12/once.pro4_.jpg" alt="" class="wp-image-905" width="829" height="477" /></figure>
+<!-- /wp:html -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">これだけの機能が搭載されている機種でこの価格はお買い得だと思います。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">特におすすめの機能はエレクトロポレーションです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">ふだん使っている育毛剤、発毛剤にも使えるということ！その浸透率はイオン導入の約２０倍！</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">発毛技能士としてポレーション機能は外せません！特に内服薬に抵抗のある方にはオススメしたい機能です。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">使い方も、例えば奥さんや彼女はフェイシャルやボディーで、旦那さんや彼氏は気になる頭皮にと使い方はいろいろ選べます。　一家に一台あればサロンクオリティーのエステ体験が手に入ります。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">気になる方は下のサイトをクリックしてみてください。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size"><a href="https://shop-order.net/lp?u=stafoncproht3939">https://shop-order.net/lp?u=stafoncproht3939</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">またSalon Ciel.Chibaでは店頭販売に限り１２月３０日まで、特別価格10,000円引きの77,780円で購入できます、店頭販売希望の方はご連絡ください。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"large"} -->
+<p class="has-large-font-size">スーパースカルプ千葉そが店はSalon Ciel.Chiba内にございます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>#発毛　#育毛　#ポレーション　#EMS　#フェイシャル　#スーパースカルプ</p>
+<!-- /wp:paragraph -->]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>898</wp:post_id><wp:post_date>2022-12-18 14:43:11</wp:post_date><wp:post_date_gmt>2022-12-18 05:43:11</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[post-898]]></wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>post</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><category domain="category" nicename="all"><![CDATA[ブログ一覧]]></category><category domain="category" nicename="hairgrowth"><![CDATA[発毛]]></category></item>
+<item><title><![CDATA[心と体にしみる塩]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/?p=914</guid><content:encoded><![CDATA[<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size"><strong>Salon Ciel.Chiba</strong>　<strong>スーパースカルプ千葉そが店</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">当店ではネットショッピングでも人気の「心と体にしみる塩」の店頭販売もしています。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">体の調子がなんとなく悪いのはミネラル不足が原因かもしれません。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">日頃から皆さんが気にしているカロリーは糖質、脂質、たんぱく質のことです。カロリーばかりに気を取られ、ビタミンやミネラルのことはあまり気にしていないかもしれませんね。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">そもそも今の時代はビタミンやミネラルが不足しがちな食生活になりがちです。コンビニ弁当やジャンク食などついお手軽な食事で済ませてしまいがちですが、ビタミン、ミネラルが不足するとホルモンバランスが崩れたり冷え性や筋肉のこわばりなど色々な不具合がでてくるようです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">昔はお味噌汁を作るにしても、鰹節を削ったり、昆布でダシをとったりとミネラル不足にならないような工夫がされたいました。お手軽なうま味調味料にはミネラルは入っていません。　ビタミンなども野菜多めの食生活で補うことが出来ていましたね。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">今の食事の主流となっている外食や食品に使われている食塩（人工的に作られた塩）には残念ながらミネラル分は入っていません。　塩分摂りすぎというのはこの食塩の摂りすぎなんですね。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">海水から作った天然塩にはミネラル分が入っていますが、製法によりミネラル分が少なくなってしまうこともあるようです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">サロンで販売している「心と体にしみる塩」は中国福建省で昔ながらの製法により一年かけて作られた天日干しの塩になります。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">当然ミネラル分もたっぷり含まれていますし、味もまろやかなで料理の味も一段と美味しくなります。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size"><strong>ちょっとミネラル不足かも？と思われる方にはオススメの塩です。</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<figure class="wp-block-image size-large is-resized"><img src="https://salonciel-chiba.com/wp-content/uploads/2022/12/solt835.jpg" alt="" class="wp-image-915" width="357" height="475" /></figure>
+<!-- /wp:html -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">整体などで当店をご利用されるお客様は送料もかからず、1,620円で店頭販売していますのでネットで買うより安く手にはいりますからどうぞご利用ください。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>#千葉 整体　#蘇我 整体　#天然塩　#千葉 発毛　#蘇我 発毛　#千葉 脱毛　#蘇我 脱毛　#スーパースカルプ</p>
+<!-- /wp:paragraph -->]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>914</wp:post_id><wp:post_date>2022-12-20 18:52:37</wp:post_date><wp:post_date_gmt>2022-12-20 09:52:37</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[post-914]]></wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>post</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><category domain="category" nicename="all"><![CDATA[ブログ一覧]]></category><category domain="category" nicename="hairgrowth"><![CDATA[発毛]]></category><category domain="category" nicename="beauty-blog"><![CDATA[美容]]></category></item>
+<item><title><![CDATA[おうちで ”ゆるトレ”]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/?p=1011</guid><content:encoded><![CDATA[<!-- wp:html -->
+<p class="has-pale-cyan-blue-background-color has-background has-large-font-size wp-block-paragraph">【アクティブに身を守りましょう】</p>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<p class="has-pale-cyan-blue-background-color has-background has-medium-font-size wp-block-paragraph">寒い日が続いていますが、こんな季節こそ体を動かして自己免疫力をアップさせて健康維持しましょう。</p>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<p class="has-pale-cyan-blue-background-color has-background has-medium-font-size wp-block-paragraph">こんにちは。A級VIM体操指導者の藤田です。</p>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<p class="has-pale-cyan-blue-background-color has-background has-medium-font-size wp-block-paragraph">当店でメインに使っているVIM療法ですが、じつは 凄い体操「VIM」という本も出版されています。当店でもVIM体操の指導はしていますが、本を買ったけれどもただのストレッチ本？と思われる方もいます。</p>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<div class="wp-block-image">
+<figure class="aligncenter size-medium is-resized"><img src="https://salonciel-chiba.com/wp-content/uploads/2023/02/Screenshot_20210605_084147.jpg" alt="" class="wp-image-1012" width="324" height="452" /></figure>
+</div>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<p class="has-pale-cyan-blue-background-color has-background has-medium-font-size wp-block-paragraph">ですが、ですが、ちゃんと解説通りに体を動かしていくと何故か体が緩み始めます。原理を知って行うのと、ただ形だけ真似をするのでは効果が変わってしまいます。</p>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<p class="has-pale-cyan-blue-background-color has-background has-medium-font-size wp-block-paragraph">コツは脱力すること！痛くない範囲で行うこと！呼吸を意識すること！などです。</p>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<p class="has-pale-cyan-blue-background-color has-background has-medium-font-size wp-block-paragraph">VIM体操は形にこだわらず、痛みのない場所でリラックスするだけです。そうすると体はどんどん緩みだします。</p>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<p class="has-pale-cyan-blue-background-color has-background has-medium-font-size wp-block-paragraph">この本さえあれば、自分の体は自分でメンテナンス出来るようになりますから興味を持った方は購入してみてください。</p>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<p class="has-pale-cyan-blue-background-color has-background has-medium-font-size wp-block-paragraph">そして買ってみたけどよくわからないという方はA級指導者の私にお任せください。</p>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<p class="has-pale-cyan-blue-background-color has-background has-medium-font-size wp-block-paragraph">ちなみに松岡修造さんの隣に写っている方が私の師匠の松栄勲先生です。サッカー日本代表選手を何人もサポートしていて、ワールドカップ中はカタールに滞在して選手のサポートを行っていました。</p>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<p class="has-pale-cyan-blue-background-color has-background has-medium-font-size wp-block-paragraph">当店の施術も師匠と同じことをやっています。当店のVIM療法に興味を持たれた方は、ホットペッパービューティーからも予約出来ますから是非体験してみてください。</p>
+<!-- /wp:html -->
+
+<!-- wp:paragraph -->
+<p>#蘇我整体　#千葉整体　#腰痛　#肩こり　#首コリ　#捻挫　#股関節痛　#膝痛　#腕の痺れ　#片麻痺</p>
+<!-- /wp:paragraph -->]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>1011</wp:post_id><wp:post_date>2023-02-16 11:46:47</wp:post_date><wp:post_date_gmt>2023-02-16 02:46:47</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[post-1011]]></wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>post</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><category domain="category" nicename="elbowwrist"><![CDATA[肘・手首の痛み]]></category><category domain="category" nicename="hipjoint"><![CDATA[股関節の痛み]]></category><category domain="category" nicename="waistback"><![CDATA[腰痛・背中の痛み]]></category><category domain="category" nicename="kneessprain"><![CDATA[膝の痛み・捻挫]]></category><category domain="category" nicename="neckshoulder"><![CDATA[首・肩の痛み]]></category><category domain="post_tag" nicename="%e8%98%87%e6%88%91%e6%95%b4%e4%bd%93%e3%80%80%e6%95%b4%e4%bd%93%e8%98%87%e6%88%91%e3%80%80%e8%98%87%e6%88%91%e6%95%b4%e4%bd%93%e9%99%a2%e3%80%80%e8%98%87%e6%88%91%e3%82%b9%e3%83%9d%e3%83%bc%e3%83%84"><![CDATA[蘇我整体　整体蘇我　蘇我整体院　蘇我スポーツ整体]]></category></item>
+<item><title><![CDATA[嬉しいお言葉をいただきました]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/?p=1068</guid><content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>整体サロンCiel（Salon Ciel.Chiba内）</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>いつも定期的にメンテナンスで来てくれるお客様は、私が開業した頃から来てくれています&#x1f60a;</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><br>その後は両親、旦那さん、姉弟、子供達と、どんどん紹介が増えて家族ぐるみで当店の整体を利用してくれています。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><br>本当にありがたいことです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><br>最初は当人が明らかに痛みの変化を実感出来たことから始まり、その後九州からお母さんが足の痛みで来店し、知らない間に小走りしていることに驚き、旦那さんも九州から来てくれるようになりました&#x1f642;</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><br>その後は姿勢で悩んでいる子供も診て欲しいとなり、お姉ちゃんにアドバイスすると姿勢がみるみる変わり、履けなかったスカートがユルユルで履けるようになり、すごーく喜んだと！</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><br>それを見ていた弟さんはスノボで脚に痛みが出て辛いので何とかして欲しいと来店し体の使い方を指導するとスノボでの痛みが解消し、痛みなく楽しく滑れるようになリました！とお母さんから言われました。その時ついでにボールの投げ方も指導したのですが、ドッチボールでも効果を発揮出来たようで、俺のボール相手が取れないんだ！と嬉しそうに言っていたと&#x1f60a;</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><br>自分に自信を持つようになり性格まで明るくなったと教えてくれました&#x1f642;</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><br>子供達はスゲ～先生だと言ってますよ！と言われてしまいました&#x1f605;</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><br>本当に救われましたと言われたとき、良かったね、と言える自分も一緒に成長してます&#x1f60a;</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>#整体サロンCiel　#蘇我整体　#蘇我駅整体　#肩こり　#腰痛　#膝痛　#蘇我スポーツ整体</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>#蘇我リハビリ整体</p>
+<!-- /wp:paragraph -->]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>1068</wp:post_id><wp:post_date>2023-04-18 09:28:01</wp:post_date><wp:post_date_gmt>2023-04-18 00:28:01</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[post-1068]]></wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>post</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><category domain="category" nicename="all"><![CDATA[ブログ一覧]]></category><category domain="category" nicename="%e6%95%b4%e4%bd%93"><![CDATA[整体]]></category><category domain="category" nicename="elbowwrist"><![CDATA[肘・手首の痛み]]></category><category domain="category" nicename="hipjoint"><![CDATA[股関節の痛み]]></category><category domain="category" nicename="%e8%84%b3%e6%a2%97%e5%a1%9e"><![CDATA[脳梗塞]]></category><category domain="category" nicename="waistback"><![CDATA[腰痛・背中の痛み]]></category><category domain="category" nicename="kneessprain"><![CDATA[膝の痛み・捻挫]]></category><category domain="category" nicename="neckshoulder"><![CDATA[首・肩の痛み]]></category><category domain="post_tag" nicename="%e6%95%b4%e4%bd%93%e3%82%b5%e3%83%ad%e3%83%b3ciel%e3%80%80%e3%83%91%e3%83%bc%e3%82%bd%e3%83%8a%e3%83%ab%e3%83%88%e3%83%ac%e3%83%bc%e3%83%8b%e3%83%b3%e3%82%b0"><![CDATA[整体サロンCiel　パーソナルトレーニング]]></category><category domain="post_tag" nicename="%e8%98%87%e6%88%91%e6%95%b4%e4%bd%93%e3%80%80%e8%98%87%e6%88%91-%e6%95%b4%e4%bd%93%e3%80%80%e8%98%87%e6%88%91%e6%95%b4%e4%bd%93%e9%99%a2"><![CDATA[蘇我整体　蘇我 整体　蘇我整体院]]></category></item>
+<item><title><![CDATA[パーソナル薄毛診断開催中！]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/?p=1121</guid><content:encoded><![CDATA[<!-- wp:html -->
+<p class="has-pale-cyan-blue-background-color has-background has-medium-font-size wp-block-paragraph">　　　　　　　　<strong>スーパースカルプ千葉そが店</strong></p>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<p class="has-pale-cyan-blue-background-color has-background has-medium-font-size wp-block-paragraph">スーパースカルプチェーンでは初回限定で１対１の薄毛診断を無料で開催中です。</p>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<p class="has-pale-cyan-blue-background-color has-background has-medium-font-size wp-block-paragraph">スーパースカルプ千葉そが店では発毛技能士によるマイクロスコープ診断や毛髪診断士によるマイクロゲージでの毛髪の太さチェックも行います。</p>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<p class="has-pale-cyan-blue-background-color has-background has-medium-font-size wp-block-paragraph">また健康管理士による生活習慣などのアドバイスも無料で行います。</p>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<p class="has-pale-cyan-blue-background-color has-background has-medium-font-size wp-block-paragraph">最近抜け毛が多くなってきたなどお悩みをお持ちの方は、一人で悩まず、まずは発毛のプロにいちど相談してみませんか？</p>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<p class="has-pale-cyan-blue-background-color has-background has-medium-font-size wp-block-paragraph">日頃の体調管理から頭皮、毛髪まで無料で診断いたします。</p>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<figure class="wp-block-image size-large is-resized"><img src="https://salonciel-chiba.com/wp-content/uploads/2023/07/1689148692363.jpg" alt="" class="wp-image-1122" width="706" height="564" /></figure>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<p class="has-pale-cyan-blue-background-color has-background wp-block-paragraph">スーパースカルプ千葉そが店はJR蘇我駅から徒歩１分のビルの５階にございます。</p>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<p class="has-pale-cyan-blue-background-color has-background wp-block-paragraph">広々としたプライベートサロンですから、人目を気にせずご来店いただけます。　お電話お待ちしております。</p>
+<!-- /wp:html -->]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>1121</wp:post_id><wp:post_date>2023-07-18 13:48:47</wp:post_date><wp:post_date_gmt>2023-07-18 04:48:47</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[post-1121]]></wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>post</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><category domain="category" nicename="all"><![CDATA[ブログ一覧]]></category><category domain="category" nicename="hairgrowth"><![CDATA[発毛]]></category><category domain="post_tag" nicename="%e5%8d%83%e8%91%89%e7%99%ba%e6%af%9b%e3%80%80%e5%8d%83%e8%91%89%e8%82%b2%e6%af%9b%e3%80%80%e3%82%b9%e3%83%bc%e3%83%91%e3%83%bc%e3%82%b9%e3%82%ab%e3%83%ab%e3%83%97"><![CDATA[千葉発毛　千葉育毛　スーパースカルプ]]></category></item>
+<item><title><![CDATA[抜け毛の原因]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/?p=1129</guid><content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>スーパースカルプ千葉そが店</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>抜け毛の多い人の原因は、いくつかの懸念が組み合わさって起こることが起こります。以下は一般的な原因です。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>１、遺伝：抜け毛が家族に多い場合、遺伝的な配慮が考えられます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>２、ストレス：過度のストレスは、ホルモンバランスの低下、抜け毛の原因となる　　ことがあります。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>３、栄養不足：不足しているビタミンやミネラルなど、栄養不足が原因で抜け毛が多々あります。環境汚染：環境汚染も抜け毛の原因になることがあります。例えば、紫外線や乾燥、汚染された空気などが挙げられます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>４、病気や薬の副作用：抜け毛は、一部の病気や薬の副作用も起こります。例えば、甲状腺の問題、自己免疫疾患、抗がん剤治療などが挙げられます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>５、髪のケア：髪のケアの方法によっても、抜け毛が起こることがあります。例えば、ブラッシングや洗髪の頻度が多すぎる場合などが挙げられます。また、シャンプーをしっかり洗い流さないと頭皮にシャンプー成分が残り薄毛の原因となることもありますから、温めのお湯で美容室や床屋さんと同じくらいしっかりと洗い流しましょう。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>これらのことが複合的に作用することで、抜け毛が増えることがあります。抜け毛が気になる場合は、医師に相談することも重要です。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>スーパースカルプ千葉そが店は内服薬にはちょっと抵抗があるが、なんとか髪の毛を太くしたい！毛量を増やしたい！と考えている方々に支持されています。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>そんなお悩みをお持ちであれば一度お試し体験でご来店ください。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>ホームページからご予約できますのでどうぞご利用ください。</p>
+<!-- /wp:paragraph -->]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>1129</wp:post_id><wp:post_date>2024-01-17 10:29:20</wp:post_date><wp:post_date_gmt>2024-01-17 01:29:20</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[post-1129]]></wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>post</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><category domain="category" nicename="all"><![CDATA[ブログ一覧]]></category><category domain="category" nicename="hairgrowth"><![CDATA[発毛]]></category><category domain="post_tag" nicename="%e5%8d%83%e8%91%89%e7%99%ba%e6%af%9b%e3%80%80%e5%8d%83%e8%91%89%e8%82%b2%e6%af%9b%e3%80%80%e3%82%b9%e3%83%bc%e3%83%91%e3%83%bc%e3%82%b9%e3%82%ab%e3%83%ab%e3%83%97"><![CDATA[千葉発毛　千葉育毛　スーパースカルプ]]></category></item>
+<item><title><![CDATA[1年前よりも若く美しい肌へ]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/?p=1160</guid><content:encoded><![CDATA[<!-- wp:html -->
+<figure class="wp-block-image size-large"><img width="1024" height="1024" src="https://salonciel-chiba.com/wp-content/uploads/2023/09/img_2022.jpg" class="wp-image-1159" /></figure>
+<!-- /wp:html -->
+
+<!-- wp:paragraph -->
+<p>こんにちは！宇田川です。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>陶肌トリートメント(ハーブピーリング)に通われている60代のお客様。<br>どちらの方が若く見えますか？</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>このお写真上が1年前<br>下が最近のお写真なんです(O_O)！！</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>明らかに今の方がお若く見えます♪</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>なにもケアをしなければ、年齢とともに加齢肌に…<br>陶肌トリートメントでは肌細胞を若く元気にすることで、1年前よりも美しい肌になっていくのです！</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>もうこんな年齢だからって言っていても、心の中では少しでも綺麗でいたいと思うのは女性だからなおさらです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>肌が明るく綺麗だと、それだけで毎日鏡をみる時間が楽しくなります^_^</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>これから歳を重ねても美しくいたい女性に、とってもおすすめのハーブピーリング！<br>オプションのNMNナノフェザーパウダーを追加していただくと、より効果を実感していただけます♪</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>・*・.・*・.・*・.・*・..・*・.・*・.・*・.・*・..・*・.・*・.・<br>Salon　Ciel.Chiba（サロンシエルチバ）<br>陶肌トリートメント/脳洗浄<br>千葉県千葉市中央区今井2-4-7　新月ビル503</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>＃陶肌トリートメント　＃ハーブピーリング　＃千葉陶肌トリートメント　＃千葉ハーブピーリング<br>＃脳洗浄　＃ヘッドスパ　＃千葉脳洗浄　＃千葉ヘッドスパ<br>＃千葉ブライダルエステ　＃ニキビ肌　＃毛穴の開き　＃乾燥肌　＃シミケア　＃エイジングケア<br>＃小顔マッサージ　＃たるみ予防　＃スキンケア紹介　＃ハーブピーリング導入サポート店</p>
+<!-- /wp:paragraph -->]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>1160</wp:post_id><wp:post_date>2023-09-15 14:39:06</wp:post_date><wp:post_date_gmt>2023-09-15 05:39:06</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[post-1160]]></wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>post</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><category domain="category" nicename="beauty-blog"><![CDATA[美容]]></category><category domain="post_tag" nicename="parafuse-%e5%8d%83%e8%91%89"><![CDATA[PARAFUSE.千葉]]></category><category domain="post_tag" nicename="revi"><![CDATA[REVI]]></category><category domain="post_tag" nicename="%e3%83%8f%e3%83%bc%e3%83%96%e3%83%94%e3%83%bc%e3%83%aa%e3%83%b3%e3%82%b0"><![CDATA[ハーブピーリング.]]></category><category domain="post_tag" nicename="%e3%83%98%e3%83%83%e3%83%89%e3%82%b9%e3%83%91"><![CDATA[ヘッドスパ]]></category><category domain="post_tag" nicename="%e3%83%98%e3%83%83%e3%83%89%e3%83%9e%e3%83%83%e3%82%b5%e3%83%bc%e3%82%b8"><![CDATA[ヘッドマッサージ]]></category><category domain="post_tag" nicename="%e5%8d%83%e8%91%89%e5%b8%82%e3%82%a8%e3%82%b9%e3%83%86"><![CDATA[千葉市エステ.]]></category><category domain="post_tag" nicename="%e8%84%b3%e6%b4%97%e6%b5%84"><![CDATA[脳洗浄.]]></category><category domain="post_tag" nicename="%e8%84%b3%e6%b4%97%e6%b5%84%e5%8d%83%e8%91%89"><![CDATA[脳洗浄千葉]]></category><category domain="post_tag" nicename="%e9%99%b6%e8%82%8c%e3%83%88%e3%83%aa%e3%83%bc%e3%83%88%e3%83%a1%e3%83%b3%e3%83%88"><![CDATA[陶肌トリートメント]]></category><wp:postmeta><wp:meta_key>_thumbnail_id</wp:meta_key><wp:meta_value><![CDATA[1162]]></wp:meta_value></wp:postmeta></item>
+<item><title><![CDATA[VIM療法、初回お試しキャンペーン]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/?p=1207</guid><content:encoded><![CDATA[<!-- wp:html -->
+<p class="has-pale-cyan-blue-background-color has-background has-medium-font-size wp-block-paragraph">整体サロンCiel /  整体×パーソナルトレーニング</p>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<p class="has-pale-cyan-blue-background-color has-background has-medium-font-size wp-block-paragraph">今月より蘇我在住の方で肩こり、腰痛など体の不調でお困りの方にVＩＭ療法を知ってもらうためチラシをポスティングしています。</p>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<p class="has-pale-cyan-blue-background-color has-background has-medium-font-size wp-block-paragraph">チラシがまだ届いていない方や蘇我在住ではない方でも、このブログを見てくれた方で新規のお客様に限り、通常６０分６,０００円を１,９８０円で提供しています。</p>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<p class="has-pale-cyan-blue-background-color has-background has-medium-font-size wp-block-paragraph">先着１５名様です！チラシ持参出来ない方はブログを読んだとお伝えください。</p>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<figure class="wp-block-image size-full"><img width="676" height="953" src="https://salonciel-chiba.com/wp-content/uploads/2023/10/IMG_20231021_1121121512.jpg" alt="" class="wp-image-1208" /></figure>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<p class="has-pale-cyan-blue-background-color has-background has-medium-font-size wp-block-paragraph">余談ですが、テニスの望月慎太郎さんは私の師匠のもとでトレーニングを積んでジャパンオープンテニスで現在４強入りしています。</p>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<p class="has-pale-cyan-blue-background-color has-background has-medium-font-size wp-block-paragraph">みなさんも正しい体の使い方を覚えて不調知らずの体を手に入れませんか？</p>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<p class="has-pale-cyan-blue-background-color has-background has-medium-font-size wp-block-paragraph">ご予約お待ちしております。</p>
+<!-- /wp:html -->]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>1207</wp:post_id><wp:post_date>2023-10-21 12:14:35</wp:post_date><wp:post_date_gmt>2023-10-21 03:14:35</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[post-1207]]></wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>post</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><category domain="category" nicename="all"><![CDATA[ブログ一覧]]></category><category domain="category" nicename="%e6%95%b4%e4%bd%93"><![CDATA[整体]]></category><category domain="category" nicename="elbowwrist"><![CDATA[肘・手首の痛み]]></category><category domain="category" nicename="hipjoint"><![CDATA[股関節の痛み]]></category><category domain="category" nicename="waistback"><![CDATA[腰痛・背中の痛み]]></category><category domain="category" nicename="kneessprain"><![CDATA[膝の痛み・捻挫]]></category><category domain="category" nicename="neckshoulder"><![CDATA[首・肩の痛み]]></category><category domain="post_tag" nicename="%e5%8d%83%e8%91%89%e5%b8%82%e6%95%b4%e4%bd%93%e3%80%81%e8%98%87%e6%88%91%e6%95%b4%e4%bd%93%e3%80%81%e5%8d%83%e8%91%89%e3%83%aa%e3%83%8f%e3%83%93%e3%83%aa%e6%95%b4%e4%bd%93%e3%80%81%e8%82%a9%e3%81%93"><![CDATA[千葉市整体、蘇我整体、千葉リハビリ整体、肩こり、腰痛、]]></category></item>
+<item><title><![CDATA[発毛・育毛の施術ってどんなことする？]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/?p=1229</guid><content:encoded><![CDATA[<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">スーパースカルプ千葉そが店</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">近年、薄毛でお悩みの方の年齢がどんどん若年化してきていますね。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">特に男性の若ハゲが多くなっています。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">これは食べ物や睡眠など生活習慣の乱れも関係しているようです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">いわゆるジャンク食をいつも食べている！　発毛、育毛には、ビタミンやミネラル分もちゃんと摂らないと髪の毛だけでなく正常な体を保つことが出来ません。コンビニ食やチェーン店などの食事にはビタミン、ミネラルはほとんど含まれていませんのでどうしても摂取が難しい場合はサプリなどで補いましょう。カロリー計算だけではダメなんです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">睡眠時間が短い人や眠りが浅い人も成長ホルモンが分泌されづらくなるので、体の修復が間に合わなくなってしまいます。体を守るためにも質の良い睡眠を心がけましょう。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">などなどスーパースカルプ千葉そが店では生活習慣も含めてサポートしていますが、肝心の施術も知りたいですよね？</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">スーパースカルプではどんな施術をしているのか簡単に説明します。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">まずは太陽光から有害な波長の光線を取り除いたカーボン光線を頭皮に当てて頭皮の血流を良くしたり、波長振動により細胞を活性化させたりします。紫外線による殺菌効果もあるので頭皮が荒れている人にもオススメです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">その後、特殊技術の高圧マイクロジェット噴流で頭皮や毛穴をきれいに洗浄していきます。これとても気持ちいいです。そして洗浄した毛穴を超音波でさらに毛穴の奥まできれいにして有効成分を浸透しやすくするための導線を作って行きます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">きれいになった毛穴にエレクトロポレーションなど3種類を使い有効成分を導入させていきます。時間をかけて丁寧に導入させていきます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">最後に独自の頭皮や首へのマッサージを行い終了となります。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">どうでしたか？言葉の説明だけではわかりづらいかも知れませんね(^-^;　　　　　当店の施術は約90分です。　気持ちが良すぎて寝てしまう方も多数います。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">気になる方は、お試し体験をどうぞご利用ください。　　　　　　　　　　頭も体もまるでヘッドスパのようにスッキリしますよ。</p>
+<!-- /wp:paragraph -->]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>1229</wp:post_id><wp:post_date>2023-12-01 19:10:48</wp:post_date><wp:post_date_gmt>2023-12-01 10:10:48</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[post-1229]]></wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>post</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><category domain="category" nicename="hairgrowth"><![CDATA[発毛]]></category><category domain="post_tag" nicename="%e3%82%b9%e3%83%bc%e3%83%91%e3%83%bc%e3%82%b9%e3%82%ab%e3%83%ab%e3%83%97%e5%8d%83%e8%91%89%e3%81%9d%e3%81%8c%e5%ba%97"><![CDATA[スーパースカルプ千葉そが店]]></category><category domain="post_tag" nicename="%e5%8d%83%e8%91%89%e5%b8%82aga%e5%af%be%e7%ad%96"><![CDATA[千葉市AGA対策]]></category><category domain="post_tag" nicename="%e5%8d%83%e8%91%89%e5%b8%82%e7%99%ba%e6%af%9b-%e5%b8%82%e5%8e%9f%e5%b8%82%e7%99%ba%e6%af%9b"><![CDATA[千葉市発毛.市原市発毛.]]></category><category domain="post_tag" nicename="%e5%8d%83%e8%91%89%e5%b8%82%e8%96%84%e6%af%9b%e6%b2%bb%e7%99%82"><![CDATA[千葉市薄毛治療]]></category><category domain="post_tag" nicename="%e5%a5%b3%e6%80%a7%e3%81%ae%e6%8a%9c%e3%81%91%e6%af%9b%e5%af%be%e7%ad%96"><![CDATA[女性の抜け毛対策]]></category></item>
+<item><title><![CDATA[2024年も]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/?p=1259</guid><content:encoded><![CDATA[<!-- wp:html -->
+<figure class="wp-block-image size-large"><img width="576" height="1024" src="https://salonciel-chiba.com/wp-content/uploads/2024/01/94192899-2e9d-497e-adf3-d557fad017b8-1.png" class="wp-image-1257" /></figure>
+<!-- /wp:html -->
+
+<!-- wp:paragraph -->
+<p>2024年になり心苦しい出来事が起きてしまいました。<br><strong>『明日は我が身』</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>今あることが当たり前ではないこと。<br>感謝を忘れずに今日を過ごしたいです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>そしてその大切な時間を使い、当サロンへ通ってくださりありがとうございます♪<br>価値ある時間になるよう、さらに知識技術の向上に努めてまいりますので、今年もどうぞよろしくお願いいたします^_^</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>この度の地震により亡くなられた方々のご冥福をお祈りし、ご遺族の皆様にお悔やみを申し上げます。<br>また、被災された皆様に心からお見舞い申し上げます。<br>1日も早い復興をお祈りいたします。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>宇田川</p>
+<!-- /wp:paragraph -->]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>1259</wp:post_id><wp:post_date>2024-01-09 14:59:30</wp:post_date><wp:post_date_gmt>2024-01-09 05:59:30</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[post-1259]]></wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>post</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><category domain="category" nicename="beauty-blog"><![CDATA[美容]]></category><category domain="post_tag" nicename="parafuse-%e5%8d%83%e8%91%89"><![CDATA[PARAFUSE.千葉]]></category><category domain="post_tag" nicename="revi"><![CDATA[REVI]]></category><category domain="post_tag" nicename="%e3%82%a2%e3%83%ad%e3%83%9e%e3%82%aa%e3%82%a4%e3%83%ab"><![CDATA[アロマオイル]]></category><category domain="post_tag" nicename="%e3%83%8f%e3%83%bc%e3%83%96%e3%83%94%e3%83%bc%e3%83%aa%e3%83%b3%e3%82%b0"><![CDATA[ハーブピーリング.]]></category><category domain="post_tag" nicename="%e3%83%98%e3%83%83%e3%83%89%e3%82%b9%e3%83%91"><![CDATA[ヘッドスパ]]></category><category domain="post_tag" nicename="%e3%83%98%e3%83%83%e3%83%89%e3%83%9e%e3%83%83%e3%82%b5%e3%83%bc%e3%82%b8"><![CDATA[ヘッドマッサージ]]></category><category domain="post_tag" nicename="%e5%8d%83%e8%91%89%e5%b8%82%e3%82%a8%e3%82%b9%e3%83%86"><![CDATA[千葉市エステ.]]></category><category domain="post_tag" nicename="%e8%84%b3%e6%b4%97%e6%b5%84"><![CDATA[脳洗浄.]]></category><category domain="post_tag" nicename="%e8%84%b3%e6%b4%97%e6%b5%84%e5%8d%83%e8%91%89"><![CDATA[脳洗浄千葉]]></category><category domain="post_tag" nicename="%e9%99%b6%e8%82%8c%e3%83%88%e3%83%aa%e3%83%bc%e3%83%88%e3%83%a1%e3%83%b3%e3%83%88"><![CDATA[陶肌トリートメント]]></category><wp:postmeta><wp:meta_key>_thumbnail_id</wp:meta_key><wp:meta_value><![CDATA[1258]]></wp:meta_value></wp:postmeta></item>
+<item><title><![CDATA[ゴールデンウイーク期間中の営業日のお知らせ]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/?p=1360</guid><content:encoded><![CDATA[<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">Salon Ciel.Chiba</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>いつも健康と美のトータルサロン Salon ciel.chibaをご利用頂きありがとうございます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>ゴールデンウイーク期間中のお休みは3日、4日を定休日とさせていただきます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>2日（木）は営業しておりますのでどうぞご利用ください。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>4月28日・29日 /5月3日・4日・5日は千葉市蘇我スポーツ公園で開催されます JAPAN JAM 2024 で大変混雑します。お車でお越しの際は前日までにご連絡いただければ1台分はご用意出来ますのでどうぞご利用ください。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>#千葉 整体　#千葉 整体 肩こり　#千葉 整体 腰痛　#千葉 整体 おすすめ　#蘇我 整体</p>
+<!-- /wp:paragraph -->]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>1360</wp:post_id><wp:post_date>2024-04-27 13:04:55</wp:post_date><wp:post_date_gmt>2024-04-27 04:04:55</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[post-1360]]></wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>post</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><category domain="category" nicename="news"><![CDATA[お知らせ]]></category></item>
+<item><title><![CDATA[ミネラル不足で起きること]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/?p=1407</guid><content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Salon Ciel.Chiba</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">こんにちは。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">今日はミネラルについて、特に鉄分について書いてみたいと思います。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">よくコンビニのお弁当やカップラーメンなどに書かれている総カロリーは皆さんもチェックしているのではないでしょうか、カロリーを取りすぎると太るとか病気になりやすいとか言われていますからカロリーは気になると思います。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">カロリー計算は三大栄養素の糖質、脂質、たんぱく質がどれくらい含まれているかで計算されていますが、ここに書かれていないビタミン、ミネラルが実は重要なんです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">これらを含めて五大栄養素といいますが、カロリーばかり気にして肝心なビタミン、ミネラルをないがしろにしてしまっているのが現状ではないでしょうか？</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">ミネラル分の一つ、鉄分は脳内神経伝達物質を作る過程で重要な働きをしています。 体内の鉄が不足すると貧血だけでなくドーパミンやセロトニンなども作れなくなってしまいます。 不安になっても跳ねのける力が出なかったり、楽しくないなど鬱に似た症状が出てしまうこともあるようなので注意しなければいけませんね。　やる気が出ないとか疲れやすいなど なんらかの症状がある方は食事を見直してみるのもいいですね。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">そして皆さんもよくご存じのコラーゲンを作る時にも鉄は使われます。 コラーゲンはタンパク質＋鉄＋ビタミンCで作られます。張りのある肌を作るだけでなく丈夫な血管を作るのにも大切な材料になります。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">その他、鉄欠乏は妊娠にも大きくかかわっていると言われていますから、妊活をしている人や妊娠中の人もタンパク質＋鉄などのミネラル対策をしてみてはいかがでしょうか。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">このブログで気になることがありましたらお気軽にお問合せください。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">『食べ物で治せない病気は医者でも治せない』という言葉を思い出しました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>#蘇我 整体　#蘇我 西口 整体　#鉄分　#妊娠に必要な栄養素　#妊娠中に気を付けること</p>
+<!-- /wp:paragraph -->]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>1407</wp:post_id><wp:post_date>2024-08-07 17:41:59</wp:post_date><wp:post_date_gmt>2024-08-07 08:41:59</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[post-1407]]></wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>post</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><category domain="category" nicename="all"><![CDATA[ブログ一覧]]></category><category domain="category" nicename="%e4%b8%8d%e5%a6%8a%e3%80%80%e5%a6%8a%e5%a8%a0%e4%b8%ad%e3%81%ae%e6%a0%84%e9%a4%8a"><![CDATA[不妊　妊娠中の栄養]]></category></item>
+<item><title><![CDATA[ヘナで髪の毛を太くする]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/?p=1422</guid><content:encoded><![CDATA[<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">スーパースカルプ千葉そが店</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">こんにちは！ スーパースカルプ千葉そが店です。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">きょうは髪の毛が細くなってきて毛量が減った？ と感じている方のためにおススメの商品をご紹介します。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"large"} -->
+<p class="has-large-font-size">それはヘナです！</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">ヘナ？　髪の毛を染めるやつ？　と思いますよね。 そうです！ヘナ染めはみなさんご存じだと思いますが、ヘナ100％の場合はオレンジ色に染まります。　そこにインディゴを混ぜたり重ね塗りするとブラウンになったりします。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">毎回同じ色に染めるにはプロに染めてもらったほうがいいですが、料金が高めになります。 でも自分で染めれば安く染められますから一度チャレンジしてみてはいかがですか？</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">そんなヘナですが、ヘナは染めるだけでなく髪の毛をコーティングしてくれます。 ヘナは白髪にしか染まりませんしヘナだけだと白髪はオレンジに染まります、ですから白髪の方はヘナ染めのあとヘナとインディゴを染めたい色に配合して二度染めすれば、好きな色に染まります。 好きな色といっても通常ピンクやグリーンには染まりませんが。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">そんなヘナですが、髪の毛に元気がないと思っているなら、ヘナの重ね塗りをオススメします。 先ほどヘナは髪の毛をコーティングしてくれると言いましたが、これを最初だけ１週間から10日おきに3回染めるとヘナのコーティングは３重になります。 コーティングは約１ヶ月ほど持続するので、その後は月１でヘナ染めしていれば、コーティングは３重のまま維持されるため、髪の毛も少しだけ太くなるし艶もコシも出てきます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">当店のお客様にもお試しいただいておりますが、髪の毛にコシと艶が出てきて面倒だと思っていたヘナ染めが楽しくなったと言ってくださいました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">ヘナはスーパースカルプで販売しているもので、最高品質のものを提供しておりますが市販のヘナでお試しいただいても問題ありません。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">当店ではオレンジ（ヘナ）、インディゴ、ブラウン（ヘナ＋インディゴ） のほか、髪の毛や頭皮環境を良い状態に保つ、アムラ、ミックスハーブの販売も行っております。　価格も1,000円台から2,000円台で髪の毛が短い人なら数回使用できますからコストパフォーマンスもいいです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">当店での無料診断やお試し体験でご来店の際に、ヘナの正しい使い方などもお伝えしておりますので、どうぞお声がけください。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">※　天然成分のヘナですが、必ずパッチテストを行ってからご使用ください。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">髪の毛にハリやコシがなくなってきたと感じているなら、一度ヘナを試してみてはいかがですか？　ヘナ染が楽しくなると思います。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">それでも満足できなければ、当店のお試し体験を一度受けてみてください。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">食生活から睡眠など髪の毛に良い情報も毛髪診断士、健康管理士の私がカウンセリングさせていただきます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">今日は髪の毛にハリとコシを出してちょっぴり髪の毛も太く出来るヘナを紹介しました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">これからも髪の毛に役立つ情報をどんどんお伝えしていきたいと思いますのでご期待ください。</p>
+<!-- /wp:paragraph -->]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>1422</wp:post_id><wp:post_date>2024-09-06 12:55:09</wp:post_date><wp:post_date_gmt>2024-09-06 03:55:09</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[post-1422]]></wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>post</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><category domain="category" nicename="hairgrowth"><![CDATA[発毛]]></category><category domain="category" nicename="%e8%82%b2%e6%af%9b"><![CDATA[育毛]]></category><category domain="post_tag" nicename="%e3%82%b9%e3%83%bc%e3%83%91%e3%83%bc%e3%82%b9%e3%82%ab%e3%83%ab%e3%83%97%e5%8d%83%e8%91%89%e3%81%9d%e3%81%8c%e5%ba%97"><![CDATA[スーパースカルプ千葉そが店]]></category><category domain="post_tag" nicename="%e5%8d%83%e8%91%89%e5%b8%82aga"><![CDATA[千葉市AGA]]></category><category domain="post_tag" nicename="%e5%8d%83%e8%91%89%e5%b8%82%e7%99%ba%e6%af%9b"><![CDATA[千葉市発毛]]></category><category domain="post_tag" nicename="%e5%8d%83%e8%91%89%e5%b8%82%e8%82%b2%e6%af%9b"><![CDATA[千葉市育毛]]></category><category domain="post_tag" nicename="%e5%8d%83%e8%91%89%e5%b8%82%e8%96%84%e6%af%9b"><![CDATA[千葉市薄毛]]></category><wp:postmeta><wp:meta_key>_thumbnail_id</wp:meta_key><wp:meta_value><![CDATA[1424]]></wp:meta_value></wp:postmeta></item>
+<item><title><![CDATA[インフルエンザ及び新型コロナ感染症の予防対策について]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/?p=1478</guid><content:encoded><![CDATA[<!-- wp:paragraph {"fontSize":"large"} -->
+<p class="has-large-font-size">Salon Ciel.Chiba</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Salon Ciel.Chibaでは各種感染症予防の対策として、アルコール消毒剤を店内の入り口と洗面所など３箇所に設置しています。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>またドアノブやスイッチ類など手を触れる場所の消毒も定期的に行っています。 その他の対策として前のお客様から30分間隔をとって換気を行ったあと次のお客様をお迎えしています。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>施術中はマスク着用で対応させていただきます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Salon Ciel.Chibaでは感染予防対策をしっかり行っておりますので、どうぞ安心してご来店ください。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>肩こりや腰痛などでお困りでしたら、そが西口整体Cielをご利用ください。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>髪の毛のお悩みなら薬を使わないスーパースカルプ千葉そが店をおすすめします。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>皆様のご来店心よりお待ちしております。</p>
+<!-- /wp:paragraph -->]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>1478</wp:post_id><wp:post_date>2025-02-02 14:18:53</wp:post_date><wp:post_date_gmt>2025-02-02 05:18:53</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[post-1478]]></wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>post</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><category domain="category" nicename="news"><![CDATA[お知らせ]]></category><category domain="post_tag" nicename="%e3%81%8a%e3%81%99%e3%81%99%e3%82%81"><![CDATA[おすすめ]]></category><category domain="post_tag" nicename="%e3%83%9e%e3%83%83%e3%82%b5%e3%83%bc%e3%82%b8"><![CDATA[マッサージ]]></category><category domain="post_tag" nicename="%e4%ba%ba%e6%b0%97"><![CDATA[人気]]></category><category domain="post_tag" nicename="%e6%95%b4%e4%bd%93"><![CDATA[整体]]></category><category domain="post_tag" nicename="%e8%98%87%e6%88%91"><![CDATA[蘇我]]></category><category domain="post_tag" nicename="%e8%98%87%e6%88%91%e9%a7%85%e8%a5%bf%e5%8f%a3"><![CDATA[蘇我駅西口]]></category></item>
+<item><title><![CDATA[通路の段差注意について]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/?p=1504</guid><content:encoded><![CDATA[<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size"><strong>そが西口整体Ciel　スーパースカルプ千葉そが店</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>いつもスーパースカルプ千葉そが店ならびに、そが西口整体Cielをご利用頂きありがとうございます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>当店の入っておりますビルでは大規模修繕工事が行われており、５月いっぱいお客様にはご迷惑をお掛けしております。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>工事に伴い５階通路に段差が出来てしまいました。以前は鉄板でスロープを作っていましたが、その鉄板が撤去されたため小さな段差がありますので十分注意くださるようお願いいたします。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>近日中には段差注意のシールを貼る予定でいますが、お足元には十分注意してお越しください。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>蘇我 整体/蘇我 肩こり/蘇我 腰痛/蘇我 マッサージ/千葉 発毛/千葉 育毛/千葉 整体/千葉 肩こり/千葉 マッサージ</p>
+<!-- /wp:paragraph -->]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>1504</wp:post_id><wp:post_date>2025-04-29 10:12:58</wp:post_date><wp:post_date_gmt>2025-04-29 01:12:58</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[post-1504]]></wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>post</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><category domain="category" nicename="salon-ciel-chiba"><![CDATA[Salon Ciel.Chiba]]></category><category domain="category" nicename="%e3%81%9d%e3%81%8c%e8%a5%bf%e5%8f%a3%e6%95%b4%e4%bd%93ciel"><![CDATA[そが西口整体Ciel]]></category><category domain="category" nicename="%e3%82%b8%e3%83%a5%e3%83%8b%e3%82%a2%e8%84%b1%e6%af%9b"><![CDATA[ジュニア脱毛]]></category><category domain="category" nicename="%e3%82%b9%e3%83%9d%e3%83%bc%e3%83%84%e6%95%b4%e4%bd%93"><![CDATA[スポーツ整体]]></category><category domain="category" nicename="%e3%82%b9%e3%83%bc%e3%83%91%e3%83%bc%e3%82%b9%e3%82%ab%e3%83%ab%e3%83%97%e5%8d%83%e8%91%89%e3%81%9d%e3%81%8c%e5%ba%97"><![CDATA[スーパースカルプ千葉そが店]]></category><category domain="category" nicename="%e3%83%91%e3%83%bc%e3%82%bd%e3%83%8a%e3%83%ab%e3%83%88%e3%83%ac%e3%83%bc%e3%83%8b%e3%83%b3%e3%82%b0"><![CDATA[パーソナルトレーニング]]></category><category domain="category" nicename="%e3%83%9e%e3%83%83%e3%82%b5%e3%83%bc%e3%82%b8"><![CDATA[マッサージ]]></category><category domain="category" nicename="%e4%ba%94%e5%8d%81%e8%82%a9"><![CDATA[五十肩]]></category><category domain="category" nicename="%e5%8d%83%e8%91%89-%e7%99%ba%e6%af%9b-%e3%82%b9%e3%83%bc%e3%83%91%e3%83%bc%e3%82%b9%e3%82%ab%e3%83%ab%e3%83%97%e5%8d%83%e8%91%89%e3%81%9d%e3%81%8c%e5%ba%97"><![CDATA[千葉 発毛]]></category><category domain="category" nicename="%e5%8d%83%e8%91%89-%e7%99%ba%e6%af%9b"><![CDATA[千葉 発毛]]></category><category domain="category" nicename="%e5%8d%83%e8%91%89-%e8%82%b2%e6%af%9b"><![CDATA[千葉 育毛]]></category><category domain="category" nicename="news"><![CDATA[お知らせ]]></category><category domain="category" nicename="hairremoval"><![CDATA[男性脱毛]]></category><category domain="category" nicename="hairgrowth"><![CDATA[発毛]]></category><category domain="category" nicename="%e7%ad%8b%e8%86%9c%e3%83%aa%e3%83%aa%e3%83%bc%e3%82%b9"><![CDATA[筋膜リリース]]></category><category domain="category" nicename="elbowwrist"><![CDATA[肘・手首の痛み]]></category><category domain="category" nicename="hipjoint"><![CDATA[股関節の痛み]]></category><category domain="category" nicename="%e8%82%b2%e6%af%9b"><![CDATA[育毛]]></category><category domain="category" nicename="waistback"><![CDATA[腰痛・背中の痛み]]></category><category domain="category" nicename="kneessprain"><![CDATA[膝の痛み・捻挫]]></category><category domain="category" nicename="%e8%98%87%e6%88%91-%e6%95%b4%e4%bd%93"><![CDATA[蘇我 整体]]></category><category domain="category" nicename="%e8%98%87%e6%88%91-%e8%82%a9%e3%81%93%e3%82%8a"><![CDATA[蘇我 肩こり]]></category><category domain="category" nicename="%e8%98%87%e6%88%91-%e8%85%b0%e7%97%9b"><![CDATA[蘇我 腰痛]]></category><category domain="category" nicename="%e8%98%87%e6%88%91%e3%80%80%e3%83%9e%e3%83%83%e3%82%b5%e3%83%bc%e3%82%b8"><![CDATA[蘇我　マッサージ]]></category><category domain="category" nicename="neckshoulder"><![CDATA[首・肩の痛み]]></category><category domain="post_tag" nicename="%e3%82%b9%e3%83%bc%e3%83%91%e3%83%bc%e3%82%b9%e3%82%ab%e3%83%ab%e3%83%97%e5%8d%83%e8%91%89%e3%81%9d%e3%81%8c%e5%ba%97"><![CDATA[スーパースカルプ千葉そが店]]></category></item>
+<item><title><![CDATA[千葉県 キャッシュレス キャンペーン2025]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/?p=1529</guid><content:encoded><![CDATA[<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size"><strong>Salon Ciel.Chib</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>いつも、そが西口整体Ciel、スーパースカルプ千葉そが店をご利用頂きありがとうございます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>当店も参加しております、千葉県キャッシュレスキャンペーン2025ですが、当初の予定より早く終了すると連絡がきましたのでお知らせします。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<div class="wp-block-image">
+<figure class="aligncenter size-full is-resized"><img width="750" height="856" src="https://salonciel-chiba.com/wp-content/uploads/2025/08/thumbnail_img_main.jpg" alt="" class="wp-image-1530" style="width:339px;height:auto" /></figure>
+</div>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<div class="wp-block-image">
+<figure class="aligncenter size-large is-resized"><img width="1024" height="701" src="https://salonciel-chiba.com/wp-content/uploads/2025/08/thumbnail_img_end.png" alt="" class="wp-image-1531" style="width:405px;height:auto" /></figure>
+</div>
+<!-- /wp:html -->
+
+<!-- wp:paragraph -->
+<p>期間中対象店舗でキャッシュレス決済をすると最大10％還元となりますので、どうぞご利用ください。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>と言いましても11日と13日に少しだけ空きがあるだけなので、当店をご利用できないお客様はこの機会に対象店舗でご利用すると大変お得にお買い物ができますよ。</p>
+<!-- /wp:paragraph -->]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>1529</wp:post_id><wp:post_date>2025-08-08 14:01:14</wp:post_date><wp:post_date_gmt>2025-08-08 05:01:14</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[post-1529]]></wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>post</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><category domain="category" nicename="salon-ciel-chiba"><![CDATA[Salon Ciel.Chiba]]></category><category domain="category" nicename="%e3%81%9d%e3%81%8c%e8%a5%bf%e5%8f%a3%e6%95%b4%e4%bd%93ciel"><![CDATA[そが西口整体Ciel]]></category><category domain="category" nicename="%e3%82%b8%e3%83%a5%e3%83%8b%e3%82%a2%e8%84%b1%e6%af%9b"><![CDATA[ジュニア脱毛]]></category><category domain="category" nicename="%e3%82%b9%e3%83%9d%e3%83%bc%e3%83%84%e6%95%b4%e4%bd%93"><![CDATA[スポーツ整体]]></category><category domain="category" nicename="%e3%82%b9%e3%83%bc%e3%83%91%e3%83%bc%e3%82%b9%e3%82%ab%e3%83%ab%e3%83%97%e5%8d%83%e8%91%89%e3%81%9d%e3%81%8c%e5%ba%97"><![CDATA[スーパースカルプ千葉そが店]]></category><category domain="category" nicename="%e3%83%91%e3%83%bc%e3%82%bd%e3%83%8a%e3%83%ab%e3%83%88%e3%83%ac%e3%83%bc%e3%83%8b%e3%83%b3%e3%82%b0"><![CDATA[パーソナルトレーニング]]></category><category domain="category" nicename="all"><![CDATA[ブログ一覧]]></category><category domain="category" nicename="%e3%83%9e%e3%83%83%e3%82%b5%e3%83%bc%e3%82%b8"><![CDATA[マッサージ]]></category><category domain="category" nicename="%e3%83%aa%e3%83%a9%e3%82%af%e3%82%bc%e3%83%bc%e3%82%b7%e3%83%a7%e3%83%b3"><![CDATA[リラクゼーション]]></category><category domain="category" nicename="%e5%8d%83%e8%91%89-%e7%99%ba%e6%af%9b-%e3%82%b9%e3%83%bc%e3%83%91%e3%83%bc%e3%82%b9%e3%82%ab%e3%83%ab%e3%83%97%e5%8d%83%e8%91%89%e3%81%9d%e3%81%8c%e5%ba%97"><![CDATA[千葉 発毛]]></category><category domain="category" nicename="%e5%8d%83%e8%91%89-%e7%99%ba%e6%af%9b"><![CDATA[千葉 発毛]]></category><category domain="category" nicename="%e5%8d%83%e8%91%89-%e8%82%b2%e6%af%9b"><![CDATA[千葉 育毛]]></category><category domain="category" nicename="news"><![CDATA[お知らせ]]></category><category domain="category" nicename="%e6%95%b4%e4%bd%93"><![CDATA[整体]]></category><category domain="category" nicename="hairremoval"><![CDATA[男性脱毛]]></category><category domain="category" nicename="hairgrowth"><![CDATA[発毛]]></category><category domain="category" nicename="%e8%82%b2%e6%af%9b"><![CDATA[育毛]]></category></item>
+<item><title><![CDATA[冷え対策・血流改善]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/?p=1549</guid><content:encoded><![CDATA[<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">そが西口整体Ciel</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>冷えは「不調のサイン」〜冬を元気に過ごすために〜</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><br>気温が下がるこの季節は、身体が冷えやすく血流も滞りがちです。<br>特に「首・手首・足首」の３つの“首”を冷やさないように気をつけましょう。<br>冷えが続くと、肩こり・腰痛・睡眠の質の低下など、様々な不調につながります。<br>温めることは「回復力を高める」第一歩です。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><br>整体で血流とバランスを整えることで、身体本来の温かさを取り戻していきましょう。<br>身体を温めることは、自分を大切にすることです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>「冷えは、身体からの小さなSOSです。」もっと体の声を聴いてあげましょう。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>冷え性でお困りなら蘇我駅から徒歩1分の、そが西口整体Cielにお任せください。</p>
+<!-- /wp:paragraph -->]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>1549</wp:post_id><wp:post_date>2025-11-04 10:42:53</wp:post_date><wp:post_date_gmt>2025-11-04 01:42:53</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[post-1549]]></wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>post</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><category domain="category" nicename="%e3%81%9d%e3%81%8c%e8%a5%bf%e5%8f%a3%e6%95%b4%e4%bd%93ciel"><![CDATA[そが西口整体Ciel]]></category><category domain="category" nicename="%e3%82%b9%e3%83%9d%e3%83%bc%e3%83%84%e6%95%b4%e4%bd%93"><![CDATA[スポーツ整体]]></category><category domain="category" nicename="%e3%83%9e%e3%83%83%e3%82%b5%e3%83%bc%e3%82%b8"><![CDATA[マッサージ]]></category><category domain="category" nicename="%e4%ba%94%e5%8d%81%e8%82%a9"><![CDATA[五十肩]]></category><category domain="category" nicename="%e6%95%b4%e4%bd%93"><![CDATA[整体]]></category><category domain="category" nicename="%e7%ad%8b%e8%86%9c%e3%83%aa%e3%83%aa%e3%83%bc%e3%82%b9"><![CDATA[筋膜リリース]]></category><category domain="category" nicename="elbowwrist"><![CDATA[肘・手首の痛み]]></category><category domain="category" nicename="hipjoint"><![CDATA[股関節の痛み]]></category><category domain="category" nicename="waistback"><![CDATA[腰痛・背中の痛み]]></category><category domain="category" nicename="kneessprain"><![CDATA[膝の痛み・捻挫]]></category><category domain="category" nicename="%e8%98%87%e6%88%91-%e6%95%b4%e4%bd%93"><![CDATA[蘇我 整体]]></category><category domain="category" nicename="%e8%98%87%e6%88%91-%e8%82%a9%e3%81%93%e3%82%8a"><![CDATA[蘇我 肩こり]]></category><category domain="category" nicename="%e8%98%87%e6%88%91-%e8%85%b0%e7%97%9b"><![CDATA[蘇我 腰痛]]></category><category domain="category" nicename="%e8%98%87%e6%88%91%e3%80%80%e3%83%9e%e3%83%83%e3%82%b5%e3%83%bc%e3%82%b8"><![CDATA[蘇我　マッサージ]]></category></item>
+<item><title><![CDATA[ジェフユナイテッド千葉試合開催によるコインパーキング混雑について]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/?p=1557</guid><content:encoded><![CDATA[<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">Salon Ciel.Chiba</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>2026年4月11日(土）13時　フクアリ</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>2026年4月29日(水）14時　フクアリ</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>両日とも蘇我駅前のコインパーキングは混雑が予想されます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>お車でご来店の際はご注意ください。</p>
+<!-- /wp:paragraph -->]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>1557</wp:post_id><wp:post_date>2026-04-11 09:53:54</wp:post_date><wp:post_date_gmt>2026-04-11 00:53:54</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[post-1557]]></wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>post</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><category domain="category" nicename="%e3%81%9d%e3%81%8c%e8%a5%bf%e5%8f%a3%e6%95%b4%e4%bd%93ciel"><![CDATA[そが西口整体Ciel]]></category><category domain="category" nicename="%e3%82%b8%e3%83%a5%e3%83%8b%e3%82%a2%e8%84%b1%e6%af%9b"><![CDATA[ジュニア脱毛]]></category><category domain="category" nicename="%e3%82%b9%e3%83%bc%e3%83%91%e3%83%bc%e3%82%b9%e3%82%ab%e3%83%ab%e3%83%97%e5%8d%83%e8%91%89%e3%81%9d%e3%81%8c%e5%ba%97"><![CDATA[スーパースカルプ千葉そが店]]></category><category domain="category" nicename="%e5%8d%83%e8%91%89-%e7%99%ba%e6%af%9b-%e3%82%b9%e3%83%bc%e3%83%91%e3%83%bc%e3%82%b9%e3%82%ab%e3%83%ab%e3%83%97%e5%8d%83%e8%91%89%e3%81%9d%e3%81%8c%e5%ba%97"><![CDATA[千葉 発毛]]></category><category domain="category" nicename="news"><![CDATA[お知らせ]]></category><category domain="category" nicename="hairremoval"><![CDATA[男性脱毛]]></category><category domain="category" nicename="hairgrowth"><![CDATA[発毛]]></category><category domain="category" nicename="%e8%82%b2%e6%af%9b"><![CDATA[育毛]]></category></item>
+<item><title><![CDATA[お盆休みについて]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/?p=1571</guid><content:encoded><![CDATA[<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">Salon Ciel.Chib（そが西口整体Ciel・スーパースカルプ千葉そが店）</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">いつも当店をご利用いただきありがとうございます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">8月14日、15日はお盆休みとさせていただきます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">皆様にはご迷惑をお掛け致しますが、ご理解のほどよろしくお願いいたします。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">暑い日が続いておりますが、栄養補給、水分補給をしっかり行って暑い夏を乗り越えましょう。</p>
+<!-- /wp:paragraph -->]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>1571</wp:post_id><wp:post_date>2026-07-22 10:07:49</wp:post_date><wp:post_date_gmt>2026-07-22 01:07:49</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[post-1571]]></wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>post</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><category domain="category" nicename="salon-ciel-chiba"><![CDATA[Salon Ciel.Chiba]]></category><category domain="category" nicename="%e3%81%9d%e3%81%8c%e8%a5%bf%e5%8f%a3%e6%95%b4%e4%bd%93ciel"><![CDATA[そが西口整体Ciel]]></category><category domain="category" nicename="%e3%82%b9%e3%83%bc%e3%83%91%e3%83%bc%e3%82%b9%e3%82%ab%e3%83%ab%e3%83%97%e5%8d%83%e8%91%89%e3%81%9d%e3%81%8c%e5%ba%97"><![CDATA[スーパースカルプ千葉そが店]]></category><category domain="category" nicename="%e5%8d%83%e8%91%89-%e7%99%ba%e6%af%9b-%e3%82%b9%e3%83%bc%e3%83%91%e3%83%bc%e3%82%b9%e3%82%ab%e3%83%ab%e3%83%97%e5%8d%83%e8%91%89%e3%81%9d%e3%81%8c%e5%ba%97"><![CDATA[千葉 発毛]]></category><category domain="category" nicename="news"><![CDATA[お知らせ]]></category><category domain="category" nicename="%e8%98%87%e6%88%91-%e6%95%b4%e4%bd%93"><![CDATA[蘇我 整体]]></category><category domain="category" nicename="%e8%98%87%e6%88%91-%e8%82%a9%e3%81%93%e3%82%8a"><![CDATA[蘇我 肩こり]]></category><category domain="category" nicename="%e8%98%87%e6%88%91-%e8%85%b0%e7%97%9b"><![CDATA[蘇我 腰痛]]></category><category domain="category" nicename="%e8%98%87%e6%88%91%e3%80%80%e3%83%9e%e3%83%83%e3%82%b5%e3%83%bc%e3%82%b8"><![CDATA[蘇我　マッサージ]]></category></item>
+<item><title><![CDATA[ROKE IN JAPAN FES.2026開催に伴う蘇我駅周辺の混雑について]]></title><dc:creator><![CDATA[salonciel]]></dc:creator><guid isPermaLink="false">https://salonciel-chiba.com/?p=1578</guid><content:encoded><![CDATA[<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">そが西口整体Ciel</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">9月12．13．19．20．21日の5日間で開催されるROCK IN JAPAN FES.2026 が今日から始まります。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">電車をご利用のお客様は混雑しますので、時間に余裕をもってご来店ください。写真はそが西口整体Cielから11時過ぎに撮った写真です。　まるで渋谷です笑　8時前からずっとこの状態で数万人が蘇我にやってきます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<div class="wp-block-image">
+<figure class="aligncenter size-full is-resized"><img width="750" height="1000" src="https://salonciel-chiba.com/wp-content/uploads/2026/09/554.jpg" alt="" class="wp-image-1579" style="aspect-ratio:0.7500078544723365;width:280px;height:auto" /></figure>
+</div>
+<!-- /wp:html -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">期間中、近隣のコインパーキングは特定日となり、最大料金がなくなりますが比較的空いています。2時間程度なら普段と料金は変わりませんが、8時間とか利用すると5,000円とかかかってしまいますからご注意ください。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">蘇我は大雨から一ヶ月が経ちますが、東口の数店舗を除き、平常営業に戻っていますので安心してご来店ください。</p>
+<!-- /wp:paragraph -->]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>1578</wp:post_id><wp:post_date>2026-09-12 11:45:48</wp:post_date><wp:post_date_gmt>2026-09-12 02:45:48</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name><![CDATA[post-1578]]></wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>post</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky><category domain="category" nicename="%e3%81%9d%e3%81%8c%e8%a5%bf%e5%8f%a3%e6%95%b4%e4%bd%93ciel"><![CDATA[そが西口整体Ciel]]></category><category domain="category" nicename="%e3%82%b9%e3%83%bc%e3%83%91%e3%83%bc%e3%82%b9%e3%82%ab%e3%83%ab%e3%83%97%e5%8d%83%e8%91%89%e3%81%9d%e3%81%8c%e5%ba%97"><![CDATA[スーパースカルプ千葉そが店]]></category><category domain="category" nicename="news"><![CDATA[お知らせ]]></category></item>
+</channel></rss>
