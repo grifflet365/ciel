@@ -13,8 +13,9 @@ get_header();
   </div></div>
   <section>
     <div class="wrap">
-      <?php if ( has_post_thumbnail() ) : ?>
-      <figure class="photo r169" style="max-width:760px;margin:0 auto 32px"><?php the_post_thumbnail( 'large' ); ?></figure>
+      <?php // 本文に写真がある記事では、同じ写真が二重に出ないようアイキャッチを省く。 ?>
+      <?php if ( has_post_thumbnail() && false === strpos( get_the_content(), '<img' ) ) : ?>
+      <figure class="entry-eye"><?php the_post_thumbnail( 'large' ); ?></figure>
       <?php endif; ?>
       <article class="entry"><?php the_content(); ?></article>
       <div class="more"><a href="<?php echo esc_url( ciel_blog_url() ); ?>">一覧に戻る</a></div>

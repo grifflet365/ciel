@@ -125,6 +125,7 @@ function ciel_seed_pages_data() {
 			array( '膝上膝下まとめて 1回', '28,000円', '26,000円' ),
 			array( '膝上膝下まとめて 6回コース', '156,000円', '144,000円' ),
 		), array( 'メニュー', '通常料金', 'お試し料金' ) ) .
+		ciel_b_p( '1箇所増えるごとに500円引きいたします。そのほかの部位も、お気軽にお尋ねください。' ) .
 		ciel_b_h( '脱毛の効果は、どれくらいで出てくる？', 3 ) .
 		ciel_b_p( '部位や毛質などにより個人差がありますが、脱毛は、施術後2週間前後で毛が抜けてきます。生えている毛の密度にもよりますが、通常は6回から10回が目安です。「今よりちょっと薄くしたい」という場合は、2回目くらいで実感できることもあります。' ) .
 		ciel_b_p( '脱毛に関するご不安があれば、カウンセリング時にどんなことでもご相談ください。' ) .
@@ -158,11 +159,6 @@ function ciel_seed_pages_data() {
 	// Beauty
 	$data['beauty'] = array( 'Beauty Salon Ciel Chiba', 50,
 		ciel_b_p( '脳洗浄(ヘッドスパ)・ハーブピーリング・よもぎ蒸しのビューティーサロンです。肌のお悩み、小顔、リラックスしたい方におすすめです。' ) .
-		ciel_b_ul( array(
-			'<a href="' . esc_url( home_url( '/small-face/' ) ) . '">脳洗浄®(ヘッドスパ)</a>',
-			'<a href="' . esc_url( home_url( '/herb-peeling/' ) ) . '">ハーブピーリング(陶肌トリートメント)</a>',
-			'<a href="' . esc_url( home_url( '/yomogi/' ) ) . '">よもぎ蒸し</a>',
-		) ) .
 		ciel_b_h( 'ご予約・お問い合わせ', 3 ) .
 		ciel_b_ul( array(
 			'<a href="https://lin.ee/4qmFukO" target="_blank" rel="noopener">LINEで予約・相談(Beauty専用)</a>',
@@ -234,13 +230,13 @@ function ciel_seed_pages_data() {
 	);
 
 	// アクセス
-	$data['access'] = array( 'アクセス', 70, '' );
+	$data['acmap'] = array( 'アクセス', 70, '' );
 
 	// 店舗概要
 	$data['about'] = array( '店舗概要', 80, '' );
 
 	// よくあるご質問(中身は「よくある質問」から表示される)
-	$data['faq'] = array( 'よくあるご質問', 90, '' );
+	$data['q_a'] = array( 'よくあるご質問', 90, '' );
 
 	return $data;
 }
@@ -269,3 +265,33 @@ add_action( 'init', function () {
 	update_option( 'ciel_seed_ver', 2 );
 	flush_rewrite_rules();
 }, 30 );
+
+/* ---------- v1.2: 本文を直したページの差し替え(一度も編集されていないページだけ) ---------- */
+add_action( 'init', function () {
+	if ( 2 !== (int) get_option( 'ciel_seed_ver', 0 ) ) {
+		return;
+	}
+	$data = ciel_seed_pages_data();
+	foreach ( array( 'beauty', 'epilation' ) as $slug ) {
+		$p = get_page_by_path( $slug );
+		if ( $p && $p->post_modified_gmt === $p->post_date_gmt ) {
+			wp_update_post( array( 'ID' => $p->ID, 'post_content' => $data[ $slug ][2] ) );
+		}
+	}
+	update_option( 'ciel_seed_ver', 3 );
+}, 31 );
+
+/* ---------- v1.2.3: ページのURLを既存サイトと同じ名前にそろえる(中身はそのまま) ---------- */
+add_action( 'init', function () {
+	if ( ! in_array( (int) get_option( 'ciel_seed_ver', 0 ), array( 3, 4 ), true ) ) {
+		return;
+	}
+	// menu_first は 1.2.2 で誤って付けた名前。料金ページは既存サイトでも treatment。
+	foreach ( array( 'access' => 'acmap', 'faq' => 'q_a', 'menu_first' => 'treatment' ) as $from => $to ) {
+		$p = get_page_by_path( $from );
+		if ( $p && ! get_page_by_path( $to ) ) {
+			wp_update_post( array( 'ID' => $p->ID, 'post_name' => $to ) );
+		}
+	}
+	update_option( 'ciel_seed_ver', 5 );
+}, 32 );

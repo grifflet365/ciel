@@ -6,10 +6,12 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'CIEL_VERSION', '1.1.0' );
+define( 'CIEL_VERSION', '1.2.3' );
 
 require_once get_template_directory() . '/inc/seed-pages.php';
 require_once get_template_directory() . '/inc/contact.php';
+require_once get_template_directory() . '/inc/page-meta.php';
+require_once get_template_directory() . '/inc/seo.php';
 
 /* ---------- 基本設定 ---------- */
 add_action( 'after_setup_theme', function () {
@@ -23,7 +25,7 @@ add_action( 'after_setup_theme', function () {
 add_action( 'wp_enqueue_scripts', function () {
 	wp_enqueue_style(
 		'ciel-fonts',
-		'https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Noto+Serif+JP:wght@400;500;700&family=Noto+Sans+JP:wght@300;400;500&display=swap',
+		'https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Noto+Serif+JP:wght@400;500;700&family=Noto+Sans+JP:wght@400;500&display=swap',
 		array(),
 		null
 	);
@@ -46,6 +48,8 @@ function ciel_defaults() {
 		'phone'         => '043-309-6500',
 		'line_url'      => 'https://lin.ee/z3pU5tS',
 		'reserve_url'   => 'https://ssv.onemorehand.jp/salonciel_chiba/',
+		'beauty_reserve_url' => 'https://beauty.hotpepper.jp/kr/slnH000542053/',
+		'beauty_line_url'    => 'https://lin.ee/4qmFukO',
 		'contact_url'   => home_url( '/contact/' ),
 		'contact_mail'  => '',
 		'zip'           => '260-0834',
@@ -53,8 +57,10 @@ function ciel_defaults() {
 		'access'        => 'JR蘇我駅 西口 徒歩1分(ローソン入居ビル5階)',
 		'hours_weekday' => '平日 10:00〜21:00',
 		'hours_weekend' => '土日祝 10:00〜18:00',
+		'closed_day'    => '木曜日',
 		'trial_price'   => '4,980',
 		'trial_label'   => '新規お試し 60分 × 2回',
+		'trial_note'    => '2回目のご来店が30日以上あいた場合は無効となります。',
 		'noindex'       => 1,
 	);
 }
@@ -62,6 +68,9 @@ function ciel_defaults() {
 function ciel_opt( $key ) {
 	$d = ciel_defaults();
 	$v = get_theme_mod( 'ciel_' . $key, isset( $d[ $key ] ) ? $d[ $key ] : '' );
+	if ( 'trial_note' === $key ) {
+		return (string) $v; // 空欄=表示しない
+	}
 	return ( '' === $v || null === $v ) ? ( isset( $d[ $key ] ) ? $d[ $key ] : '' ) : $v;
 }
 
@@ -107,7 +116,7 @@ function ciel_nav_items() {
 		array( '院長紹介', ciel_page_url( 'profile' ) ),
 		array( 'お知らせ', ciel_news_category_url() ),
 		array( 'ブログ', ciel_blog_url() ),
-		array( 'アクセス', ciel_page_url( 'access' ) ),
+		array( 'アクセス', ciel_page_url( 'acmap' ) ),
 	);
 }
 
@@ -116,7 +125,7 @@ function ciel_footer_items() {
 	return array(
 		array( '店舗概要', ciel_page_url( 'about' ) ),
 		array( 'お客様の声', ciel_page_url( 'customer' ) ),
-		array( 'よくあるご質問', ciel_page_url( 'faq' ) ),
+		array( 'よくあるご質問', ciel_page_url( 'q_a' ) ),
 		array( 'お問い合わせ', ciel_opt( 'contact_url' ) ),
 	);
 }
@@ -147,11 +156,13 @@ add_action( 'customize_register', function ( $wp_customize ) {
 		'phone'         => '電話番号(表示用)',
 		'hours_weekday' => '営業時間(平日)',
 		'hours_weekend' => '営業時間(土日祝)',
+		'closed_day'    => '定休日(例: 木曜日)',
 		'zip'           => '郵便番号',
 		'address'       => '住所',
 		'access'        => 'アクセス案内',
 		'trial_price'   => '新規お試し料金(数字のみ)',
 		'trial_label'   => '新規お試しの説明',
+		'trial_note'    => '新規お試しの条件(空欄にすると表示しない)',
 		'contact_mail'  => '問い合わせメールの送信先(空欄なら管理者メール)',
 	);
 	foreach ( $text_fields as $key => $label ) {
@@ -172,6 +183,8 @@ add_action( 'customize_register', function ( $wp_customize ) {
 	) );
 	$url_fields = array(
 		'reserve_url' => '予約ページのURL',
+		'beauty_reserve_url' => 'Beautyの予約ページのURL',
+		'beauty_line_url'    => 'BeautyのLINEのURL',
 		'line_url'    => 'LINEのURL',
 		'contact_url' => '問い合わせページのURL',
 	);
@@ -187,6 +200,29 @@ add_action( 'customize_register', function ( $wp_customize ) {
 		) );
 	}
 
+	$wp_customize->add_section( 'ciel_offers', array(
+		'title'       => 'お試し料金(スカルプ・脱毛・Beauty)',
+		'panel'       => 'ciel_panel',
+		'description' => '各ページの冒頭に大きく出る料金です。数字だけを入れます。空欄にすると、枠ごと消えます。',
+	) );
+	$offer_labels = array(
+		'offer_growth'       => 'お試し発毛体験コース',
+		'offer_epilation'    => '初回お試し脱毛(1箇所)',
+		'offer_small-face'   => '脳洗浄 60分(初回)',
+		'offer_herb-peeling' => 'ハーブピーリング 全顔(初回)',
+	);
+	foreach ( ciel_offer_defaults() as $key => $default ) {
+		$wp_customize->add_setting( 'ciel_' . $key, array(
+			'default'           => $default,
+			'sanitize_callback' => 'sanitize_text_field',
+		) );
+		$wp_customize->add_control( 'ciel_' . $key, array(
+			'label'   => $offer_labels[ $key ],
+			'section' => 'ciel_offers',
+			'type'    => 'text',
+		) );
+	}
+
 	$wp_customize->add_section( 'ciel_images', array(
 		'title'       => '写真の差し替え',
 		'panel'       => 'ciel_panel',
@@ -199,6 +235,19 @@ add_action( 'customize_register', function ( $wp_customize ) {
 		'feature3' => '特徴③ 写真(個室)',
 		'staff'    => '代表の写真',
 		'access'   => 'アクセスの写真',
+		'page_treatment'     => '整体(トップのカード)',
+		'page_neck-shoulder' => '肩こり・首',
+		'page_waist-back'    => '腰・背中',
+		'page_knees-foot'    => '膝・足首',
+		'page_hip'           => '股関節',
+		'page_elbow-wrist'   => '肘・手首',
+		'page_growth'        => 'スカルプ',
+		'page_epilation'     => '脱毛',
+		'page_beauty'        => 'Beauty(トップのカード)',
+		'page_small-face'    => '脳洗浄',
+		'page_herb-peeling'  => 'ハーブピーリング',
+		'page_yomogi'        => 'よもぎ蒸し',
+		'beauty_staff'       => 'Beauty担当者の写真',
 	);
 	foreach ( $img_fields as $key => $label ) {
 		$wp_customize->add_setting( 'ciel_img_' . $key, array(

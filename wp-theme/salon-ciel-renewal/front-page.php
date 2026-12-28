@@ -4,13 +4,6 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 get_header();
 
-$worry = array(
-	array( 'neck-shoulder', '肩こり・首', 'NECK / SHOULDER' ),
-	array( 'waist-back', '腰・背中', 'BACK' ),
-	array( 'knees-foot', '膝・足首', 'KNEE / ANKLE' ),
-	array( 'hip', '股関節', 'HIP' ),
-	array( 'elbow-wrist', '肘・手首', 'ELBOW / WRIST' ),
-);
 $prices = ciel_get_prices();
 $faqs   = ciel_get_faqs();
 $news   = new WP_Query( array(
@@ -25,17 +18,17 @@ $news   = new WP_Query( array(
       <div class="hero-grid">
         <div class="txt">
           <span class="en">Private Body Care Salon</span>
-          <h1>からだの不調に、<br><em>ていねいに</em>向き合う。</h1>
+          <h1>からだの不調に、<br><em>ていねいに</em><span>向き合う。</span></h1>
           <p class="lead">JR蘇我駅西口 徒歩1分の完全個室サロン。<br>お話をじっくり伺い、一人ひとりに合わせた整体をご提供します。</p>
           <a class="btn" href="<?php echo esc_url( ciel_opt( 'reserve_url' ) ); ?>">初回お試しを予約する</a>
-          <span class="btn-sub">オンライン予約はこちらから</span>
+          <span class="btn-sub">予約ページの「クーポン」からお選びください</span>
         </div>
-        <figure class="photo r43" data-label="メイン写真"><img src="<?php echo esc_url( ciel_image_url( 'hero', 'hero.jpg' ) ); ?>" alt="Salon Ciel. Chiba 店内"></figure>
+        <figure class="photo r43" data-label="メイン写真"><img src="<?php echo esc_url( ciel_image_url( 'hero', 'consult.jpg' ) ); ?>" alt="お客様のお話を伺う院長" fetchpriority="high"></figure>
       </div>
       <div class="stats">
-        <div><b><?php echo esc_html( ciel_opt( 'trial_price' ) ); ?><small style="font-size:.5em">円</small></b><span>初回お試し(60分×2回)</span></div>
-        <div><b>1<small style="font-size:.5em">分</small></b><span>蘇我駅西口より徒歩</span></div>
-        <div><b>PRIVATE</b><span>完全個室</span></div>
+        <div><b><?php echo esc_html( ciel_opt( 'trial_price' ) ); ?><small style="font-size:.5em">円</small></b><span>初回お試し<br class="sp">(60分×2回)</span></div>
+        <div><b>1<small style="font-size:.5em">分</small></b><span>蘇我駅西口<br class="sp">より徒歩</span></div>
+        <div><b class="ja">完全個室</b><span>プライベート</span></div>
       </div>
     </div>
   </div>
@@ -61,24 +54,24 @@ $news   = new WP_Query( array(
   <section id="services">
     <div class="wrap">
       <div class="head"><span class="en">Services</span><h2>健康×美のトータルサロン</h2></div>
-      <div class="worry">
-        <a href="<?php echo esc_url( ciel_page_url( 'treatment' ) ); ?>"><b>整体</b><span>VIM療法 ／ 初回 <?php echo esc_html( ciel_opt( 'trial_price' ) ); ?>円</span></a>
-        <a href="<?php echo esc_url( ciel_page_url( 'growth' ) ); ?>"><b>スカルプ</b><span>発毛・育毛 ／ 無料カウンセリング</span></a>
-        <a href="<?php echo esc_url( ciel_page_url( 'epilation' ) ); ?>"><b>メンズ脱毛</b><span>ヒゲ脱毛 3,000円〜</span></a>
-        <a href="<?php echo esc_url( ciel_page_url( 'beauty' ) ); ?>"><b>Beauty</b><span>脳洗浄 ／ ハーブピーリング ／ よもぎ蒸し</span></a>
-      </div>
+      <?php
+      $g = ciel_offer_price( 'growth' );
+      $e = ciel_offer_price( 'epilation' );
+      ciel_render_cards( array(
+	      array( 'treatment', '整体', 'VIM療法 ／ 初回 ' . ciel_opt( 'trial_price' ) . '円', 'room.jpg' ),
+	      array( 'growth', 'スカルプ', '発毛・育毛' . ( $g ? ' ／ 初回 ' . $g . '円' : '' ), 'feature1.jpg' ),
+	      array( 'epilation', 'メンズ脱毛', '光脱毛' . ( $e ? ' ／ 初回1箇所 ' . $e . '円' : '' ), 'epilation.jpg' ),
+	      array( 'beauty', 'Beauty', 'ヘッドスパ・ピーリング・よもぎ蒸し', 'headspa.jpg' ),
+      ), 'c4' );
+      ?>
       <div class="more"><a href="<?php echo esc_url( ciel_page_url( 'feature' ) ); ?>">当店の特徴を見る</a></div>
     </div>
   </section>
 
   <section id="menu" class="alt">
     <div class="wrap">
-      <div class="head"><span class="en">Concern</span><h2>整体:お悩みから探す</h2></div>
-      <div class="worry">
-        <?php foreach ( $worry as $w ) : ?>
-        <a href="<?php echo esc_url( ciel_page_url( $w[0] ) ); ?>"><b><?php echo esc_html( $w[1] ); ?></b><span><?php echo esc_html( $w[2] ); ?></span></a>
-        <?php endforeach; ?>
-      </div>
+      <div class="head"><span class="en">Concern</span><h2>お悩みから探す</h2></div>
+      <?php ciel_render_cards( ciel_part_cards(), 'c5' ); ?>
       <div class="more"><a href="<?php echo esc_url( ciel_page_url( 'treatment' ) ); ?>">施術メニューをすべて見る</a></div>
     </div>
   </section>
@@ -91,6 +84,7 @@ $news   = new WP_Query( array(
           <div class="t">NEW CUSTOMER</div>
           <b><?php echo esc_html( ciel_opt( 'trial_price' ) ); ?><small>円(税込)</small></b>
           <div class="t"><?php echo esc_html( ciel_opt( 'trial_label' ) ); ?></div>
+          <p class="note" style="margin:8px 0 0"><?php echo esc_html( ciel_opt( 'trial_note' ) ); ?></p>
         </div>
         <?php foreach ( $prices as $p ) :
 	        if ( '1' === get_post_meta( $p->ID, 'ciel_price_featured', true ) ) {
@@ -173,6 +167,7 @@ $news   = new WP_Query( array(
           <dt>ADDRESS</dt><dd>〒<?php echo esc_html( ciel_opt( 'zip' ) ); ?> <?php echo esc_html( ciel_opt( 'address' ) ); ?></dd>
           <dt>ACCESS</dt><dd><?php echo esc_html( ciel_opt( 'access' ) ); ?></dd>
           <dt>HOURS</dt><dd><?php echo esc_html( ciel_opt( 'hours_weekday' ) ); ?> ／ <?php echo esc_html( ciel_opt( 'hours_weekend' ) ); ?></dd>
+          <dt>CLOSED</dt><dd><?php echo esc_html( ciel_opt( 'closed_day' ) ); ?></dd>
           <dt>TEL</dt><dd><a href="<?php echo esc_url( ciel_tel_href() ); ?>"><?php echo esc_html( ciel_opt( 'phone' ) ); ?></a></dd>
         </dl>
       </div>

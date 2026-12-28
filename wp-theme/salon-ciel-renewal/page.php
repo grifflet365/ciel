@@ -53,11 +53,7 @@ while ( have_posts() ) :
   <section class="alt">
     <div class="wrap">
       <div class="head"><span class="en">Concern</span><h2>お悩み別の施術</h2></div>
-      <div class="worry">
-        <?php foreach ( $parts as $s => $t ) : ?>
-        <a href="<?php echo esc_url( ciel_page_url( $s ) ); ?>"><b><?php echo esc_html( $t ); ?></b></a>
-        <?php endforeach; ?>
-      </div>
+      <?php ciel_render_cards( ciel_part_cards(), 'c5' ); ?>
     </div>
   </section>
   <section>
@@ -75,6 +71,7 @@ while ( have_posts() ) :
   </section>
 
   <?php elseif ( isset( $parts[ $slug ] ) ) : ?>
+  <?php ciel_render_page_intro( $slug ); ?>
   <section>
     <div class="wrap"><div class="entry"><?php the_content(); ?></div></div>
   </section>
@@ -95,9 +92,27 @@ while ( have_posts() ) :
   </section>
 
   <?php elseif ( isset( $services[ $slug ] ) ) : ?>
+  <?php ciel_render_page_intro( $slug ); ?>
+  <?php if ( 'beauty' === $slug ) : ?>
+  <section class="alt">
+    <div class="wrap">
+      <div class="head"><span class="en">Beauty Menu</span><h2>メニュー</h2></div>
+      <?php ciel_render_cards( ciel_beauty_cards(), 'c3' ); ?>
+    </div>
+  </section>
+  <section>
+    <div class="wrap">
+      <div class="profile">
+        <figure class="photo r34"><img src="<?php echo esc_url( ciel_image_url( 'beauty_staff', 'beauty-staff.jpg' ) ); ?>" alt="Beauty担当 宇田川 桃子"></figure>
+        <div class="entry"><?php the_content(); ?></div>
+      </div>
+    </div>
+  </section>
+  <?php else : ?>
   <section>
     <div class="wrap"><div class="entry"><?php the_content(); ?></div></div>
   </section>
+  <?php endif; ?>
   <section class="alt">
     <div class="wrap">
       <div class="head"><span class="en">Other Menu</span><h2>そのほかのメニュー</h2></div>
@@ -114,7 +129,7 @@ while ( have_posts() ) :
     </div>
   </section>
 
-  <?php elseif ( 'faq' === $slug ) : ?>
+  <?php elseif ( 'q_a' === $slug ) : ?>
   <section>
     <div class="wrap" style="max-width:760px">
       <?php foreach ( ciel_get_faqs() as $f ) : ?>
@@ -137,7 +152,7 @@ while ( have_posts() ) :
     </div>
   </section>
 
-  <?php elseif ( 'access' === $slug ) : ?>
+  <?php elseif ( 'acmap' === $slug ) : ?>
   <section>
     <div class="wrap">
       <div class="access">
@@ -147,6 +162,7 @@ while ( have_posts() ) :
           <dt>ADDRESS</dt><dd>〒<?php echo esc_html( ciel_opt( 'zip' ) ); ?> <?php echo esc_html( ciel_opt( 'address' ) ); ?></dd>
           <dt>ACCESS</dt><dd><?php echo esc_html( ciel_opt( 'access' ) ); ?></dd>
           <dt>HOURS</dt><dd><?php echo esc_html( ciel_opt( 'hours_weekday' ) ); ?> ／ <?php echo esc_html( ciel_opt( 'hours_weekend' ) ); ?></dd>
+          <dt>CLOSED</dt><dd><?php echo esc_html( ciel_opt( 'closed_day' ) ); ?></dd>
           <dt>TEL</dt><dd><a href="<?php echo esc_url( ciel_tel_href() ); ?>"><?php echo esc_html( ciel_opt( 'phone' ) ); ?></a></dd>
         </dl>
       </div>
@@ -166,9 +182,10 @@ while ( have_posts() ) :
         <dt>電話番号</dt><dd><a href="<?php echo esc_url( ciel_tel_href() ); ?>"><?php echo esc_html( ciel_opt( 'phone' ) ); ?></a></dd>
         <dt>FAX番号</dt><dd>043-400-2221</dd>
         <dt>営業時間</dt><dd><?php echo esc_html( ciel_opt( 'hours_weekday' ) ); ?><br><?php echo esc_html( ciel_opt( 'hours_weekend' ) ); ?></dd>
+        <dt>定休日</dt><dd><?php echo esc_html( ciel_opt( 'closed_day' ) ); ?></dd>
       </dl>
       <div class="entry" style="margin-top:32px"><?php the_content(); ?></div>
-      <div class="more"><a href="<?php echo esc_url( ciel_page_url( 'access' ) ); ?>">地図・アクセスを見る</a></div>
+      <div class="more"><a href="<?php echo esc_url( ciel_page_url( 'acmap' ) ); ?>">地図・アクセスを見る</a></div>
     </div>
   </section>
 

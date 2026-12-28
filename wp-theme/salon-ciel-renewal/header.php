@@ -33,7 +33,7 @@ $home = home_url( '/' );
       }
       ?>
     </nav>
-    <a class="hbtn" href="<?php echo esc_url( ciel_opt( 'reserve_url' ) ); ?>">ご予約</a>
+    <a class="hbtn" href="<?php echo esc_url( ciel_booking()['reserve'] ); ?>">ご予約</a>
     <details class="mnav">
       <summary aria-label="メニュー"><span></span><span></span><span></span></summary>
       <div class="mpanel">
