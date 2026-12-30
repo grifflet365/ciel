@@ -6,11 +6,12 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'CIEL_VERSION', '1.4.0' );
+define( 'CIEL_VERSION', '1.6.1' );
 
 require_once get_template_directory() . '/inc/seed-pages.php';
 require_once get_template_directory() . '/inc/contact.php';
 require_once get_template_directory() . '/inc/page-meta.php';
+require_once get_template_directory() . '/inc/blog.php';
 require_once get_template_directory() . '/inc/seo.php';
 
 /* ---------- 基本設定 ---------- */
@@ -101,6 +102,10 @@ function ciel_news_category_url() {
 }
 
 function ciel_blog_url() {
+	$all = get_category_by_slug( 'all' ); // 既存サイトの「ブログ」と同じ /category/all/
+	if ( $all ) {
+		return get_category_link( $all );
+	}
 	$id = (int) get_option( 'page_for_posts' );
 	return $id ? get_permalink( $id ) : home_url( '/blog/' );
 }
@@ -230,6 +235,7 @@ add_action( 'customize_register', function ( $wp_customize ) {
 	) );
 	$img_fields = array(
 		'hero'     => 'トップのメイン写真',
+		'face'     => '院長の顔写真(トップ左メニュー)',
 		'feature1' => '特徴① 写真(カウンセリング)',
 		'feature2' => '特徴② 写真(施術)',
 		'feature3' => '特徴③ 写真(個室)',
@@ -381,7 +387,7 @@ function ciel_seed_content() {
 
 	// お知らせカテゴリ
 	if ( ! get_category_by_slug( 'news' ) ) {
-		wp_insert_term( 'お知らせ', 'category', array( 'slug' => 'news' ) );
+		wp_insert_term( '当院よりお知らせ', 'category', array( 'slug' => 'news' ) );
 	}
 
 	$make_page = function ( $title, $slug, $content, $template = '' ) {

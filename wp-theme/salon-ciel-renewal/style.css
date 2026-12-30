@@ -3,7 +3,7 @@ Theme Name: Salon Ciel Renewal
 Theme URI: https://salonciel-chiba.com/
 Author: Salon Ciel. Chiba
 Description: Salon Ciel. Chiba のリニューアル用オリジナルテーマ。ネイビー×ゴールドの落ち着いたデザイン。
-Version: 1.4.0
+Version: 1.6.1
 Requires at least: 6.0
 Requires PHP: 7.4
 Text Domain: salon-ciel
@@ -171,7 +171,7 @@ footer .logo{display:inline-block;margin-bottom:10px}
 .entry img{max-width:100%;height:auto}
 .entry p{margin:0 0 1.4em}
 .entry .wp-block-image{margin:1.5em 0}
-.pager{display:flex;justify-content:center;gap:12px;margin-top:40px}
+.pager{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:40px}
 .pager a,.pager span{border:1px solid var(--line);padding:6px 16px;text-decoration:none;font-size:15px}
 .pager .current{background:var(--navy);color:#fff;border-color:var(--navy)}
 .meta-date{font-family:"Cormorant Garamond",serif;letter-spacing:.14em;color:var(--gold)}
@@ -300,23 +300,92 @@ section:not(.dark):not(.cta) .more a:hover,.contact3-light a:hover{color:#fff;ba
   .s-foot{position:sticky;top:100px;display:grid;gap:14px}
   .admin-bar .s-foot{top:132px}
   .side a{text-decoration:none}
-  .s-link{display:block;border:1px solid var(--gold);background:#fff;padding:14px 16px;font-family:"Noto Serif JP",serif;font-size:17px;letter-spacing:.06em}
-  .s-link::after,.s-all::after{content:"›";float:right;color:var(--gold-t)}
-  .s-link:hover,.s-all:hover{background:var(--ivory)}
+  .side small{font-size:13px}
+  .s-face{display:grid;grid-template-columns:104px 1fr;align-items:center;gap:16px;background:#fff;border:1px solid var(--gold)}
+  .s-face img{display:block;width:104px;height:104px;object-fit:cover;object-position:50% 30%}
+  .s-face span{font-family:"Noto Serif JP",serif;font-size:19px;letter-spacing:.04em;padding-right:8px;line-height:1.5}
+  .s-face small{display:block;color:var(--gold-t);font-family:"Noto Sans JP",sans-serif;letter-spacing:0;margin-bottom:2px}
   .s-pic{position:relative;display:block;aspect-ratio:3/2;overflow:hidden}
+  .s-pic img,.s-face img,.s-parts img{transition:transform .5s}
   .s-pic img{display:block;width:100%;height:100%;object-fit:cover}
-  .s-pic span{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 10px;background:linear-gradient(transparent,rgba(14,26,38,.92) 45%);color:#fff;font-family:"Noto Serif JP",serif;font-size:17px;line-height:1.6}
-  .s-box{border:1px solid var(--line);background:#fff}
-  .s-box h2{margin:0;background:var(--navy);color:var(--gold-l);text-align:center;font-family:"Noto Serif JP",serif;font-weight:500;font-size:18px;letter-spacing:.14em;padding:12px}
-  .s-box h3{margin:0;padding:12px 16px 4px;font-size:15px;font-weight:500;color:var(--gold-t);letter-spacing:.1em}
+  .s-pic:hover img,.s-parts a:hover img{transform:scale(1.05)}
+  .s-pic span{position:absolute;left:0;right:0;bottom:0;padding:34px 16px 12px;background:linear-gradient(transparent,rgba(14,26,38,.92) 50%);color:#fff;font-family:"Noto Serif JP",serif;font-size:18px;line-height:1.6}
+  .s-blog{aspect-ratio:2/1}
+  .s-blog small{display:block;font-family:"Cormorant Garamond",serif;letter-spacing:.2em;color:var(--gold-l)}
+  .s-link{display:flex;align-items:center;gap:12px;border:1px solid var(--gold);background:#fff;padding:14px 16px;font-family:"Noto Serif JP",serif;font-size:17px;letter-spacing:.04em}
+  .s-link svg{width:24px;height:24px;flex:none;fill:none;stroke:var(--gold-t);stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round}
+  .s-link::after{content:"›";margin-left:auto;color:var(--gold-t)}
+  .s-link:hover{background:#fbf5e6}
+  .s-box{border:1px solid var(--gold);background:#fff}
+  .s-box h2{margin:0;background:linear-gradient(135deg,#24415c,#0e1a26 70%);color:#fff;text-align:center;font-family:"Noto Serif JP",serif;font-weight:500;font-size:21px;letter-spacing:.14em;line-height:1.5;padding:16px 12px 18px;border-bottom:3px solid var(--gold)}
+  .s-box h2 small{display:block;font-family:"Cormorant Garamond",serif;letter-spacing:.2em;color:var(--gold-l)}
+  .s-box h3{display:flex;align-items:center;gap:10px;margin:0;padding:18px 16px 10px;font-family:"Noto Serif JP",serif;font-size:17px;font-weight:500;letter-spacing:.06em}
+  .s-box h3::before{content:"";width:3px;height:18px;background:var(--gold)}
+  .s-box h3 small{font-family:"Noto Sans JP",sans-serif;color:var(--sub);letter-spacing:0}
   .side ul{list-style:none;margin:0;padding:0}
-  .s-parts a{display:block;padding:8px 16px;font-size:16px;border-bottom:1px solid var(--line)}
+  .s-parts{border-top:1px solid var(--line)}
+  .s-parts li{border-bottom:1px solid var(--line);overflow:hidden}
+  .s-parts a{display:grid;grid-template-columns:92px 1fr;align-items:center;gap:14px;font-size:16px}
+  .s-parts span::after{content:"›";float:right;margin-right:16px;color:var(--gold-t)}
+  .s-parts img{display:block;width:92px;height:66px;object-fit:cover}
   .s-parts a:hover{color:var(--gold-t);background:var(--ivory)}
-  .s-prices li{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:9px 16px;font-size:15px;border-bottom:1px solid var(--line)}
-  .s-prices small{display:block;font-size:14px;color:var(--sub)}
-  .s-prices b{font-family:"Noto Serif JP",serif;font-weight:500;font-size:18px;white-space:nowrap}
-  .s-prices .first{background:#fbf5e6}.s-prices .first b{color:var(--gold-t);font-size:21px}
-  .s-all{display:block;padding:12px 16px;font-size:16px}
+  .s-trial{display:block;position:relative;margin:20px 16px 4px;padding:26px 12px 16px;text-align:center;color:#fff;background:radial-gradient(ellipse at 80% 0,#2c4e6e 0,transparent 60%),var(--navy2);outline:1px solid var(--gold);outline-offset:-6px;line-height:1.6}
+  .s-trial .tag{position:absolute;top:-12px;left:50%;transform:translateX(-50%);white-space:nowrap;background:linear-gradient(135deg,#c9ab6c,#a98a4e);color:#1a1408;font-size:14px;font-weight:500;padding:1px 16px}
+  .s-trial .t{display:block;font-family:"Noto Serif JP",serif;font-size:17px;letter-spacing:.06em}
+  .s-trial b{display:block;font-family:"Noto Serif JP",serif;font-weight:500;font-size:36px;line-height:1.35;color:var(--gold-l)}
+  .s-trial .m{font-size:14px;color:#d5dce3}
+  .s-trial:hover{filter:brightness(1.12)}
+  .s-prices{border-top:1px solid var(--line)}
+  .s-prices li{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:11px 16px;font-size:16px;line-height:1.5;border-bottom:1px solid var(--line)}
+  .s-prices small{display:inline-block;margin-left:8px;color:var(--gold-t)}
+  .s-prices b{font-family:"Noto Serif JP",serif;font-weight:500;font-size:19px;white-space:nowrap}
+  .s-all{display:block;padding:14px 16px;font-size:15px;text-align:center;color:var(--gold-t)}
+  .s-all::after{content:" ›"}
+  .s-all:hover{background:var(--ivory)}
+  .top-bg{background:linear-gradient(180deg,#efe8da,#f5f0e6)}
+  .top-main{background:#fff;padding:20px 0 0}
+  .top-main section:not(.alt):not(.dark){padding-left:32px;padding-right:32px}
   .s-btn{text-align:center;padding:16px 12px}
 }
 @media(max-width:699px){.hero .copy{letter-spacing:.02em}}
+@media(min-width:1024px) and (max-width:1239px){.s-face{grid-template-columns:84px 1fr;gap:10px}.s-face img{width:84px;height:84px}.s-face span{font-size:16px;letter-spacing:0;padding-right:2px}.side .s-face small{font-size:12px;letter-spacing:-.02em}.s-parts a{grid-template-columns:76px 1fr;gap:10px;font-size:15px}.s-parts img{width:76px;height:58px}.s-parts span::after{margin-right:8px}.s-prices li{padding:11px 10px;font-size:15px}}
+
+/* ---- v1.6: ブログ一覧・記事ページ ---- */
+.blog-cols{max-width:1280px;margin:0 auto}
+.blog-main{background:#fff;padding:40px 24px 56px}
+.pmeta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;line-height:1.6}
+.pmeta time{font-family:"Cormorant Garamond",serif;font-variant-numeric:lining-nums;letter-spacing:.12em;font-size:17px;color:var(--gold-t)}
+.pmeta .cat{border:1px solid var(--gold);padding:1px 12px;font-size:13px;text-decoration:none;color:var(--gold-t)}
+.pmeta .cat:hover{background:var(--gold-t);color:#fff}
+.sub-hero .pmeta{justify-content:center}.sub-hero .pmeta time{color:#e6d3a3}.sub-hero .pmeta .cat{color:var(--gold-l)}
+.pcard{display:grid;gap:14px;padding:28px 0;border-bottom:1px solid var(--line)}
+.pcard:first-child{padding-top:0}
+.pcard .pic{display:block;aspect-ratio:4/3;overflow:hidden;background:var(--ivory)}
+.pcard .pic img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.pcard .pic:hover img{transform:scale(1.04)}
+.pcard h2{font-family:"Noto Serif JP",serif;font-weight:500;font-size:20px;line-height:1.6;letter-spacing:.04em;margin:6px 0 8px;overflow-wrap:anywhere}
+.pcard h2 a{text-decoration:none}.pcard h2 a:hover{color:var(--gold-t)}
+.pcard p{margin:0 0 10px;font-size:15px;line-height:1.8;color:var(--sub);overflow-wrap:anywhere}
+.readmore{font-size:15px;color:var(--gold-t);text-decoration:none}.readmore:hover{text-decoration:underline}
+.prevnext{display:grid;gap:12px;margin:56px 0 0;font-size:16px;letter-spacing:0}
+.prevnext a{display:block;border:1px solid var(--line);padding:14px 18px;color:var(--ink);line-height:1.7;overflow-wrap:anywhere}
+.prevnext a:hover{border-color:var(--gold);color:var(--gold-t);background:#fffdf7}
+.prevnext small{display:block;font-size:14px;color:var(--gold-t)}
+.prevnext .nx{text-align:right}
+.bside{display:grid;gap:24px;padding:40px 24px 56px;background:var(--ivory);align-content:start}
+.bbox{background:#fff;border:1px solid var(--gold)}
+.bbox h2{margin:0;background:linear-gradient(135deg,#24415c,#0e1a26 70%);border-bottom:3px solid var(--gold);color:#fff;font-family:"Noto Serif JP",serif;font-weight:500;font-size:18px;letter-spacing:.12em;text-align:center;padding:9px}
+.bbox ul{list-style:none;margin:0;padding:0}
+.bbox li{border-bottom:1px solid var(--line)}.bbox li:last-child{border-bottom:0}
+.bbox a{display:block;padding:11px 16px;font-size:15px;line-height:1.6;text-decoration:none}
+.bbox a:hover,.bbox .now a{background:#fbf5e6;color:var(--gold-t)}
+.bbox time{display:block;font-family:"Cormorant Garamond",serif;font-variant-numeric:lining-nums;letter-spacing:.1em;color:var(--gold-t)}
+.cats a{display:flex;justify-content:space-between;gap:10px;padding:8px 16px}
+.cats small{font-size:13px;color:var(--sub)}
+@media(min-width:600px){.pcard:not(.noimg){grid-template-columns:240px 1fr;gap:26px}.prevnext{grid-template-columns:1fr 1fr}.prevnext .nx{grid-column:2}}
+@media(min-width:1024px){
+  .blog-cols{display:grid;grid-template-columns:minmax(0,1fr) clamp(256px,25vw,320px);gap:40px;padding:56px 24px 72px;align-items:start}
+  .blog-main{padding:44px 40px 52px}
+  .bside{padding:0;background:none}
+}
+@media(max-width:599px){.pager{gap:6px}.pager a,.pager span{padding:6px 10px}}

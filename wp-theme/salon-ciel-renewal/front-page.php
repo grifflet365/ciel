@@ -35,7 +35,7 @@ $news   = new WP_Query( array(
   </div>
 
   <?php // ここから料金までの並びは、既存サイトのトップページと同じ順番 ?>
-  <div class="top-cols">
+  <div class="top-bg"><div class="top-cols">
   <?php get_template_part( 'template-parts/side-menu' ); ?>
   <div class="top-main">
   <section id="about-seitai">
@@ -120,7 +120,7 @@ $news   = new WP_Query( array(
     </div>
   </section>
   </div>
-  </div>
+  </div></div>
 
   <section id="services">
     <div class="wrap">
