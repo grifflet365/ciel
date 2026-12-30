@@ -6,7 +6,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'CIEL_VERSION', '1.3.0' );
+define( 'CIEL_VERSION', '1.4.0' );
 
 require_once get_template_directory() . '/inc/seed-pages.php';
 require_once get_template_directory() . '/inc/contact.php';

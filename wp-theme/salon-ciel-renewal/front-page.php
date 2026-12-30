@@ -173,7 +173,7 @@ $news   = new WP_Query( array(
   </section>
 
   <section id="faq" class="alt">
-    <div class="wrap" style="max-width:760px">
+    <div class="wrap" style="max-width:900px">
       <div class="head"><span class="en">Q &amp; A</span><h2>よくあるご質問</h2></div>
       <?php foreach ( array_slice( $faqs, 0, 4 ) as $f ) : ?>
       <details><summary><?php echo esc_html( $f->post_title ); ?></summary><div class="faq-a"><?php echo wp_kses_post( wpautop( do_blocks( $f->post_content ) ) ); ?></div></details>

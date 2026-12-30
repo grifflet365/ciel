@@ -43,7 +43,7 @@ while ( have_posts() ) :
         <div class="p<?php echo $first ? ' first' : ''; ?>">
           <h3><?php echo esc_html( $p->post_title ); ?></h3>
           <span class="en" style="letter-spacing:.14em"><?php echo esc_html( get_post_meta( $p->ID, 'ciel_price_time', true ) ); ?></span>
-          <div class="pr"><?php echo esc_html( get_post_meta( $p->ID, 'ciel_price_value', true ) ); ?><small style="font-size:12px;color:#6b7782">(税込)</small></div>
+          <div class="pr"><?php echo esc_html( get_post_meta( $p->ID, 'ciel_price_value', true ) ); ?><small style="font-size:14px;color:#6b7782">(税込)</small></div>
           <?php if ( $desc ) : ?><p><?php echo esc_html( $desc ); ?></p><?php endif; ?>
         </div>
         <?php endforeach; ?>
@@ -132,7 +132,7 @@ while ( have_posts() ) :
 
   <?php elseif ( 'q_a' === $slug ) : ?>
   <section>
-    <div class="wrap" style="max-width:760px">
+    <div class="wrap" style="max-width:900px">
       <?php foreach ( ciel_get_faqs() as $f ) : ?>
       <details><summary><?php echo esc_html( $f->post_title ); ?></summary><div class="faq-a"><?php echo wp_kses_post( wpautop( do_blocks( $f->post_content ) ) ); ?></div></details>
       <?php endforeach; ?>
