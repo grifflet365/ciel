@@ -59,6 +59,7 @@ while ( have_posts() ) :
   <section>
     <div class="wrap"><div class="entry"><?php the_content(); ?></div></div>
   </section>
+  <?php get_template_part( 'template-parts/flow' ); ?>
   <section class="alt">
     <div class="wrap">
       <div class="head"><span class="en">Other Menu</span><h2>そのほかのメニュー</h2></div>

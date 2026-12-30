@@ -41,6 +41,9 @@ $home = home_url( '/' );
         foreach ( ciel_nav_items() as $it ) {
 	        echo '<a href="' . esc_url( $it[1] ) . '">' . esc_html( $it[0] ) . '</a>';
         }
+        foreach ( ciel_part_links() as $s => $t ) {
+	        echo '<a class="sub" href="' . esc_url( ciel_page_url( $s ) ) . '">' . esc_html( $t ) . '</a>';
+        }
         foreach ( ciel_footer_items() as $it ) {
 	        echo '<a class="sub" href="' . esc_url( $it[1] ) . '">' . esc_html( $it[0] ) . '</a>';
         }

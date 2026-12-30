@@ -18,12 +18,13 @@ $news   = new WP_Query( array(
       <div class="hero-grid">
         <div class="txt">
           <span class="en">Private Body Care Salon</span>
-          <h1>からだの不調に、<br><em>ていねいに</em><span>向き合う。</span></h1>
+          <h1><span>そが西口整体</span> <em>Ciel</em></h1>
+          <p class="copy">からだの不調に、ていねいに向き合う。</p>
           <p class="lead">JR蘇我駅西口 徒歩1分の完全個室サロン。<br>お話をじっくり伺い、一人ひとりに合わせた整体をご提供します。</p>
           <a class="btn" href="<?php echo esc_url( ciel_opt( 'reserve_url' ) ); ?>">初回お試しを予約する</a>
           <span class="btn-sub">予約ページの「クーポン」からお選びください</span>
         </div>
-        <figure class="photo r43" data-label="メイン写真"><img src="<?php echo esc_url( ciel_image_url( 'hero', 'consult.jpg' ) ); ?>" alt="お客様のお話を伺う院長" fetchpriority="high"></figure>
+        <figure class="photo r43" data-label="メイン写真"><img src="<?php echo esc_url( ciel_image_url( 'hero', 'hero.jpg' ) ); ?>" alt="院長による施術の様子" fetchpriority="high"></figure>
       </div>
       <div class="stats">
         <div><b><?php echo esc_html( ciel_opt( 'trial_price' ) ); ?><small style="font-size:.5em">円</small></b><span>初回お試し<br class="sp">(60分×2回)</span></div>
@@ -33,9 +34,32 @@ $news   = new WP_Query( array(
     </div>
   </div>
 
+  <?php // ここから料金までの並びは、既存サイトのトップページと同じ順番 ?>
+  <div class="top-cols">
+  <?php get_template_part( 'template-parts/side-menu' ); ?>
+  <div class="top-main">
+  <section id="about-seitai">
+    <div class="wrap">
+      <div class="head"><span class="en">Our Seitai</span><h2>あなたの体は、もっと自由に。</h2></div>
+      <ol class="points">
+        <li><h3>全身のバランスを整える</h3><p>痛みやコリのある所だけでなく、骨格・筋肉・神経のバランスを全体で見て、不調の原因を探ります。</p></li>
+        <li><h3>体がもつ力を引き出す</h3><p>無理のない施術で、体にもともと備わっている回復する力を支えます。</p></li>
+        <li><h3>毎日の習慣を見直す</h3><p>姿勢や動き方のくせをお伝えし、ふだんの生活の中で不調のもとを減らしていきます。</p></li>
+        <li><h3>これから先を見すえる</h3><p>その場で楽になるだけで終わらせず、思うように動ける体を一緒に目指します。</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="menu" class="alt">
+    <div class="wrap">
+      <div class="head"><span class="en">Concern</span><h2>お悩みから探す</h2></div>
+      <?php ciel_render_cards( ciel_concern_cards(), 'c6' ); ?>
+    </div>
+  </section>
+
   <section id="feature" class="alt">
     <div class="wrap">
-      <div class="head"><span class="en">Feature</span><h2>当店が選ばれる3つの理由</h2></div>
+      <div class="head"><span class="en">Feature</span><h2>首・肩・腰のつらさを、<br>もとから見直す</h2></div>
       <div class="split">
         <figure class="photo r43"><img src="<?php echo esc_url( ciel_image_url( 'feature1', 'feature1.jpg' ) ); ?>" alt="カウンセリングの様子"></figure>
         <div><span class="no">01</span><h3>ていねいな対話から、<br>原因を見極める</h3><p>お悩みや生活習慣をじっくり伺い、原因を見極めてから施術を組み立てます。</p></div>
@@ -51,28 +75,23 @@ $news   = new WP_Query( array(
     </div>
   </section>
 
-  <section id="services">
+  <section id="vim">
     <div class="wrap">
-      <div class="head"><span class="en">Services</span><h2>健康×美のトータルサロン</h2></div>
-      <?php
-      $g = ciel_offer_price( 'growth' );
-      $e = ciel_offer_price( 'epilation' );
-      ciel_render_cards( array(
-	      array( 'treatment', '整体', 'VIM療法 ／ 初回 ' . ciel_opt( 'trial_price' ) . '円', 'room.jpg' ),
-	      array( 'growth', 'スカルプ', '発毛・育毛' . ( $g ? ' ／ 初回 ' . $g . '円' : '' ), 'feature1.jpg' ),
-	      array( 'epilation', 'メンズ脱毛', '光脱毛' . ( $e ? ' ／ 初回1箇所 ' . $e . '円' : '' ), 'epilation.jpg' ),
-	      array( 'beauty', 'Beauty', 'ヘッドスパ・ピーリング・よもぎ蒸し', 'headspa.jpg' ),
-      ), 'c4' );
-      ?>
-      <div class="more"><a href="<?php echo esc_url( ciel_page_url( 'feature' ) ); ?>">当店の特徴を見る</a></div>
-    </div>
-  </section>
-
-  <section id="menu" class="alt">
-    <div class="wrap">
-      <div class="head"><span class="en">Concern</span><h2>お悩みから探す</h2></div>
-      <?php ciel_render_cards( ciel_part_cards(), 'c5' ); ?>
-      <div class="more"><a href="<?php echo esc_url( ciel_page_url( 'treatment' ) ); ?>">施術メニューをすべて見る</a></div>
+      <div class="head"><span class="en">Treatment</span><h2>当院の施術について</h2></div>
+      <p class="badge">当院は、マツエセラピー(VIM療法)の認定院です</p>
+      <div class="prose">
+        <h3>マツエセラピーとは</h3>
+        <p>トレーナーで治療家の松栄 勲さんが考案した施術法で、VIM療法とも呼ばれます。VIMは Voluntary Inhibition Method の略です。</p>
+        <p>特徴は、<strong>痛くない側を動かす</strong>こと。たとえば左の股関節がつらいときは、反対の右側から調整します。痛い所には直接触れない、やさしい施術です。</p>
+      </div>
+      <div class="vimbox">
+        <h3>こんなお悩みの方が来られています</h3>
+        <ul class="checks">
+          <li>痛みがあるのに、検査では異常がないと言われた</li>
+          <li>痛み止めや湿布のほかに、方法が見つからない</li>
+        </ul>
+        <div class="aims"><span>体を強くし、<br>バランスを整える</span><span>筋肉の緊張をゆるめ、<br>リラックスする</span></div>
+      </div>
     </div>
   </section>
 
@@ -91,12 +110,32 @@ $news   = new WP_Query( array(
 		        continue;
 	        }
 	        $label = trim( $p->post_title . ' ' . get_post_meta( $p->ID, 'ciel_price_time', true ) );
+	        $desc  = get_post_meta( $p->ID, 'ciel_price_desc', true );
 	        ?>
-        <div class="row"><span><?php echo esc_html( $label ); ?></span><b><?php echo esc_html( get_post_meta( $p->ID, 'ciel_price_value', true ) ); ?></b></div>
+        <div class="row"><span><?php echo esc_html( $label ); ?><?php if ( $desc ) : ?><small><?php echo esc_html( $desc ); ?></small><?php endif; ?></span><b><?php echo esc_html( get_post_meta( $p->ID, 'ciel_price_value', true ) ); ?></b></div>
         <?php endforeach; ?>
         <p class="note">※表示はすべて税込です。効果には個人差があります。</p>
       </div>
       <div class="more"><a href="<?php echo esc_url( ciel_page_url( 'treatment' ) ); ?>">施術の詳細・料金ページ</a></div>
+    </div>
+  </section>
+  </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="head"><span class="en">Services</span><h2>健康×美のトータルサロン</h2></div>
+      <?php
+      $g = ciel_offer_price( 'growth' );
+      $e = ciel_offer_price( 'epilation' );
+      ciel_render_cards( array(
+	      array( 'treatment', '整体', 'VIM療法 ／ 初回 ' . ciel_opt( 'trial_price' ) . '円', 'room.jpg' ),
+	      array( 'growth', 'スカルプ', '発毛・育毛' . ( $g ? ' ／ 初回 ' . $g . '円' : '' ), 'feature1.jpg' ),
+	      array( 'epilation', 'メンズ脱毛', '光脱毛' . ( $e ? ' ／ 初回1箇所 ' . $e . '円' : '' ), 'epilation.jpg' ),
+	      array( 'beauty', 'Beauty', 'ヘッドスパ・ピーリング・よもぎ蒸し', 'headspa.jpg' ),
+      ), 'c4' );
+      ?>
+      <div class="more"><a href="<?php echo esc_url( ciel_page_url( 'feature' ) ); ?>">当店の特徴を見る</a></div>
     </div>
   </section>
 
@@ -133,25 +172,13 @@ $news   = new WP_Query( array(
     </div>
   </section>
 
-  <section id="flow" class="alt">
-    <div class="wrap">
-      <div class="head"><span class="en">Flow</span><h2>ご来店の流れ</h2></div>
-      <div class="steps">
-        <div class="step"><span class="no">STEP 01</span><h3>ご予約</h3><p>オンライン・お電話・LINEから、ご都合のよい方法でお選びいただけます。</p></div>
-        <div class="step"><span class="no">STEP 02</span><h3>問診・カルテ記入</h3><p>初回はカルテのご記入と問診に時間をいただきます。</p></div>
-        <div class="step"><span class="no">STEP 03</span><h3>施術</h3><p>手技で施術します。痛みのある所には触れませんのでご安心ください。</p></div>
-        <div class="step"><span class="no">STEP 04</span><h3>お会計</h3><p>各種クレジットカードをご利用いただけます。</p></div>
-      </div>
-      <p class="note" style="color:#6b7782;text-align:center;margin-top:24px">初回は約1時間、2回目以降は45分程度が目安です。</p>
-    </div>
-  </section>
-
-  <section id="faq">
+  <section id="faq" class="alt">
     <div class="wrap" style="max-width:760px">
       <div class="head"><span class="en">Q &amp; A</span><h2>よくあるご質問</h2></div>
-      <?php foreach ( $faqs as $f ) : ?>
+      <?php foreach ( array_slice( $faqs, 0, 4 ) as $f ) : ?>
       <details><summary><?php echo esc_html( $f->post_title ); ?></summary><div class="faq-a"><?php echo wp_kses_post( wpautop( do_blocks( $f->post_content ) ) ); ?></div></details>
       <?php endforeach; ?>
+      <div class="more"><a href="<?php echo esc_url( ciel_page_url( 'q_a' ) ); ?>">すべての質問を見る</a>　<a href="<?php echo esc_url( ciel_page_url( 'treatment' ) . '#flow' ); ?>">ご来店の流れ</a></div>
     </div>
   </section>
 

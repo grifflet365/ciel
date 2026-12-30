@@ -193,6 +193,29 @@ function ciel_part_cards() {
 	);
 }
 
+/** トップページのお悩みカード。並びは既存サイトのトップと同じ */
+function ciel_concern_cards() {
+	return array(
+		array( 'neck-shoulder', '肩こり', '長年の肩こりで、あきらめかけている', 'consult.jpg' ),
+		array( 'elbow-wrist', '肘の痛み', '何をするにもつらく、痛み止めが手放せない', 'part-elbow.jpg' ),
+		array( 'knees-foot', '膝の痛み', '膝が痛くて、外出を控えている', 'part-knees.jpg' ),
+		array( 'waist-back', '腰痛', '腰だけでなく、足にかけてしびれる', 'part-waist.jpg' ),
+		array( 'neck-shoulder', '首の痛み', 'スマホや長時間のデスクワークで首が痛い', 'part-neck.jpg' ),
+		array( 'hip', '股関節の痛み', '足のつけ根がつらく、曲げると痛む', 'part-hip.jpg' ),
+	);
+}
+
+/** お悩み別ページへのリンク(左メニュー・スマホメニュー用) */
+function ciel_part_links() {
+	return array(
+		'neck-shoulder' => '肩・首の痛み',
+		'waist-back'    => '腰痛・背中の痛み',
+		'knees-foot'    => '膝の痛み・捻挫',
+		'hip'           => '股関節の痛み',
+		'elbow-wrist'   => '肘・手首の痛み',
+	);
+}
+
 function ciel_beauty_cards() {
 	$f = ciel_offer_price( 'small-face' );
 	$h = ciel_offer_price( 'herb-peeling' );
